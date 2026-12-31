@@ -63,7 +63,7 @@ import { useRegionScan, type RegionScan } from './lib/useRegionScan';
 import { getCtRegion, getStartWindow } from './lib/ctRegions';
 import { getScopeForMeshes, type SearchResult } from './lib/search';
 import { CARRIED, IS_FEMALE, carryAcross } from './data/body';
-import { buildShareableUrl, parseViewFromUrl } from './lib/urlState';
+import { buildShareableUrl, parseViewFromUrl, type SkinChartOpening } from './lib/urlState';
 import {
   type CameraSnapshot,
   type CuratedRegionId,
@@ -306,6 +306,8 @@ export default function App() {
   const [selectedLesionId, setSelectedLesionId] = useState<string>('musculocutaneous-nerve');
   // Nothing is lit as a case of the map's own quiz starts, or for skin whose nerve is not on the map
   const [nerveMapUnlit, setNerveMapUnlit] = useState(false);
+  /** Only for the link the app opened with; opening the map by hand starts on the findings. */
+  const [skinChartOpening, setSkinChartOpening] = useState<SkinChartOpening | undefined>();
 
   // Multi-region Quiz state (all 5 regions + 4 modes + structure-type filters)
   const initialProgress = useMemo(() => loadProgress(), []);
@@ -988,6 +990,7 @@ export default function App() {
 
   const handleEnterNerveMap = useCallback(() => {
     setActiveTab('nerve-map');
+    setSkinChartOpening(undefined);
     setIsolated(false);
     let targetRegion: CuratedRegionId = nerveMapRegion;
     // Treat every side of a limb like its main view
@@ -1077,6 +1080,16 @@ export default function App() {
     }));
     frameRegion(targetScope);
   }, [currentQuestion?.region, scope, moveToScope, frameRegion]);
+
+  // A link can open on the nerve map, its skin chart or the quiz, as if its tab had been pressed
+  useEffect(() => {
+    if (initialUrlState.tab === 'quiz') handleEnterQuiz();
+    if (initialUrlState.tab === 'nerve-map') {
+      handleEnterNerveMap();
+      setSkinChartOpening(initialUrlState.skinChart);
+    }
+    // Only for the link the app opened with
+  }, []);
 
   // Keep the 3D scene framed on the active Quiz question's body region & auto-focus Name-It/Link-It targets
   useEffect(() => {
@@ -1715,6 +1728,7 @@ export default function App() {
                   selectedLesionId={selectedLesionId}
                   unlit={nerveMapUnlit}
                   onChangeUnlit={setNerveMapUnlit}
+                  skinChartOpening={skinChartOpening}
                   onChangeRegion={handleChangeNerveMapRegion}
                   onSelectLesion={handleSelectLesion}
                   onInspectStructure={(id) => selectStructureById(id, true)}
@@ -1848,6 +1862,7 @@ export default function App() {
                 selectedLesionId={selectedLesionId}
                 unlit={nerveMapUnlit}
                 onChangeUnlit={setNerveMapUnlit}
+                skinChartOpening={skinChartOpening}
                 onChangeRegion={handleChangeNerveMapRegion}
                 onSelectLesion={handleSelectLesion}
                 onInspectStructure={(id) => selectStructureById(id, true)}

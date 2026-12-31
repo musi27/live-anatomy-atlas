@@ -54,3 +54,16 @@ describe('scans in a shared link', () => {
     expect(link({ bothScans: true }, 'whole-body')?.bothScans).toBeUndefined();
   });
 });
+
+describe('the tab in a link', () => {
+  it('opens the nerve map, its skin chart or the quiz', () => {
+    expect(parseViewFromUrl('?tab=nerves')).toEqual({ tab: 'nerve-map' });
+    expect(parseViewFromUrl('?tab=skin')).toEqual({ tab: 'nerve-map', skinChart: {} });
+    expect(parseViewFromUrl('?tab=skin&root=C6')).toEqual({ tab: 'nerve-map', skinChart: { root: 'root-c6' } });
+    expect(parseViewFromUrl('?tab=quiz')).toEqual({ tab: 'quiz' });
+  });
+
+  it('ignores an unknown tab and tracking tags', () => {
+    expect(parseViewFromUrl('?tab=nope&utm_source=instagram&utm_content=bio')).toEqual({});
+  });
+});

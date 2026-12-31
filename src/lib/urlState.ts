@@ -11,7 +11,15 @@ const VALID_SCOPES = new Set<string>([
 /** Slices with a real scan beside them: the CT, the MRI or both. A close-up of the MRI has its number, from the second on. */
 const SCAN_VIEW = /^(ct|(mri|both)(-close[2-9]?)?)$/;
 
+/** The skin chart a link opens on. `root` is there when it compares a root with the selected nerve. */
+export interface SkinChartOpening {
+  root?: string;
+}
+
 export interface ParsedUrlState {
+  tab?: 'nerve-map' | 'quiz';
+  /** With the nerve map: opens it on its skin chart. */
+  skinChart?: SkinChartOpening;
   /** Selected structures in click order; the last one is the active one. */
   selection?: SelectedItem[];
   scope?: ViewScope;
@@ -72,6 +80,15 @@ export function parseViewFromUrl(search: string): ParsedUrlState {
     const cart = params.get('cart');
     map.cartilage = cart === null ? map.bones || map.ligaments : cart === '1';
     out.visibleLayers = map;
+  }
+
+  // `tab=nerves`, `tab=skin` (add `root=c6` to compare it with the selected nerve) or `tab=quiz`
+  const tab = params.get('tab');
+  if (tab === 'quiz') out.tab = 'quiz';
+  if (tab === 'nerves' || tab === 'skin') out.tab = 'nerve-map';
+  if (tab === 'skin') {
+    const root = params.get('root');
+    out.skinChart = root ? { root: `root-${root.toLowerCase()}` } : {};
   }
 
   const att = params.get('att');

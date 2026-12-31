@@ -53,3 +53,23 @@ it.each(NERVE_MAP_REGIONS.map((r) => r.id))('has a point on the %s diagram for e
     expect(p.getAttribute('aria-label')).toMatch(/^Simulate lesion at .{2,}/);
   }
 });
+
+const openSkinChart = (nerve: string, root?: string) => {
+  // jsdom has no scrolling
+  Element.prototype.scrollIntoView = noop;
+  return render(
+    <NerveMapPanel region="upper-limb" selectedLesionId={nerve} unlit={false} skinChartOpening={{ root }} onChangeUnlit={noop} onChangeRegion={noop} onSelectLesion={noop} onInspectStructure={noop} />
+  );
+};
+
+it('opens on the root and nerve a link compares', () => {
+  const { container } = openSkinChart('ulnar-nerve', 'root-c8');
+  const chosen = [...container.querySelectorAll('section[aria-label="Skin chart"] select')].map((s) => (s as HTMLSelectElement).value);
+  expect(chosen).toEqual(['root-c8', 'ulnar-nerve']);
+  expect(container.querySelector('section[aria-label="Skin chart"]')!.closest('[hidden]')).toBeNull();
+});
+
+it('falls back to a pair it knows when a link names an unknown root', () => {
+  const { container } = openSkinChart('ulnar-nerve', 'root-x9');
+  expect(container.textContent).not.toContain('undefined');
+});

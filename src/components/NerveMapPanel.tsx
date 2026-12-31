@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronDown, Info } from 'lucide-react';
 import { SkinChart, type SkinChartMode } from './SkinChart';
 import { SourceList } from './SourceList';
@@ -13,6 +13,7 @@ import {
   NERVE_MAP_REGIONS,
   type RegionalLesionNode,
 } from '../data/regionalNerveMaps';
+import type { SkinChartOpening } from '../lib/urlState';
 import { CURATED_REGIONS, type CuratedRegionId } from '../types/anatomy';
 
 interface NerveMapPanelProps {
@@ -21,6 +22,8 @@ interface NerveMapPanelProps {
   /** Show the selected injury nowhere: a quiz case is waiting, or the skin tapped has no nerve here. */
   unlit: boolean;
   onChangeUnlit: (unlit: boolean) => void;
+  /** Set when a link opened the map on its skin chart. */
+  skinChartOpening?: SkinChartOpening;
   onChangeRegion: (region: CuratedRegionId) => void;
   onSelectLesion: (lesionId: string) => void;
   onInspectStructure: (structureId: string) => void;
@@ -491,6 +494,7 @@ export const NerveMapPanel: React.FC<NerveMapPanelProps> = ({
   selectedLesionId,
   unlit,
   onChangeUnlit,
+  skinChartOpening,
   onChangeRegion,
   onSelectLesion,
   onInspectStructure,
@@ -517,15 +521,21 @@ export const NerveMapPanel: React.FC<NerveMapPanelProps> = ({
     return activeNode ? getAffectedMusclesForRegionalLesion(activeNode.id) : [];
   }, [activeNode]);
 
-  const [skinMode, setSkinMode] = useState<SkinChartMode>('root');
+  const [skinMode, setSkinMode] = useState<SkinChartMode>(skinChartOpening?.root ? 'compare' : 'root');
   const [picks, setPicks] = useState(0);
   const selectLesion = (id: string) => {
     setPicks((n) => n + 1);
     onSelectLesion(id);
   };
   const skinChart = SKIN_CHARTS[region];
-  const [view, setView] = useState<'findings' | 'skin'>('findings');
+  const [view, setView] = useState<'findings' | 'skin'>(skinChartOpening ? 'skin' : 'findings');
   const showsSkin = !!skinChart && view === 'skin';
+  // On a phone the chart is below the diagram, so a link to it would seem to open on the wrong thing
+  const skinSwitch = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (skinChartOpening) skinSwitch.current?.scrollIntoView({ block: 'start' });
+    // Only as the map opens
+  }, []);
   const quizzing = !!skinChart?.cases.length && skinMode === 'quiz';
 
   if (!activeNode) return null;
@@ -603,7 +613,7 @@ export const NerveMapPanel: React.FC<NerveMapPanelProps> = ({
       </div>
 
       {skinChart && (
-        <div className="flex rounded-md border border-atlas-border bg-atlas-panelSoft p-0.5" role="group" aria-label="Under the diagram">
+        <div ref={skinSwitch} className="flex rounded-md border border-atlas-border bg-atlas-panelSoft p-0.5" role="group" aria-label="Under the diagram">
           {([['findings', 'Findings'], ['skin', 'Skin chart']] as const).map(([id, name]) => (
             <button
               key={id}
@@ -628,6 +638,7 @@ export const NerveMapPanel: React.FC<NerveMapPanelProps> = ({
             defaultLesionId={regionMeta.defaultLesionId}
             picks={picks}
             mode={skinMode}
+            openingRoot={skinChartOpening?.root}
             onChangeMode={setSkinMode}
             onChangeUnlit={onChangeUnlit}
             onSelectLesion={selectLesion}

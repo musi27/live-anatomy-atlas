@@ -249,6 +249,7 @@ export function SkinChart({
   defaultLesionId,
   picks,
   mode: chosenMode,
+  openingRoot,
   onChangeMode,
   onChangeUnlit,
   onSelectLesion,
@@ -259,6 +260,8 @@ export function SkinChart({
   /** Goes up each time an injury is chosen in the panel, even the one already chosen. */
   picks: number;
   mode: SkinChartMode;
+  /** From a link that compares this root with the chosen nerve. */
+  openingRoot?: string;
   onChangeMode: (mode: SkinChartMode) => void;
   /** True as each quiz case starts and for an area with no nerve on the map, then false. Must be stable. */
   onChangeUnlit: (unlit: boolean) => void;
@@ -272,7 +275,8 @@ export function SkinChart({
   // Until something is chosen the whole map shows in colour
   const [showAll, setShowAll] = useState(lesionId === defaultLesionId);
   const [compareView, setCompareView] = useState<LimbView>('front');
-  const [pair, setPair] = useState(chart.firstPair);
+  const opensOnPair = openingRoot !== undefined && chart.compareNerves.includes(lesionId) && chart.roots.some((r) => r.lesionId === openingRoot);
+  const [pair, setPair] = useState(opensOnPair ? { root: openingRoot!, nerve: lesionId } : chart.firstPair);
   // What the chart last answered to, so a repeated effect changes nothing
   const seen = useRef<string | null>(null);
   const isRoot = isRootInjury(lesionId);
@@ -287,7 +291,7 @@ export function SkinChart({
     seen.current = now;
     if (before === now) return;
     if (before === null) {
-      if (lesionId !== defaultLesionId) onChangeMode(naturalMode(numbSkinFor(lesionId)));
+      if (lesionId !== defaultLesionId && !opensOnPair) onChangeMode(naturalMode(numbSkinFor(lesionId)));
       return;
     }
     setExtra(null);
