@@ -12,7 +12,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         rows: [
           ['Forms', 'Right surface of the heart, the upper right of the front, and a small part of the base'],
           ['To its right', '[[right-lung|Right lung]] and pleura, with the right phrenic nerve running down the [[pericardium|pericardium]]'],
-          ['Behind', 'Right pulmonary veins, in the root of the [[right-lung|right lung]]'],
+          ['Behind', 'Root of the [[right-lung|right lung]]'],
           ['Behind and left', '[[left-atrium|Left atrium]], across the interatrial septum'],
           ['Auricle', 'Points forward and left, over the root of the [[aortic-arch|aorta]]'],
         ],
@@ -52,10 +52,10 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Nerve supply',
-        source: "Gray's Anatomy, 1918 (near p. 538); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23",
+        source: "Gray's Anatomy, 1918 (near p. 985); Gray's Anatomy, 1918 (near p. 538); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23",
         rows: [
           ['Through', 'Cardiac plexus, then along the coronary arteries'],
-          ['Sympathetic', 'Upper thoracic cord, T1 to T5, by the sympathetic trunks'],
+          ['Sympathetic', 'Upper thoracic cord, mainly T1 to T5, by the sympathetic trunks'],
           ['Parasympathetic', '[[vagus-nerve|Vagus nerve]]'],
         ],
       },
@@ -71,7 +71,6 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
           ['In front', '[[sternum|Sternum]], across the [[pericardium|pericardium]]'],
           ['Below', 'Central tendon of the [[diaphragm|diaphragm]], across the [[pericardium|pericardium]]'],
           ['Behind and left', '[[left-ventricle|Left ventricle]], across the interventricular septum'],
-          ['Above', 'Leads into the [[pulmonary-arteries|pulmonary trunk]]'],
           ['In cross-section', 'Crescent-shaped, because the septum bulges into it'],
         ],
       },
@@ -107,10 +106,10 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Nerve supply',
-        source: "Gray's Anatomy, 1918 (near p. 538); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23",
+        source: "Gray's Anatomy, 1918 (near p. 985); Gray's Anatomy, 1918 (near p. 538); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23",
         rows: [
           ['Through', 'Cardiac plexus, then along the coronary arteries'],
-          ['Sympathetic', 'Upper thoracic cord, T1 to T5, by the sympathetic trunks'],
+          ['Sympathetic', 'Upper thoracic cord, mainly T1 to T5, by the sympathetic trunks'],
           ['Parasympathetic', '[[vagus-nerve|Vagus nerve]]'],
         ],
       },
@@ -123,7 +122,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         source: "Gray's Anatomy, 1918 (near p. 527); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23; Left Atrium - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 533); Right Atrium | Complete Anatomy; Chambers of the Heart (TeachMeAnatomy); Embryology and anatomy of the left atrial appendage (Interv Cardiol Clin, 2014, PubMed abstract); Left atrial appendage morphology and stroke (Echocardiography, 2026, PubMed abstract)",
         rows: [
           ['Forms', 'Most of the base of the heart. Its auricle forms the top of the left border'],
-          ['Level', 'T5 to T8, when lying down'],
+          ['Level', 'T5 to T8'],
           ['Behind', 'Oblique sinus of the [[pericardium|pericardium]], then the [[oesophagus|oesophagus]] and descending [[aortic-arch|aorta]]'],
           ['In front', 'Ascending [[aortic-arch|aorta]] and [[pulmonary-arteries|pulmonary trunk]], across the transverse sinus'],
           ['Right and in front', '[[right-atrium|Right atrium]], across the interatrial septum'],
@@ -135,7 +134,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         source: "Gray's Anatomy, 1918 (near p. 534); O'Rahilly, Basic Human Anatomy, chapter 23; Left Atrium - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 533)",
         rows: [
           ['Walls', 'Smooth. Pectinate muscles only in the auricle'],
-          ['Septum', 'A shallow mark, close to the fossa ovalis of the [[right-atrium|right atrium]]'],
+          ['Septum', 'A shallow mark, just above the level of the fossa ovalis of the [[right-atrium|right atrium]]'],
           ['No crista terminalis', 'Unlike the [[right-atrium|right atrium]]'],
         ],
       },
@@ -158,10 +157,10 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Nerve supply',
-        source: "Gray's Anatomy, 1918 (near p. 538); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23",
+        source: "Gray's Anatomy, 1918 (near p. 985); Gray's Anatomy, 1918 (near p. 538); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23",
         rows: [
           ['Through', 'Cardiac plexus, then along the coronary arteries'],
-          ['Sympathetic', 'Upper thoracic cord, T1 to T5, by the sympathetic trunks'],
+          ['Sympathetic', 'Upper thoracic cord, mainly T1 to T5, by the sympathetic trunks'],
           ['Parasympathetic', '[[vagus-nerve|Vagus nerve]]'],
         ],
       },
@@ -187,7 +186,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
           ['Inflow part', 'Rough, with trabeculae carneae, most of all at the apex'],
           ['Outflow part', 'Aortic vestibule: smooth, just below the aortic valve'],
           ['Papillary muscles', 'Two: anterior and posterior. Both send cords to both cusps of the [[mitral-valve|mitral valve]]'],
-          ['Septum', 'Muscular part as thick as the left ventricle wall. Membranous part is thin, near the aortic opening'],
+          ['Septum', 'Mostly thick muscle. The membranous part is thin, near the aortic opening'],
           ['Conducting tissue', 'The AV bundle runs by the membranous septum. Its left branch goes down the left side of the septum'],
         ],
       },
@@ -213,10 +212,10 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Nerve supply',
-        source: "Gray's Anatomy, 1918 (near p. 538); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23; Mechanisms of cardiac pain (Compr Physiol, 2015, PubMed abstract)",
+        source: "Gray's Anatomy, 1918 (near p. 985); Gray's Anatomy, 1918 (near p. 538); Heart - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23; Mechanisms of cardiac pain (Compr Physiol, 2015, PubMed abstract)",
         rows: [
           ['Through', 'Cardiac plexus, then along the coronary arteries'],
-          ['Sympathetic', 'Upper thoracic cord, T1 to T5, by the sympathetic trunks'],
+          ['Sympathetic', 'Upper thoracic cord, mainly T1 to T5, by the sympathetic trunks'],
           ['Parasympathetic', '[[vagus-nerve|Vagus nerve]]'],
           ['Heart pain', 'Felt in the chest, left shoulder and inner side of the left arm. Fibres run with the sympathetic nerves to T1 to T5'],
         ],
@@ -238,10 +237,10 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         title: 'Cusps and cords',
         source: "Gray's Anatomy, 1918 (near p. 534); Left Atrioventricular Valve - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23; Gray's Anatomy, 1918 (near p. 535); Superior Papillary Muscle of Left Ventricle - Complete Anatomy, Elsevier; Valves of the Heart (TeachMeAnatomy)",
         rows: [
-          ['Anterior cusp', 'Also called aortic. In front and to the right, the larger of the two'],
+          ['Anterior cusp', 'Also called aortic. In front and to the right'],
           ['Posterior cusp', 'Also called mural. Fixed to about two thirds of the ring'],
-          ['Anterior papillary muscle', 'From the front wall of the [[left-ventricle|left ventricle]]'],
-          ['Posterior papillary muscle', 'From the lower (diaphragmatic) wall of the [[left-ventricle|left ventricle]]'],
+          ['Anterior papillary muscle', 'Also called anterolateral. From the front wall of the [[left-ventricle|left ventricle]]'],
+          ['Posterior papillary muscle', 'Also called posteromedial. From the lower (diaphragmatic) wall of the [[left-ventricle|left ventricle]]'],
           ['Cords', 'From each papillary muscle to both cusps'],
           ['Job', 'The papillary muscles tighten as the ventricle contracts, so the cusps cannot turn back into the [[left-atrium|left atrium]]'],
         ],
@@ -269,7 +268,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         title: 'Position',
         source: "Gray's Anatomy, 1918 (near p. 1312); Right Atrioventricular Valve - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 531); O'Rahilly, Basic Human Anatomy, chapter 23; Right Atrium | Complete Anatomy",
         rows: [
-          ['Where', 'Behind the [[sternum|sternum]], on the right, at the 4th intercostal space'],
+          ['Where', 'Behind the [[sternum|sternum]], at or just right of the midline, at the 4th intercostal space'],
           ['Size', 'Larger than the [[mitral-valve|mitral valve]]'],
           ['Next to it', 'The AV node and AV bundle lie close to the septal cusp'],
         ],
@@ -279,7 +278,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         source: "Gray's Anatomy, 1918 (near p. 531); Superior Leaflet of Right Atrioventricular Valve - Complete Anatomy, Elsevier; Inferior Leaflet of Right Atrioventricular Valve - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23",
         rows: [
           ['Anterior', 'The largest. Between the opening and the conus arteriosus'],
-          ['Posterior', 'Towards the right and lower edge of the [[right-ventricle|right ventricle]]'],
+          ['Posterior', 'Along the right margin and lower (diaphragmatic) side of the opening'],
           ['Septal', 'Along the interventricular septum'],
         ],
       },
@@ -297,7 +296,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         title: 'Where to listen',
         source: "Right Atrioventricular Valve - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23; Valves of the Heart (TeachMeAnatomy)",
         rows: [
-          ['Place', 'Lower left edge of the [[sternum|sternum]], 4th intercostal space'],
+          ['Place', 'Lower left edge of the [[sternum|sternum]], about the 4th intercostal space'],
           ['Sound', 'Closes with the [[mitral-valve|mitral valve]] at the start of systole: the first heart sound'],
         ],
       },
@@ -320,7 +319,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         source: "Gray's Anatomy, 1918 (near p. 525); Pericardium - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 22; Left Lung - Complete Anatomy, Elsevier; Pericardiacophrenic Veins - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 23; Pericardium (TeachMeAnatomy)",
         rows: [
           ['In front', '[[sternum|Sternum]], with the edges of the lungs and pleura between'],
-          ['Bare area', 'Lower left [[sternum|sternum]] and 4th and 5th left costal cartilages, with no lung in front'],
+          ['Bare area', 'Lower left part of the [[sternum|sternum]] and the nearby costal cartilages (about the 4th and 5th), with no lung in front'],
           ['Behind', 'Main bronchi, [[oesophagus|oesophagus]], descending [[aortic-arch|aorta]]'],
           ['Each side', 'Pleura and lung. The phrenic nerve and pericardiacophrenic vessels run between pericardium and pleura'],
           ['Below', 'Central tendon of the [[diaphragm|diaphragm]], joined to it'],
