@@ -1,4 +1,5 @@
 import type { DetailField } from '../types/anatomy';
+import { DUCT_CARDS } from './examDucts';
 import { ORGAN_CARDS } from './examOrgans';
 import { PULSE_CARDS } from './examPulses';
 
@@ -27,6 +28,7 @@ const WIKI_RADIAL = 'Wikipedia, Radial artery';
 export const EXAM_CARDS: Record<string, ExamCard> = {
   ...ORGAN_CARDS,
   ...PULSE_CARDS,
+  ...DUCT_CARDS,
   'biceps-brachii': {
     sections: [
       {
