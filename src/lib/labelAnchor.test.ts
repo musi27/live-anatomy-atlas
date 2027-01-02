@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { describe, expect, it } from 'vitest';
-import { pickLabelTarget } from './labelAnchor';
+import { moveOffButtons, pickLabelTarget } from './labelAnchor';
 
 const view = { width: 400, height: 400 };
 const margins = { top: 16, right: 16, bottom: 56, left: 16 };
@@ -69,5 +69,27 @@ describe('where a label line ends', () => {
   it('is nowhere for a part behind the camera', () => {
     const behind = [new THREE.Vector3(0, 0, 2)];
     expect(pickLabelTarget(behind[0], behind, cameraAt(), view, margins)).toBeNull();
+  });
+});
+
+describe('the label beside the buttons', () => {
+  const undo = { left: 340, top: 12, width: 48, height: 86 };
+  const views = { left: 330, top: 190, width: 62, height: 130 };
+  const limits = { left: 12, minTop: 12, maxBottom: 388 };
+  const label = (top: number, left = 300) => ({ left, top, width: 88, height: 45 });
+
+  it('stays where no button covers it', () => {
+    expect(moveOffButtons(label(120), [undo, views], limits)).toEqual({ left: 300, top: 120 });
+    expect(moveOffButtons(label(40, 20), [undo, views], limits)).toEqual({ left: 20, top: 40 });
+  });
+
+  it('moves to the nearest free height', () => {
+    expect(moveOffButtons(label(70), [undo, views], limits)).toEqual({ left: 300, top: 106 });
+    expect(moveOffButtons(label(180), [undo, views], limits)).toEqual({ left: 300, top: 137 });
+  });
+
+  it('moves to the left when there is no free height', () => {
+    const tall = { left: 340, top: 0, width: 48, height: 400 };
+    expect(moveOffButtons(label(70), [tall], limits)).toEqual({ left: 244, top: 70 });
   });
 });

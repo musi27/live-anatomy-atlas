@@ -39,7 +39,7 @@ import { getLimbView } from '../lib/limbViews';
 import { getCtHeights, getCtRegion } from '../lib/ctRegions';
 import { getMri } from '../lib/mriScans';
 import { IS_FEMALE } from '../data/body';
-import { pickLabelTarget } from '../lib/labelAnchor';
+import { moveOffButtons, pickLabelTarget } from '../lib/labelAnchor';
 import { attachmentMuscleName, getAttachmentKind } from '../data/attachments';
 import { bareBone, getLandmarks, isKeyLandmark, isSamePlace, landmarkKey, type Landmark } from '../data/landmarks';
 import { isInView, LandmarkDots, type LandmarkDot } from './LandmarkDots';
@@ -1287,7 +1287,17 @@ const CalloutProjector: React.FC<{
       labelX = Math.max(padLeft, Math.min(maxX, idealRightEdge - labelW));
     }
 
-    const labelY = Math.max(padTop, Math.min(size.height - labelH - padBot, ay - labelH * 0.5 - 10));
+    let labelY = Math.max(padTop, Math.min(size.height - labelH - padBot, ay - labelH * 0.5 - 10));
+    const origin = overlay.getBoundingClientRect();
+    const buttons = [...(overlay.closest('.scene-area')?.querySelectorAll('[data-over-model]') ?? [])].map((el) => {
+      const { left, top, width, height } = el.getBoundingClientRect();
+      return { left: left - origin.left, top: top - origin.top, width, height };
+    });
+    ({ left: labelX, top: labelY } = moveOffButtons(
+      { left: labelX, top: labelY, width: labelW, height: labelH },
+      buttons,
+      { left: padLeft, minTop: 12, maxBottom: size.height - 12 }
+    ));
     const labelCenterY = labelY + labelH * 0.5;
 
     const edgeX = placeRight ? labelX : labelX + labelW;

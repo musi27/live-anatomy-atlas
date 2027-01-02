@@ -1484,6 +1484,7 @@ export default function App() {
               : showsUndoIcons && !fillsPhone && (
                   // A phone on its side does show the Move / Rotate pad, on the right, so the left corner is the free one
                   <div
+                    data-over-model
                     className={`absolute right-3 z-10 ${
                       comparesCt ? 'top-1.5' : `[@media(max-height:500px)]:right-auto [@media(max-height:500px)]:left-3 ${slice ? 'below-slice-bar' : 'top-3'}`
                     }`}
@@ -1618,7 +1619,7 @@ export default function App() {
 
               <div className="flex flex-wrap items-center justify-end gap-2 ml-auto">
                 {/* Camera view presets (Front, Back, Lateral, Medial) right next to key hints */}
-                {!showsFlatSlice && <div
+                {!showsFlatSlice && <div data-over-model
                   className={`${slice && activeTab !== 'quiz' ? '' : 'camera-views'} view-bar pointer-events-auto rounded-md border border-atlas-border bg-atlas-panel p-0.5 text-xs shadow-sm ${
                     mobileSheetSnap === 'full' && !showsPhoneLayers ? 'hidden rails:inline-flex' : 'inline-flex'
                   }`}

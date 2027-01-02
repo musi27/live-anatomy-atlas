@@ -90,3 +90,36 @@ export function pickLabelTarget(
     last && Math.hypot(last.x - best.x, last.y - best.y) <= STAY_WITHIN * Math.min(view.width, view.height);
   return { ...(stays ? last : best), span: { minX, maxX } };
 }
+
+export interface ScreenBox {
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+}
+
+const BUTTON_GAP = 8;
+
+/**
+ * Where to put the label so that no buttons cover it: as far up or down as needed, or to the left of them
+ * when there is no free height between `minTop` and `maxBottom`.
+ */
+export function moveOffButtons(
+  label: ScreenBox,
+  buttons: ScreenBox[],
+  limits: { left: number; minTop: number; maxBottom: number }
+): { left: number; top: number } {
+  const isCovered = (left: number, top: number) => (b: ScreenBox) =>
+    left < b.left + b.width && left + label.width > b.left && top < b.top + b.height && top + label.height > b.top;
+  const covering = buttons.filter(isCovered(label.left, label.top));
+  if (covering.length === 0) return { left: label.left, top: label.top };
+
+  const tops = buttons
+    .flatMap((b) => [b.top - label.height - BUTTON_GAP, b.top + b.height + BUTTON_GAP])
+    .filter((top) => top >= limits.minTop && top + label.height <= limits.maxBottom)
+    .filter((top) => !buttons.some(isCovered(label.left, top)))
+    .sort((a, b) => Math.abs(a - label.top) - Math.abs(b - label.top));
+  if (tops.length > 0) return { left: label.left, top: tops[0] };
+  const left = Math.min(...covering.map((b) => b.left)) - label.width - BUTTON_GAP;
+  return { left: Math.max(limits.left, left), top: label.top };
+}
