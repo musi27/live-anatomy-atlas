@@ -369,7 +369,7 @@
         "relation": "supplied_by",
         "target": "axillary-artery",
         "note": "via the thoracodorsal artery, from the subscapular artery",
-        "source": "Wikipedia, Latissimus dorsi muscle",
+        "source": "Muscle Atlas, University of Washington (latissimus-dorsi); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Latissimus dorsi muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -386,7 +386,7 @@
       {
         "field": "origin",
         "text": "Spinous processes from T7 down, thoracolumbar fascia, iliac crest, the lower three or four ribs and the inferior angle of the [[scapula|scapula]].",
-        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (lat); Wikipedia, Latissimus dorsi muscle",
+        "source": "Muscle Atlas, University of Washington (latissimus-dorsi); TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (lat); Wikipedia, Latissimus dorsi muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -436,7 +436,7 @@
         "relation": "supplied_by",
         "target": "subclavian-artery",
         "note": "via the dorsal scapular artery",
-        "source": "Wikipedia, Levator scapulae muscle",
+        "source": "Muscle Atlas, University of Washington (levator-scapulae); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Levator scapulae muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -714,7 +714,7 @@
         "relation": "supplied_by",
         "target": "subclavian-artery",
         "note": "via the suprascapular artery",
-        "source": "Wikipedia, Infraspinatus muscle",
+        "source": "Muscle Atlas, University of Washington (infraspinatus); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Infraspinatus muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -722,7 +722,7 @@
         "relation": "supplied_by",
         "target": "axillary-artery",
         "note": "via the circumflex scapular artery",
-        "source": "Wikipedia, Infraspinatus muscle",
+        "source": "Muscle Atlas, University of Washington (infraspinatus); Wikipedia, Infraspinatus muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -788,8 +788,8 @@
       {
         "relation": "supplied_by",
         "target": "axillary-artery",
-        "note": "via the posterior circumflex humeral and circumflex scapular arteries",
-        "source": "Wikipedia, Teres minor muscle",
+        "note": "via the circumflex scapular artery, and the posterior circumflex humeral artery",
+        "source": "Muscle Atlas, University of Washington (teres-minor); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Arterial supply of the tendinous rotator cuff insertions, 2012 (abstract, PubMed 22984792); Wikipedia, Teres minor muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -814,7 +814,7 @@
       {
         "field": "origin",
         "text": "Upper two-thirds of the lateral border of the [[scapula|scapula]], on the back.",
-        "source": "TeachMeAnatomy, intrinsic; Wikipedia, Teres minor muscle",
+        "source": "Upper Extremity Muscle Table, Loyola University Chicago (PDF); Muscle Atlas, University of Washington (teres-minor); Gray's Anatomy, 1918 (near p. 440); TeachMeAnatomy, intrinsic; Wikipedia, Teres minor muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -934,7 +934,7 @@
         "relation": "supplied_by",
         "target": "axillary-artery",
         "note": "via the subscapular artery and its circumflex scapular branch",
-        "source": "Wikipedia, Teres major muscle",
+        "source": "Muscle Atlas, University of Washington (teres-major); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Teres major muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -1115,7 +1115,7 @@
       {
         "field": "insertion",
         "text": "Medial side of the middle of the [[humerus|humerus]].",
-        "source": "TeachMeAnatomy, upper arm; Wikipedia, Coracobrachialis muscle",
+        "source": "Muscle Atlas, University of Washington (coracobrachialis); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 442); TeachMeAnatomy, upper arm; Wikipedia, Coracobrachialis muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -1321,7 +1321,8 @@
       {
         "relation": "supplied_by",
         "target": "profunda-brachii-artery",
-        "source": "Wikipedia, Anconeus muscle",
+        "note": "via the middle collateral artery",
+        "source": "Muscle Atlas, University of Washington (anconeus); The Anconeus Muscle Free Flap, Archives of Plastic Surgery, 2017; Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Anconeus muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -1329,7 +1330,7 @@
         "relation": "supplied_by",
         "target": "common-interosseous-artery",
         "note": "via the recurrent interosseous artery",
-        "source": "Wikipedia, Anconeus muscle",
+        "source": "Muscle Atlas, University of Washington (anconeus); The Anconeus Muscle Free Flap, Archives of Plastic Surgery, 2017; Wikipedia, Anconeus muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1451,7 +1452,14 @@
       {
         "relation": "supplied_by",
         "target": "ulnar-artery",
-        "source": "Wikipedia, Flexor carpi radialis muscle",
+        "source": "Muscle Atlas, University of Washington (flexor-carpi-radialis); TeachMeAnatomy, anterior forearm; Wikipedia, Flexor carpi radialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "source": "Upper Extremity Muscle Table, Loyola University Chicago (PDF); TeachMeAnatomy, anterior forearm",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1508,7 +1516,7 @@
       {
         "relation": "supplied_by",
         "target": "ulnar-artery",
-        "source": "Wikipedia, Palmaris longus muscle",
+        "source": "Muscle Atlas, University of Washington (palmaris-longus); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Palmaris longus muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1626,14 +1634,14 @@
       {
         "relation": "supplied_by",
         "target": "ulnar-artery",
-        "source": "TeachMeAnatomy, anterior forearm",
+        "source": "Muscle Atlas, University of Washington (flexor-digitorum-superficialis); Upper Extremity Muscle Table, Loyola University Chicago (PDF); TeachMeAnatomy, anterior forearm",
         "status": "draft",
         "reviewed_by": null
       },
       {
         "relation": "supplied_by",
         "target": "radial-artery",
-        "source": "TeachMeAnatomy, anterior forearm; Wikipedia, Flexor digitorum superficialis muscle",
+        "source": "Upper Extremity Muscle Table, Loyola University Chicago (PDF); TeachMeAnatomy, anterior forearm; Wikipedia, Flexor digitorum superficialis muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1695,7 +1703,14 @@
         "relation": "supplied_by",
         "target": "common-interosseous-artery",
         "note": "via the anterior interosseous artery",
-        "source": "Wikipedia, Flexor digitorum profundus muscle",
+        "source": "Muscle Atlas, University of Washington (flexor-digitorum-profundus); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Flexor digitorum profundus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "ulnar-artery",
+        "source": "Muscle Atlas, University of Washington (flexor-digitorum-profundus); Upper Extremity Muscle Table, Loyola University Chicago (PDF)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1753,7 +1768,7 @@
         "relation": "supplied_by",
         "target": "common-interosseous-artery",
         "note": "via the anterior interosseous artery",
-        "source": "Wikipedia, Flexor pollicis longus muscle",
+        "source": "Muscle Atlas, University of Washington (flexor-pollicis-longus); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Flexor pollicis longus muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1811,7 +1826,7 @@
         "relation": "supplied_by",
         "target": "common-interosseous-artery",
         "note": "via the anterior interosseous artery",
-        "source": "Wikipedia, Pronator quadratus muscle",
+        "source": "Muscle Atlas, University of Washington (pronator-quadratus); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Pronator quadratus muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2125,7 +2140,7 @@
       {
         "relation": "supplied_by",
         "target": "ulnar-artery",
-        "source": "Wikipedia, Extensor carpi ulnaris muscle",
+        "source": "Muscle Atlas, University of Washington (extensor-carpi-ulnaris); StatPearls: Forearm Extensor Carpi Ulnaris Muscle (abstract, PubMed 30969582); Wikipedia, Extensor carpi ulnaris muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -2133,7 +2148,7 @@
         "relation": "supplied_by",
         "target": "common-interosseous-artery",
         "note": "via the posterior interosseous artery",
-        "source": "Gray's Anatomy, 1918 (near p. 597)",
+        "source": "Upper Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 597)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2445,16 +2460,9 @@
       },
       {
         "relation": "supplied_by",
-        "target": "superficial-palmar-arch",
-        "source": "Wikipedia, Abductor pollicis brevis muscle",
-        "status": "draft",
-        "reviewed_by": null
-      },
-      {
-        "relation": "supplied_by",
         "target": "radial-artery",
         "note": "via the superficial palmar branch",
-        "source": "Gray's Anatomy, 1918 (near p. 594)",
+        "source": "Muscle Atlas, University of Washington (abductor-pollicis-brevis); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 594)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2504,16 +2512,9 @@
       },
       {
         "relation": "supplied_by",
-        "target": "superficial-palmar-arch",
-        "source": "Wikipedia, Opponens pollicis muscle",
-        "status": "draft",
-        "reviewed_by": null
-      },
-      {
-        "relation": "supplied_by",
         "target": "radial-artery",
         "note": "via the superficial palmar branch",
-        "source": "Gray's Anatomy, 1918 (near p. 594)",
+        "source": "Muscle Atlas, University of Washington (opponens-pollicis); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 594)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2573,16 +2574,9 @@
       },
       {
         "relation": "supplied_by",
-        "target": "superficial-palmar-arch",
-        "source": "Wikipedia, Flexor pollicis brevis muscle",
-        "status": "draft",
-        "reviewed_by": null
-      },
-      {
-        "relation": "supplied_by",
         "target": "radial-artery",
         "note": "via the superficial palmar branch",
-        "source": "Gray's Anatomy, 1918 (near p. 594)",
+        "source": "Muscle Atlas, University of Washington (flexor-pollicis-brevis); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 594)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2632,7 +2626,7 @@
       {
         "relation": "supplied_by",
         "target": "deep-palmar-arch",
-        "source": "Wikipedia, Adductor pollicis muscle",
+        "source": "Muscle Atlas, University of Washington (adductor-pollicis); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Adductor pollicis muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2686,7 +2680,7 @@
       {
         "relation": "supplied_by",
         "target": "ulnar-artery",
-        "source": "Wikipedia, Abductor digiti minimi muscle of the hand",
+        "source": "Muscle Atlas, University of Washington (abductor-digiti-minimi); Muscle Atlas, University of Washington (flexor-digiti-minimi-brevis); Muscle Atlas, University of Washington (opponens-digiti-minimi); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Abductor digiti minimi muscle of the hand",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2748,14 +2742,14 @@
         "relation": "supplied_by",
         "target": "superficial-palmar-arch",
         "note": "with its common palmar digital arteries",
-        "source": "Wikipedia, Lumbricals of the hand",
+        "source": "Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Lumbricals of the hand",
         "status": "draft",
         "reviewed_by": null
       },
       {
         "relation": "supplied_by",
         "target": "deep-palmar-arch",
-        "source": "Wikipedia, Lumbricals of the hand",
+        "source": "Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Lumbricals of the hand",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2806,7 +2800,7 @@
         "relation": "supplied_by",
         "target": "radial-artery",
         "note": "via the dorsal metacarpal arteries",
-        "source": "Wikipedia, Dorsal interossei of the hand",
+        "source": "Muscle Atlas, University of Washington (interosseous-muscles-dorsal); Wikipedia, Dorsal interossei of the hand",
         "status": "draft",
         "reviewed_by": null
       },
@@ -2814,7 +2808,7 @@
         "relation": "supplied_by",
         "target": "deep-palmar-arch",
         "note": "via the palmar metacarpal arteries",
-        "source": "Wikipedia, Dorsal interossei of the hand",
+        "source": "Muscle Atlas, University of Washington (interosseous-muscles-dorsal); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Dorsal interossei of the hand",
         "status": "draft",
         "reviewed_by": null
       }
@@ -2865,7 +2859,7 @@
         "relation": "supplied_by",
         "target": "deep-palmar-arch",
         "note": "via the palmar metacarpal arteries",
-        "source": "Wikipedia, Palmar interossei muscles",
+        "source": "Muscle Atlas, University of Washington (interosseous-muscles-palmar); Upper Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Palmar interossei muscles",
         "status": "draft",
         "reviewed_by": null
       }

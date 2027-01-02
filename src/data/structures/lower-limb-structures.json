@@ -897,22 +897,22 @@
       },
       {
         "field": "insertion",
-        "text": "Superior border of the greater trochanter of the [[femur|femur]]; innervated by nerve to piriformis (S1–S2).",
+        "text": "Superior border of the greater trochanter of the [[femur|femur]].",
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur; StatPearls: Anatomy, Abdomen and Pelvis: Bones (Ilium, Ischium, and Pubis)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
         "field": "action",
-        "text": "Laterally rotates the thigh at the hip, and abducts it.",
-        "source": "Muscles of the Gluteal Region - TeachMeAnatomy",
+        "text": "Laterally rotates the thigh when the hip is straight, and abducts it when the hip is bent.",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Muscle Atlas, University of Washington (piriformis); Muscles of the Gluteal Region - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": null
       },
       {
         "field": "nerve_supply",
-        "text": "Nerve to piriformis (S1, S2).",
-        "source": "Muscles of the Gluteal Region - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (pfo)",
+        "text": "Nerve to piriformis (S1, S2; some books add L5).",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Muscle Atlas, University of Washington (piriformis); Muscles of the Gluteal Region - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (pfo)",
         "status": "draft",
         "reviewed_by": null
       },
@@ -948,15 +948,7 @@
         "relation": "supplied_by",
         "target": "internal-iliac-artery",
         "note": "via the iliolumbar artery",
-        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Iliopsoas",
-        "status": "draft",
-        "reviewed_by": null
-      },
-      {
-        "relation": "supplied_by",
-        "target": "deep-femoral-artery",
-        "note": "via the medial circumflex femoral artery",
-        "source": "Wikipedia, Iliopsoas",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 621); Wikipedia, Iliopsoas",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1178,7 +1170,7 @@
       {
         "relation": "supplied_by",
         "target": "deep-femoral-artery",
-        "source": "Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor longus muscle",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor longus muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -1186,7 +1178,7 @@
         "relation": "supplied_by",
         "target": "internal-iliac-artery",
         "note": "via the obturator artery",
-        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
+        "source": "Muscle Atlas, University of Washington (adductor-longus); Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1242,7 +1234,7 @@
       {
         "relation": "supplied_by",
         "target": "deep-femoral-artery",
-        "source": "Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor brevis muscle",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor brevis muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -1250,7 +1242,7 @@
         "relation": "supplied_by",
         "target": "internal-iliac-artery",
         "note": "via the obturator artery",
-        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
+        "source": "Muscle Atlas, University of Washington (adductor-brevis); Lower Extremity Muscle Table, Loyola University Chicago (PDF); Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1318,7 +1310,7 @@
         "relation": "supplied_by",
         "target": "deep-femoral-artery",
         "note": "via the perforating arteries",
-        "source": "Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor magnus muscle",
+        "source": "Muscle Atlas, University of Washington (adductor-magnus); Lower Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor magnus muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -1326,7 +1318,7 @@
         "relation": "supplied_by",
         "target": "internal-iliac-artery",
         "note": "via the obturator artery",
-        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
+        "source": "Muscle Atlas, University of Washington (adductor-magnus); Lower Extremity Muscle Table, Loyola University Chicago (PDF); Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1376,7 +1368,7 @@
         "relation": "supplied_by",
         "target": "deep-femoral-artery",
         "note": "via the medial circumflex femoral artery",
-        "source": "Gray's Anatomy, 1918 (near p. 631); Wikipedia, Gracilis muscle",
+        "source": "The Gracilis Muscle Reappraised, Journal of Clinical Medicine, 2026; Lower Extremity Muscle Table, Loyola University Chicago (PDF); Muscle Atlas, University of Washington (gracilis); Gray's Anatomy, 1918 (near p. 631); Wikipedia, Gracilis muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -1384,7 +1376,7 @@
         "relation": "supplied_by",
         "target": "internal-iliac-artery",
         "note": "via the obturator artery",
-        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
+        "source": "Muscle Atlas, University of Washington (gracilis); Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -1393,7 +1385,7 @@
       {
         "field": "origin",
         "text": "Body and inferior ramus of the pubis, and the ramus of the ischium.",
-        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (grac); Wikipedia, Gracilis muscle",
+        "source": "Muscle Atlas, University of Washington (gracilis); Morphological Variability of the Thigh Muscle Traps in an Ultrasound, Journal of Clinical Medicine, 2025; Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (grac); Wikipedia, Gracilis muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -1850,7 +1842,7 @@
       {
         "field": "action",
         "text": "Everts and plantarflexes the foot.",
-        "source": "Muscles in the Lateral Compartment of the Leg - TeachMeAnatomy; Master Muscle List (perb) - Loyola University Chicago",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Muscle Atlas, University of Washington (peroneus-brevis); Muscles in the Lateral Compartment of the Leg - TeachMeAnatomy; Master Muscle List (perb) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": null
       },
@@ -2113,7 +2105,7 @@
         "relation": "supplied_by",
         "target": "posterior-tibial-artery",
         "note": "via the fibular artery",
-        "source": "Wikipedia, Flexor hallucis longus muscle",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Muscle Atlas, University of Washington (flexor-hallucis-longus); Wikipedia, Flexor hallucis longus muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3152,7 +3144,7 @@
       {
         "relation": "supplied_by",
         "target": "dorsalis-pedis-artery",
-        "source": "Wikipedia, Extensor hallucis brevis muscle",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Extensor hallucis brevis muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3267,7 +3259,7 @@
         "relation": "supplied_by",
         "target": "posterior-tibial-artery",
         "note": "via the lateral plantar artery",
-        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed)",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3380,7 +3372,7 @@
         "relation": "supplied_by",
         "target": "internal-iliac-artery",
         "note": "via the inferior gluteal artery",
-        "source": "Muscles of the Gluteal Region - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 621)",
+        "source": "Muscle Atlas, University of Washington (superior-gemellus); Muscle Atlas, University of Washington (inferior-gemellus); Muscles of the Gluteal Region - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 621)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3439,7 +3431,7 @@
         "relation": "supplied_by",
         "target": "posterior-tibial-artery",
         "note": "via the medial plantar artery",
-        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed)",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed)",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3497,7 +3489,7 @@
         "relation": "supplied_by",
         "target": "posterior-tibial-artery",
         "note": "via the medial and lateral plantar arteries",
-        "source": "Wikipedia, Lumbricals of the foot",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Lumbricals of the foot",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3663,8 +3655,8 @@
       {
         "relation": "supplied_by",
         "target": "internal-iliac-artery",
-        "note": "via the inferior gluteal artery",
-        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Internal obturator muscle",
+        "note": "via the internal pudendal and inferior gluteal arteries",
+        "source": "Muscle Atlas, University of Washington (obturator-internus); Lower Extremity Muscle Table, Loyola University Chicago (PDF); Gray's Anatomy, 1918 (near p. 618); Gray's Anatomy, 1918 (near p. 621); Wikipedia, Internal obturator muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3828,17 +3820,17 @@
     "facts": [
       {
         "relation": "supplied_by",
-        "target": "internal-iliac-artery",
-        "note": "via the inferior gluteal artery",
-        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Quadratus femoris muscle",
+        "target": "deep-femoral-artery",
+        "note": "via the medial circumflex femoral artery",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Wikipedia, Quadratus femoris muscle",
         "status": "draft",
         "reviewed_by": null
       },
       {
         "relation": "supplied_by",
-        "target": "deep-femoral-artery",
-        "note": "via the medial circumflex femoral artery",
-        "source": "Wikipedia, Quadratus femoris muscle",
+        "target": "internal-iliac-artery",
+        "note": "via the inferior gluteal artery",
+        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Quadratus femoris muscle",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3896,7 +3888,7 @@
         "relation": "supplied_by",
         "target": "posterior-tibial-artery",
         "note": "directly and through the plantar arteries",
-        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed); Elsevier, quadratus plantae",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed); Elsevier, quadratus plantae",
         "status": "draft",
         "reviewed_by": null
       }
@@ -3957,8 +3949,8 @@
       {
         "relation": "supplied_by",
         "target": "deep-femoral-artery",
-        "note": "via the lateral circumflex femoral artery",
-        "source": "Wikipedia, Tensor fasciae latae muscle",
+        "note": "via the ascending branch of the lateral circumflex femoral artery",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF); Anatomical Ignorance Resulting in Iatrogenic Causes of Human Morbidity, Cureus, 2024; Muscle Atlas, University of Washington (tensor-fascia-lata); Wikipedia, Tensor fasciae latae muscle",
         "status": "draft",
         "reviewed_by": null
       },
@@ -3966,7 +3958,7 @@
         "relation": "supplied_by",
         "target": "internal-iliac-artery",
         "note": "via the superior gluteal artery",
-        "source": "Wikipedia, Tensor fasciae latae muscle",
+        "source": "Muscle Atlas, University of Washington (tensor-fascia-lata); Wikipedia, Tensor fasciae latae muscle",
         "status": "draft",
         "reviewed_by": null
       }

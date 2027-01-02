@@ -8,9 +8,9 @@ export const PULSE_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Where to feel the pulse',
-        source: "Common Carotid Artery - Course, Branches & 3D Model, TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 1290); Gray's Anatomy, 1918 (near p. 551); Gray's Anatomy, 1918 (near p. 550); Gray's Anatomy, 1918 (near p. 564)",
+        source: "Common Carotid Artery - Course, Branches & 3D Model, TeachMeAnatomy; Carotid pulse, Loyola University Chicago (LUMEN); Carotid pulse, Toronto Metropolitan University; Gray's Anatomy, 1918 (near p. 1290); Gray's Anatomy, 1918 (near p. 551); Gray's Anatomy, 1918 (near p. 550); Gray's Anatomy, 1918 (near p. 564)",
         rows: [
-          ['Where', 'Just in front of the edge of [[sternocleidomastoid|sternocleidomastoid]], in the carotid triangle'],
+          ['Where', 'Between the windpipe and the front edge of [[sternocleidomastoid|sternocleidomastoid]], level with the [[thyroid-cricoid-cartilage|cricoid cartilage]]'],
           ['Press against', 'Transverse processes of the [[cervical-vertebrae|cervical vertebrae]]'],
           ['Medial', '[[thyroid-gland|Thyroid gland]], larynx, pharynx'],
           ['Lateral', '[[internal-jugular-vein|Internal jugular vein]]. The [[vagus-nerve|vagus nerve]] is between and behind them'],
@@ -54,7 +54,6 @@ export const PULSE_CARDS: Record<string, ExamCard> = {
           ['Lateral', '[[coracobrachialis|Coracobrachialis]]'],
           ['Medial', 'Axillary vein, with the [[ulnar-nerve|ulnar nerve]] between'],
           ['Behind', '[[subscapularis|Subscapularis]], then the tendons of [[latissimus-dorsi|latissimus dorsi]] and [[teres-major|teres major]]'],
-          ['Also', 'Below the middle of the [[clavicle|clavicle]], just medial to the coracoid process'],
         ],
       },
     ],
@@ -124,10 +123,10 @@ export const PULSE_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Where to feel the pulse',
-        source: "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1342); Posterior tibial pulse - GPnotebook; Tarsal Tunnel - Borders, Contents & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 638); Gray's Anatomy, 1918 (near p. 637)",
+        source: "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1342); Posterior tibial pulse - GPnotebook; Posterior tibial pulse, QUT podiatric anatomy; Tarsal Tunnel - Borders, Contents & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 638); Gray's Anatomy, 1918 (near p. 637)",
         rows: [
           ['Where', 'Behind and below the medial malleolus'],
-          ['How far back', 'About a third of the way from the malleolus to the point of the heel'],
+          ['How far back', 'Between a third and halfway from the malleolus to the heel'],
           ['In front', 'Tendons of [[tibialis-posterior|tibialis posterior]] and [[flexor-digitorum-longus|flexor digitorum longus]]'],
           ['Behind', '[[tibial-nerve|Tibial nerve]], then the tendon of [[flexor-hallucis-longus|flexor hallucis longus]]'],
           ['Roof', '[[flexor-retinaculum-ankle|Flexor retinaculum]]'],
@@ -147,10 +146,10 @@ export const PULSE_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Where to feel the pulse',
-        source: "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 636); The incidence of congenitally absent foot pulses. (Ann R Coll Surg Engl 1990, PubMed abstract)",
+        source: "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 636); Dorsalis Pedis Artery - Complete Anatomy, Elsevier; Dorsalis pedis artery in 20 limbs (2024); The incidence of congenitally absent foot pulses. (Ann R Coll Surg Engl 1990, PubMed abstract)",
         rows: [
           ['Where', 'Top of the foot, just lateral to the tendon of [[extensor-hallucis-longus|extensor hallucis longus]]'],
-          ['Lateral', 'First tendon of [[extensor-digitorum-longus|extensor digitorum longus]], and the [[deep-fibular-nerve|deep fibular nerve]]'],
+          ['Lateral', 'First tendon of [[extensor-digitorum-longus|extensor digitorum longus]]. The [[deep-fibular-nerve|deep fibular nerve]] is usually lateral too, but can cross or lie medial'],
           ['Floor', '[[talus|Talus]], [[navicular-bone|navicular]], intermediate cuneiform'],
           ['Can be missing', 'On one or both sides in about 3% of healthy young people'],
         ],
@@ -161,9 +160,9 @@ export const PULSE_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Where to feel the pulse',
-        source: "Gray's Anatomy, 1918 (near p. 1313)",
+        source: "Gray's Anatomy, 1918 (near p. 1313); Palpation of the aorta, American Family Physician (1999); Palpation of the abdominal aorta - GPnotebook",
         rows: [
-          ['Where', 'Midline, above the navel. Needs deep pressure, and is easiest in thin people'],
+          ['Where', 'Above the navel, in the midline or just to its left. Needs deep pressure, and is easiest in thin people'],
         ],
       },
     ],
