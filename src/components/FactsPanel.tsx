@@ -41,6 +41,8 @@ import { IS_FEMALE } from '../data/body';
 import { NERVE_NOTE_SHOWN, SHARED_NERVE_NOTE_SHOWN } from '../data/femaleRecords';
 import femaleSources from '../data/generated/female-sources.json';
 import { RichText } from './RichText';
+import { ExamRows, FactSections, type CardSection } from './FactSections';
+import { EXAM_CARDS } from '../data/examSections';
 import { rootsParts } from '../lib/rootsWording';
 import { correctName } from '../lib/partNames';
 import { SelectionBar } from './SelectionBar';
@@ -441,13 +443,6 @@ const FactLabel: React.FC<{ children: string }> = ({ children }) => (
   <dt className={`font-bold ${LABEL_COLOURS[children] ?? 'text-atlas-ink'}`}>{children}</dt>
 );
 
-const FactRow: React.FC<{ label: string; children: React.ReactNode }> = ({ label, children }) => (
-  <div className="py-2">
-    <FactLabel>{label}</FactLabel>
-    <dd className="text-atlas-ink leading-relaxed space-y-1">{children}</dd>
-  </div>
-);
-
 const IconButton: React.FC<{
   label: string;
   title?: string;
@@ -799,7 +794,12 @@ export const FactsPanel: React.FC<FactsPanelProps> = ({
       : [];
   const uniqueSameNervePeers = Array.from(new Map(sameNervePeers.map((p) => [p.id, p])).values());
 
-  const uniqueSources = splitSources([...rec.facts.map((f) => f.source), ...rec.details.map((d) => d.source)]);
+  const exam = EXAM_CARDS[rec.id];
+  const uniqueSources = splitSources([
+    ...rec.facts.map((f) => f.source),
+    ...rec.details.map((d) => d.source),
+    ...(exam?.sections.map((s) => s.source) ?? []),
+  ]);
 
   const regionName = REGION_LABELS.get(rec.region) ?? rec.region;
 
@@ -887,13 +887,7 @@ export const FactsPanel: React.FC<FactsPanelProps> = ({
   }
   if (drainsTo.length > 0) keyFacts.push([rec.type === 'lymph' ? 'Next nodes' : 'Drains into', links(targets(drainsTo))]);
 
-  // What matters in theatre comes first. A structure with no surgical note leads with what its injury does
-  const lead = (['surgical_notes', 'injury_deficit'] as const).find(has);
   const hasEnds = has('origin') && has('insertion');
-  const inOwnPlace = new Set<DetailField>(['nerve_supply', 'roots', 'blood_supply']);
-  if (lead) inOwnPlace.add(lead);
-  if (has('injury_deficit')) inOwnPlace.add('injury_deficit');
-  if (hasEnds) inOwnPlace.add('origin').add('insertion').add('action');
 
   const attachmentSites = rec.type === 'muscle' && matchingAttachments.size > 0 && (
     <div>
@@ -921,20 +915,45 @@ export const FactsPanel: React.FC<FactsPanelProps> = ({
     </div>
   );
 
-  const rows: Array<[string, React.ReactNode]> = [];
-  if (lead === 'surgical_notes' && has('injury_deficit')) rows.push([FIELD_LABELS.injury_deficit, text('injury_deficit')]);
+  // What an anatomy exam asks for comes first, surgery near the end
+  const sections: CardSection[] = [];
+  const add = (title: string, body: React.ReactNode) => sections.push({ title, body: <div className="space-y-1">{body}</div> });
+  const inOwnPlace = new Set<DetailField>(['nerve_supply', 'roots', 'blood_supply', 'surgical_notes', 'variants', ...(exam?.replaces ?? [])]);
+  const addField = (field: DetailField) => {
+    if (has(field) && !inOwnPlace.has(field)) add(FIELD_LABELS[field], text(field));
+    inOwnPlace.add(field);
+  };
+  if (hasEnds) {
+    inOwnPlace.add('origin').add('insertion');
+    sections.push({
+      title: 'Origin and insertion',
+      body: (
+        <div className="space-y-2.5">
+          <dl className="grid grid-cols-2 gap-3">
+            {(['origin', 'insertion'] as const).map((field) => (
+              <div key={field}>
+                <FactLabel>{FIELD_LABELS[field]}</FactLabel>
+                <dd className="space-y-1">{text(field)}</dd>
+              </div>
+            ))}
+          </dl>
+          {attachmentSites}
+        </div>
+      ),
+    });
+  }
+  addField('action');
+  exam?.sections.forEach((s) => add(s.title, <ExamRows rows={s.rows} onSelectStructure={onSelectStructure} />));
+  for (const field of rec.details.map((d) => d.field)) addField(field);
+  if (arteryBranches.length > 0) add('Continuations', names(arteryBranches.map((r) => r.sourceRecord)));
+  if (musclesFedByArtery.length > 0) add('Supplies', names(musclesFedByArtery.map((r) => r.sourceRecord)));
+  if (tributaries.length > 0) add(rec.type === 'lymph' ? 'Receives from' : 'Tributaries', names(tributaries.map((r) => r.sourceRecord)));
   if (nervesAtRiskOnBone.length > 0) {
-    rows.push(['Nerves at risk', links(nervesAtRiskOnBone.map(({ sourceRecord, fact }) => ({ record: sourceRecord, note: fact.note })))]);
+    add('Nerves at risk', links(nervesAtRiskOnBone.map(({ sourceRecord, fact }) => ({ record: sourceRecord, note: fact.note }))));
   }
-  if (bonesAtRiskForNerve.length > 0) rows.push(['Fracture risk', links(targets(bonesAtRiskForNerve))]);
-  if (hasEnds && has('action')) rows.push([FIELD_LABELS.action, text('action')]);
-  const rowsAfterEnds: Array<[string, React.ReactNode]> = [];
-  for (const field of new Set(rec.details.map((d) => d.field))) if (!inOwnPlace.has(field)) rowsAfterEnds.push([FIELD_LABELS[field], text(field)]);
-  if (arteryBranches.length > 0) rowsAfterEnds.push(['Continuations', names(arteryBranches.map((r) => r.sourceRecord))]);
-  if (musclesFedByArtery.length > 0) rowsAfterEnds.push(['Supplies', names(musclesFedByArtery.map((r) => r.sourceRecord))]);
-  if (tributaries.length > 0) {
-    rowsAfterEnds.push([rec.type === 'lymph' ? 'Receives from' : 'Tributaries', names(tributaries.map((r) => r.sourceRecord))]);
-  }
+  if (bonesAtRiskForNerve.length > 0) add('Fracture risk', links(targets(bonesAtRiskForNerve)));
+  for (const field of ['surgical_notes', 'variants'] as const) if (has(field)) add(FIELD_LABELS[field], text(field));
+  if (uniqueSameNervePeers.length > 0) add('Same nerve', names(uniqueSameNervePeers));
 
   const parts = getShownMeshes(rec);
 
@@ -974,13 +993,6 @@ export const FactsPanel: React.FC<FactsPanelProps> = ({
         </dl>
       )}
 
-      {lead && (
-        <dl className="rounded-md border border-atlas-ochre/45 bg-atlas-ochre/10 px-2.5 py-2 text-xs">
-          <FactLabel>{FIELD_LABELS[lead]}</FactLabel>
-          <dd className="text-atlas-ink leading-relaxed space-y-1">{text(lead)}</dd>
-        </dl>
-      )}
-
       {(rec.type === 'bone' || rec.type === 'cartilage') && <LandmarkList {...landmarks} bases={rec.meshes} />}
 
       {/* Derived bidirectional muscles supplied callout for nerves */}
@@ -1008,27 +1020,9 @@ export const FactsPanel: React.FC<FactsPanelProps> = ({
         </div>
       )}
 
-      {(rows.length > 0 || rowsAfterEnds.length > 0 || hasEnds) && (
-        <dl className="divide-y divide-atlas-border border-t border-b border-atlas-border text-xs">
-          {rows.map(([label, value]) => <FactRow key={label} label={label}>{value}</FactRow>)}
-          {hasEnds && (
-            <div className="grid grid-cols-2 gap-3">
-              <FactRow label={FIELD_LABELS.origin}>{text('origin')}</FactRow>
-              <FactRow label={FIELD_LABELS.insertion}>{text('insertion')}</FactRow>
-            </div>
-          )}
-          {rowsAfterEnds.map(([label, value]) => <FactRow key={label} label={label}>{value}</FactRow>)}
-        </dl>
-      )}
+      {sections.length > 0 && <FactSections key={rec.id} sections={sections} />}
 
-      {attachmentSites}
-
-      {/* Last, as it can be a long list */}
-      {uniqueSameNervePeers.length > 0 && (
-        <dl className="border-t border-b border-atlas-border text-xs">
-          <FactRow label="Same nerve">{names(uniqueSameNervePeers)}</FactRow>
-        </dl>
-      )}
+      {!hasEnds && attachmentSites}
 
       {/* The model's own names and the sources, put away until asked for */}
       <div className="flex items-center gap-4 text-xs font-medium text-atlas-muted">

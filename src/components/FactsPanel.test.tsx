@@ -2,6 +2,10 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
 import { getForwardRelations, getReverseRelations, STRUCTURE_RECORDS } from '../lib/anatomyGraph';
+import { EXAM_CARDS } from '../data/examSections';
+import FACT_SOURCES from '../data/factSources.json';
+import { splitSources } from './SourceList';
+import { getStructureById } from '../lib/anatomyGraph';
 import type { SelectedItem } from '../types/anatomy';
 import { FactsPanel } from './FactsPanel';
 
@@ -35,8 +39,9 @@ describe('structure page', () => {
   it('shows every fact and link of every structure once laid out', () => {
     for (const rec of STRUCTURE_RECORDS) {
       const { container, unmount } = show(rec.id);
-      const values = [...container.querySelectorAll('dd')].map((d) => letters(d.textContent!)).join(' ');
+      const values = [...container.querySelectorAll('dd, [data-fact]')].map((d) => letters(d.textContent!)).join(' ');
       for (const d of rec.details) {
+        if (EXAM_CARDS[rec.id]?.replaces?.includes(d.field)) continue;
         const plain = letters(d.text.replace(/\[\[[^\]|]*\|([^\]]*)\]\]/g, '$1'));
         expect(values.includes(plain), `${rec.id}: ${d.field}`).toBe(true);
       }
@@ -53,14 +58,42 @@ describe('structure page', () => {
     }
   }, 60000);
 
-  it('puts surgery before the anatomy, and what an injury does where there is no surgical note', () => {
+  const headings = () => screen.getAllByRole('button').filter((b) => b.closest('h3'));
+
+  it('puts exam facts before surgery, with only the first heading open', () => {
     show('biceps-brachii');
-    const labels = [...document.querySelectorAll('dt')].map((d) => d.textContent);
-    expect(labels).toEqual(['Nerve supply', 'Blood supply', 'In surgery', 'Action', 'Origin', 'Insertion', 'Variants', 'Same nerve']);
+    expect(headings().map((b) => b.textContent)).toEqual(['Origin and insertion', 'Action', 'Relations', 'In surgery', 'Variants', 'Same nerve']);
     cleanup();
-    const rec = STRUCTURE_RECORDS.find((r) => r.type === 'nerve' && r.details.some((d) => d.field === 'injury_deficit') && !r.details.some((d) => d.field === 'surgical_notes' || d.field === 'roots'))!;
-    show(rec.id);
-    expect(document.querySelector('dt')!.textContent).toBe('Injury & deficit');
+    for (const rec of STRUCTURE_RECORDS) {
+      show(rec.id);
+      const open = headings().map((b) => b.getAttribute('aria-expanded'));
+      expect(open.filter((x) => x === 'true').length, rec.id).toBe(open.length ? 1 : 0);
+      expect(new Set(headings().map((b) => b.textContent)).size, rec.id).toBe(open.length);
+      cleanup();
+    }
+  }, 60000);
+
+  it('opens and closes a heading, without closing the others', () => {
+    show('pancreas');
+    const bursa = () => screen.getByRole('button', { name: 'Omental bursa' });
+    const body = document.getElementById(bursa().getAttribute('aria-controls')!)!;
+    expect(body.hidden).toBe(true);
+    fireEvent.click(bursa());
+    expect(body.hidden).toBe(false);
+    expect(headings()[0].getAttribute('aria-expanded')).toBe('true');
+    fireEvent.click(bursa());
+    expect(body.hidden).toBe(true);
+  });
+
+  it('links the sample cards to structures and sources that exist', () => {
+    const links = FACT_SOURCES as Record<string, string>;
+    for (const [id, card] of Object.entries(EXAM_CARDS)) {
+      expect(getStructureById(id), id).toBeTruthy();
+      for (const s of card.sections) {
+        for (const source of splitSources([s.source])) expect(links[source], source).toMatch(/^https:/);
+        for (const [, text] of s.rows) for (const m of text.matchAll(/\[\[([^|]+)\|/g)) expect(getStructureById(m[1]), m[1]).toBeTruthy();
+      }
+    }
   });
 
   it('has all five buttons beside the name of one structure, and moves two to the bar for a group', () => {
