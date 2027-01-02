@@ -2293,6 +2293,8 @@ export const AnatomyScene: React.FC<AnatomySceneProps> = ({
           const headBones = bonesInScope.filter((e) => e.center.y >= 1.38);
           if (headBones.length >= 3) bonesInScope = headBones;
         }
+        // The region's bones stop at L1, but the liver, stomach and spleen reach up to about T9
+        if (s === 'abdomen-pelvis') bonesInScope.push(...allBones.filter((e) => e.originalName === 'Vertebra T9'));
         const isKnee = s === 'left-knee' || s === 'right-knee' || s === 'both-knees';
         let pool: MeshEntry[];
         if (s === 'brain') {
@@ -2323,8 +2325,10 @@ export const AnatomyScene: React.FC<AnatomySceneProps> = ({
         const pad =
           s === 'thorax'
             ? 1.48
-            : s === 'abdomen-pelvis' || s === 'pelvis-perineum'
+            : s === 'pelvis-perineum'
             ? 1.42
+            : s === 'abdomen-pelvis'
+            ? 1.2
             : s === 'brain'
             ? 1.48
             : s === 'right-hand' || s === 'both-hands'
