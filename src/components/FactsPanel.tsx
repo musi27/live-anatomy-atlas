@@ -954,7 +954,7 @@ export const FactsPanel: React.FC<FactsPanelProps> = ({
     add('Nerves at risk', links(nervesAtRiskOnBone.map(({ sourceRecord, fact }) => ({ record: sourceRecord, note: fact.note }))));
   }
   if (bonesAtRiskForNerve.length > 0) add('Fracture risk', links(targets(bonesAtRiskForNerve)));
-  for (const field of ['surgical_notes', 'variants'] as const) if (has(field)) add(FIELD_LABELS[field], text(field));
+  for (const field of ['surgical_notes', 'variants'] as const) if (has(field) && !exam?.replaces?.includes(field)) add(FIELD_LABELS[field], text(field));
   if (uniqueSameNervePeers.length > 0) add('Same nerve', names(uniqueSameNervePeers));
 
   const parts = getShownMeshes(rec);

@@ -1,4 +1,5 @@
 import type { DetailField } from '../types/anatomy';
+import { ORGAN_CARDS } from './examOrgans';
 
 /** A heading on a card with short rows under it: what the row is about, then the fact. Links as in RichText. */
 export interface ExamSection {
@@ -19,10 +20,11 @@ const WIKI_PANCREAS = 'Wikipedia, Pancreas';
 const WIKI_RADIAL = 'Wikipedia, Radial artery';
 
 /**
- * Three sample cards, for a first look at the layout. DRAFT: nobody medical has checked these facts, and
+ * Three sample cards, for a first look at the layout, and the abdominal organs. DRAFT: nobody medical has checked these facts, and
  * they need better sources than Wikipedia before they go live.
  */
 export const EXAM_CARDS: Record<string, ExamCard> = {
+  ...ORGAN_CARDS,
   'biceps-brachii': {
     sections: [
       {
