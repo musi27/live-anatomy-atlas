@@ -24,10 +24,12 @@ interface CompareBarProps {
   pane: ComparePane;
   onChangePane: (pane: ComparePane) => void;
   onChange: (next: SliceState | null) => void;
+  /** A phone held sideways: everything on one line, clear of the camera in the screen. */
+  isSlim?: boolean;
 }
 
 /** One set of slice controls for the model and the scan beside it. */
-export const CompareBar: React.FC<CompareBarProps> = ({ slice, extent, hasMri, showsMri, fitsBoth, showsBoth, mriOnly, pane, onChangePane, onChange }) => {
+export const CompareBar: React.FC<CompareBarProps> = ({ slice, extent, hasMri, showsMri, fitsBoth, showsBoth, mriOnly, pane, onChangePane, onChange, isSlim = false }) => {
   const direction = SLICE_DIRECTIONS.find((d) => d.id === slice.axis)!;
   const axis = SLICE_AXES[slice.axis].normal;
   const min = extent?.min[axis] ?? 0;
@@ -45,7 +47,11 @@ export const CompareBar: React.FC<CompareBarProps> = ({ slice, extent, hasMri, s
     <div
       role="group"
       aria-label="Cross-section with a scan"
-      className="relative z-20 shrink-0 flex flex-wrap items-center gap-x-2.5 gap-y-1.5 border-b border-atlas-border bg-atlas-panel px-2.5 py-1.5 text-xs"
+      className={`relative z-20 shrink-0 flex items-center border-b border-atlas-border bg-atlas-panel text-xs ${
+        isSlim
+          ? 'gap-2 py-1 pl-[max(0.625rem,env(safe-area-inset-left))] pr-[max(0.625rem,env(safe-area-inset-right))]'
+          : 'flex-wrap gap-x-2.5 gap-y-1.5 px-2.5 py-1.5'
+      }`}
     >
       <div role="group" aria-label="View" className={group}>
         <button type="button" onClick={() => onChange({ ...slice, flat: false, ct: false })} className={choice(false)}>
@@ -84,7 +90,7 @@ export const CompareBar: React.FC<CompareBarProps> = ({ slice, extent, hasMri, s
           </button>
         )}
       </div>
-      <div role="group" aria-label="Pictures" className={`${group} rails:hidden`}>
+      {!isSlim && <div role="group" aria-label="Pictures" className={`${group} rails:hidden`}>
         {(
           [
             ['model', 'Model'],
@@ -96,17 +102,32 @@ export const CompareBar: React.FC<CompareBarProps> = ({ slice, extent, hasMri, s
             {label}
           </button>
         ))}
-      </div>
+      </div>}
       <button
         type="button"
         onClick={() => onChange(null)}
         title="Close cross-section"
         aria-label="Close cross-section"
-        className="ml-auto rails:order-last rails:ml-0 inline-flex items-center rounded border border-atlas-border p-1.5 text-atlas-muted hover:text-atlas-ink hover:border-atlas-ochre"
+        className={`inline-flex items-center rounded border border-atlas-border text-atlas-muted hover:text-atlas-ink hover:border-atlas-ochre ${
+          isSlim ? 'order-last h-8 w-8 shrink-0 justify-center' : 'ml-auto p-1.5 rails:order-last rails:ml-0'
+        }`}
       >
         <X className="w-3.5 h-3.5" />
       </button>
-      <div role="group" aria-label="Direction" className={group}>
+      {isSlim ? (
+        <select
+          aria-label="Direction"
+          value={slice.axis}
+          onChange={(e) => onChange({ ...slice, axis: e.target.value as SliceAxis, position: null })}
+          className="h-8 shrink-0 rounded-md border border-atlas-border bg-atlas-panel px-1.5 font-medium text-atlas-ink"
+        >
+          {SLICE_DIRECTIONS.map((d) => (
+            <option key={d.id} value={d.id} disabled={isTied && d.id !== mriOnly}>
+              {d.label}
+            </option>
+          ))}
+        </select>
+      ) : <div role="group" aria-label="Direction" className={group}>
         {SLICE_DIRECTIONS.map((d) => (
           <button
             key={d.id}
@@ -120,7 +141,7 @@ export const CompareBar: React.FC<CompareBarProps> = ({ slice, extent, hasMri, s
             {d.label}
           </button>
         ))}
-      </div>
+      </div>}
       <div className="flex min-w-[8rem] flex-1 items-center gap-2 text-atlas-muted">
         <span>{direction.low}</span>
         <input
