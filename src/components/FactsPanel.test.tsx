@@ -6,6 +6,7 @@ import { EXAM_CARDS } from '../data/examSections';
 import FACT_SOURCES from '../data/factSources.json';
 import { splitSources } from './SourceList';
 import { getStructureById } from '../lib/anatomyGraph';
+import { forFemaleBody } from '../data/femaleRecords';
 import type { SelectedItem } from '../types/anatomy';
 import { FactsPanel } from './FactsPanel';
 
@@ -97,11 +98,13 @@ describe('structure page', () => {
 
   it('links the sample cards to structures and sources that exist', () => {
     const links = FACT_SOURCES as Record<string, string>;
+    // The uterus, ovary and other female cards exist on her body only
+    const hers = new Set(forFemaleBody([]).map((r) => r.id));
     for (const [id, card] of Object.entries(EXAM_CARDS)) {
-      expect(getStructureById(id), id).toBeTruthy();
+      expect(hers.has(id) || getStructureById(id), id).toBeTruthy();
       for (const s of card.sections) {
         for (const source of splitSources([s.source])) expect(links[source], source).toMatch(/^https:/);
-        for (const [, text] of s.rows) for (const m of text.matchAll(/\[\[([^|]+)\|/g)) expect(getStructureById(m[1]), m[1]).toBeTruthy();
+        for (const [, text] of s.rows) for (const m of text.matchAll(/\[\[([^|]+)\|/g)) expect((hers.has(id) && hers.has(m[1])) || getStructureById(m[1]), m[1]).toBeTruthy();
       }
     }
   });

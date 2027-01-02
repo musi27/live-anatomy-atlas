@@ -1,6 +1,7 @@
 import type { DetailField } from '../types/anatomy';
 import { ORGAN_CARDS } from './examOrgans';
 import { CHEST_CARDS } from './examChest';
+import { PELVIS_CARDS } from './examPelvis';
 import { PULSE_CARDS } from './examPulses';
 
 /** A heading on a card with short rows under it: what the row is about, then the fact. Links as in RichText. */
@@ -29,6 +30,7 @@ export const EXAM_CARDS: Record<string, ExamCard> = {
   ...ORGAN_CARDS,
   ...PULSE_CARDS,
   ...CHEST_CARDS,
+  ...PELVIS_CARDS,
   'biceps-brachii': {
     sections: [
       {
