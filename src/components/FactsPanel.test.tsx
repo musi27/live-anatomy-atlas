@@ -73,6 +73,16 @@ describe('structure page', () => {
     }
   }, 60000);
 
+  it('opens every nerve that has one on its injury', () => {
+    const nerves = STRUCTURE_RECORDS.filter((r) => r.type === 'nerve' && r.details.some((d) => d.field === 'injury_deficit'));
+    expect(nerves.length).toBeGreaterThan(30);
+    for (const rec of nerves) {
+      show(rec.id);
+      expect(headings()[0].textContent, rec.id).toBe('Injury & deficit');
+      cleanup();
+    }
+  });
+
   it('opens and closes a heading, without closing the others', () => {
     show('pancreas');
     const bursa = () => screen.getByRole('button', { name: 'Omental bursa' });

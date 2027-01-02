@@ -943,6 +943,8 @@ export const FactsPanel: React.FC<FactsPanelProps> = ({
     });
   }
   addField('action');
+  // A nerve is asked about by what its injury does
+  if (rec.type === 'nerve') addField('injury_deficit');
   exam?.sections.forEach((s) => add(s.title, <ExamRows rows={s.rows} onSelectStructure={onSelectStructure} />));
   for (const field of rec.details.map((d) => d.field)) addField(field);
   if (arteryBranches.length > 0) add('Continuations', names(arteryBranches.map((r) => r.sourceRecord)));
