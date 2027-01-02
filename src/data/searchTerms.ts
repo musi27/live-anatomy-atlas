@@ -216,7 +216,6 @@ export const SEARCH_TERMS: SearchTerm[] = [
   { label: 'Aorta', terms: [], records: ['aortic-arch', 'abdominal-aorta'], note: 'Thoracic and abdominal' },
   { label: 'Windpipe', terms: [], records: ['trachea'], note: 'Trachea and main bronchi' },
   { label: 'Thymus', terms: [], meshes: ['Left lobe of thymus', 'Right lobe of thymus'] },
-  { label: 'Adrenal gland', terms: ['adrenals', 'adrenal glands'], meshes: ['Suprarenal gland'], note: 'Suprarenal gland' },
   { label: 'Tailbone', terms: [], records: ['hip-bone-pelvis'], focus: ['Coccyx'], note: 'Coccyx, shown with the pelvis' },
   {
     label: 'Spine',

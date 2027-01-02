@@ -51,7 +51,7 @@ export const DUCT_CARDS: Record<string, ExamCard> = {
         title: 'Relations, part by part',
         source: [ELS_BILE, gray(1198, 1170, 1155), BHA_28, BHA_27, "O'Rahilly, Basic Human Anatomy, chapter 26", JUNCTION, 'A Clinical Overview of Acute and Chronic Pancreatitis, Cureus, 2021'].join('; '),
         rows: [
-          ['Supraduodenal', 'In the free right edge of the lesser omentum (hepatoduodenal ligament), with the portal triad.\nLeft: [[hepatic-artery|hepatic artery]].\nBehind: [[hepatic-portal-vein|portal vein]], then the epiploic foramen and the [[inferior-vena-cava|IVC]]'],
+          ['Supraduodenal', 'In the free right edge of the lesser omentum (hepatoduodenal ligament), as part of the portal triad.\nLeft: [[hepatic-artery|hepatic artery]].\nBehind: [[hepatic-portal-vein|portal vein]], then the epiploic foramen and the [[inferior-vena-cava|IVC]]'],
           ['Retroduodenal', 'In front: first part of the [[duodenum|duodenum]].\nBehind: [[hepatic-portal-vein|portal vein]].\nLeft: gastroduodenal artery'],
           ['Pancreatic', 'In a groove on the back of the head of the [[pancreas|pancreas]], or buried in it.\nBehind: [[inferior-vena-cava|IVC]].\nLeft, near its end: main pancreatic duct'],
           ['In the wall', 'Runs through the wall of the [[duodenum|duodenum]] at a slant, with the main pancreatic duct'],
@@ -157,7 +157,7 @@ export const DUCT_CARDS: Record<string, ExamCard> = {
         source: [gray(682, 706), TMA_GB, 'Cystic Artery - Complete Anatomy, Elsevier', 'Vasculobiliary anatomy in laparoscopic cholecystectomy, Journal of Minimal Access Surgery, 2017'].join('; '),
         rows: [
           ['Artery', '[[cystic-artery|Cystic artery]]'],
-          ['Vein', 'Cystic vein, which runs with the duct to the [[hepatic-portal-vein|portal vein]]'],
+          ['Veins', 'Cystic veins, which run beside the duct to the [[hepatic-portal-vein|portal vein]] or its right branch'],
           ['Lymph', 'Cystic node, then hepatic nodes'],
         ],
       },
@@ -223,7 +223,7 @@ export const DUCT_CARDS: Record<string, ExamCard> = {
         rows: [
           ['Number', 'Three arteries, but usually one vein'],
           ['Right vein', 'Short, straight into the [[inferior-vena-cava|IVC]]'],
-          ['Left vein', 'Longer, down to the left renal vein. The left inferior phrenic vein usually joins it'],
+          ['Left vein', 'Longer, down to the left renal vein. The left inferior phrenic vein often joins it'],
           ['Lymph', 'Lateral aortic (lumbar) nodes'],
         ],
       },

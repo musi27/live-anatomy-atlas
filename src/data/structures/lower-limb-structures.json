@@ -3397,6 +3397,14 @@
         "source": "Muscle Atlas, University of Washington (superior-gemellus); Muscle Atlas, University of Washington (inferior-gemellus); Muscles of the Gluteal Region - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 621)",
         "status": "draft",
         "reviewed_by": "AI source check, 2 January 2027"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the medial circumflex femoral artery, to the inferior gemellus",
+        "source": "Lower Extremity Muscle Table, Loyola University Chicago (PDF)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [

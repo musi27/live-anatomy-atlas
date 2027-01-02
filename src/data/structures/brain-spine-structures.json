@@ -6,7 +6,7 @@
     "latinName": "Hypophysis",
     "synonyms": ["adenohypophysis", "neurohypophysis"],
     "region": "brain",
-    "meshes": ["Adenohypophysis", "Neurohypophysis", "Pineal gland"],
+    "meshes": ["Adenohypophysis", "Neurohypophysis"],
     "facts": [],
     "details": [
       {
