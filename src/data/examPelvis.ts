@@ -37,9 +37,8 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         rows: [
           ['Trigone', 'Smooth triangle on the base. Its corners are the two ureteric openings and the internal urethral opening'],
           ['Rest of the lining', 'Folded when empty. The folds flatten as it fills'],
-          ['Interureteric ridge', 'Between the two ureteric openings'],
           ['Ureters', 'Each [[ureter|ureter]] passes through the wall at a slant, which stops urine flowing back'],
-          ['Uvula', 'In men: a small bump behind the urethral opening, raised by the middle lobe of the prostate'],
+          ['Uvula', 'In men: a small bump behind the urethral opening, often raised by the middle lobe of the prostate'],
         ],
       },
       {
@@ -57,7 +56,7 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         source: "Urinary Bladder - Structure, Function & 3D Model (TeachMeAnatomy); Neurogenic lower urinary tract review, 2017; O'Rahilly, Basic Human Anatomy, chapter 33; Gray's Anatomy, 1918 (near p. 968)",
         rows: [
           ['Parasympathetic', 'Pelvic splanchnic nerves, S2 to S4: squeezes the bladder (detrusor)'],
-          ['Sympathetic', 'Hypogastric nerves, T11 to L2: relaxes the bladder, so it can fill'],
+          ['Sympathetic', 'Hypogastric nerves, T11 or T12 to L2: relaxes the bladder, so it can fill'],
           ['Somatic', '[[pudendal-nerve|Pudendal nerve]], S2 to S4: external urethral sphincter, under voluntary control'],
         ],
       },
@@ -104,7 +103,6 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         source: "O'Rahilly, Basic Human Anatomy, chapter 33; Gray's Anatomy, 1918 (near p. 1247); Prostate Gland - Structure, Vasculature & 3D Model (TeachMeAnatomy)",
         rows: [
           ['Seminal colliculus', 'Bump on the back wall. The ejaculatory ducts and the prostatic utricle open here'],
-          ['Prostatic ducts', 'Open on each side of it'],
         ],
       },
       {
@@ -143,8 +141,7 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         source: "TeachMeAnatomy: The Testes and Epididymis; O'Rahilly, Basic Human Anatomy, chapter 34; Gray's Anatomy, 1918 (near p. 1240); Gray's Anatomy, 1918 (near p. 1242); Testis - Complete Anatomy, Elsevier",
         rows: [
           ['Where', 'Scrotum, hung by the spermatic cord. The left is usually lower'],
-          ['Epididymis', 'Along the back of the testis, towards the lateral side.\nHead at the upper pole, then body, then tail at the lower pole'],
-          ['Tail', 'Continues as the ductus deferens'],
+          ['Epididymis', 'Along the back of the testis, towards the lateral side.\nHead at the upper pole, then body, then tail at the lower pole, which continues as the ductus deferens'],
         ],
       },
       {
@@ -174,7 +171,7 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         title: 'Ductus deferens',
         source: "The Spermatic Cord (TeachMeAnatomy); O'Rahilly, Basic Human Anatomy, chapter 34; Gray's Anatomy, 1918 (near p. 1245)",
         rows: [
-          ['At the deep ring', 'Leaves the cord and hooks round the lateral side of the [[inferior-epigastric-artery|inferior epigastric artery]]'],
+          ['At the deep ring', 'Leaves the cord and hooks round the [[inferior-epigastric-artery|inferior epigastric artery]], from its lateral side'],
           ['In the pelvis', 'Crosses in front of the [[ureter|ureter]], then runs down behind the [[urinary-bladder|bladder]]'],
           ['End', 'Widens into the ampulla, then joins the duct of the seminal gland to form the ejaculatory duct'],
         ],
@@ -183,9 +180,12 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         title: 'Blood supply',
         source: "TeachMeAnatomy: The Testes and Epididymis; Gray's Anatomy, 1918 (near p. 1239); Gray's Anatomy, 1918 (near p. 1240); Deferential artery in vasoepididymostomy, 2018; Testis - Complete Anatomy, Elsevier; The Scrotum (TeachMeAnatomy)",
         rows: [
+          ['Artery', 'Testicular artery, from the [[abdominal-aorta|abdominal aorta]]'],
           ['Joining arteries', 'Cremasteric artery, from the [[inferior-epigastric-artery|inferior epigastric artery]].\nArtery to the ductus deferens, from a vesical artery'],
           ['Right vein', 'Right testicular vein, straight into the [[inferior-vena-cava|IVC]]'],
-          ['Lymph of the scrotum', 'Superficial [[inguinal-nodes|inguinal nodes]], unlike the testis'],
+          ['Left vein', 'Left testicular vein, to the left renal vein'],
+          ['Lymph', 'Para-aortic (lumbar) nodes'],
+          ['Lymph of the scrotum', 'Superficial [[inguinal-nodes|inguinal nodes]], not the para-aortic nodes'],
         ],
       },
       {
@@ -193,7 +193,7 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         source: "TeachMeAnatomy: The Testes and Epididymis; Testis - Complete Anatomy, Elsevier; Anatomy of scrotal pain review, 2017; Testicular pain and lumbar disc, 2020; The Spermatic Cord (TeachMeAnatomy); O'Rahilly, Basic Human Anatomy, chapter 34",
         rows: [
           ['Testis', 'Testicular plexus, from the renal and aortic plexuses'],
-          ['Sympathetic', 'T10 to L1'],
+          ['Sympathetic', 'T10 and T11. Some sources say T10 to L1'],
           ['Cremasteric reflex', 'Stroke the upper inner thigh: the testis lifts.\nMotor: genital branch of the [[genitofemoral-nerve|genitofemoral nerve]]'],
         ],
       },
@@ -245,7 +245,7 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         title: 'Blood supply',
         source: "Rectum - Position, Neurovascular Supply & 3D Model (TeachMeAnatomy); https://www.elsevier.com/resources/anatomy/cardiovascular-system/arteries/superior-anorectal-artery/21120; Rectum - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 36; O'Rahilly, Basic Human Anatomy, chapter 32; Gray's Anatomy, 1918 (near p. 676); Gray's Anatomy, 1918 (near p. 1187)",
         rows: [
-          ['Superior rectal', 'Continues the [[inferior-mesenteric-artery|inferior mesenteric artery]]. Supplies the top two thirds'],
+          ['Superior rectal', 'Continues the [[inferior-mesenteric-artery|inferior mesenteric artery]]. Main supply of the upper rectum'],
           ['Middle rectal', 'From the [[internal-iliac-artery|internal iliac artery]]'],
           ['Inferior rectal', 'From the internal pudendal artery'],
           ['Superior rectal vein', 'To the inferior mesenteric vein, then the [[hepatic-portal-vein|portal vein]]'],
@@ -327,12 +327,13 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Parts',
-        source: "The Uterus (TeachMeAnatomy); O'Rahilly, Basic Human Anatomy, chapter 35; Gray's Anatomy, 1918 (near p. 1259); Gray's Anatomy, 1918 (near p. 1260); The Cervix (TeachMeAnatomy)",
+        source: "The Uterus (TeachMeAnatomy); O'Rahilly, Basic Human Anatomy, chapter 35; Uterus - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 1259); Gray's Anatomy, 1918 (near p. 1260); The Cervix (TeachMeAnatomy)",
         rows: [
           ['Fundus', 'Above the openings of the [[uterine-tube|uterine tubes]]'],
           ['Body', 'From the fundus down to the isthmus. Its cavity is a flat triangle'],
           ['Isthmus', 'Narrow part between body and cervix'],
           ['Cervix', 'Upper (supravaginal) part, and a vaginal part that projects into the [[vagina|vagina]]'],
+          ['Wall', 'Inside out: endometrium (lining), myometrium (smooth muscle), perimetrium (peritoneum)'],
           ['Openings', 'Internal os, into the body. External os, into the [[vagina|vagina]]'],
         ],
       },
@@ -370,7 +371,7 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         source: "O'Rahilly, Basic Human Anatomy, chapter 32; O'Rahilly, Basic Human Anatomy, chapter 33; Gray's Anatomy, 1918 (near p. 615); Gray's Anatomy, 1918 (near p. 616); Arteries of the Pelvis - Internal Iliac, Pudendal & 3D Model (TeachMeAnatomy); Uterus - Complete Anatomy, Elsevier",
         rows: [
           ['Artery', 'From the [[internal-iliac-artery|internal iliac artery]] to the cervix, then up the side of the uterus in the [[broad-ligament|broad ligament]]'],
-          ['Crossing', 'The [[uterine-artery|uterine artery]] passes above and in front of the [[ureter|ureter]], 1 to 2 cm lateral to the cervix: "water under the bridge"'],
+          ['Crossing', 'The [[uterine-artery|uterine artery]] passes above and in front of the [[ureter|ureter]], about 2 cm lateral to the cervix: "water under the bridge"'],
           ['End', 'Joins the [[ovarian-artery|ovarian artery]] near the [[uterine-tube|uterine tube]]'],
         ],
       },
@@ -400,7 +401,7 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
           ['Course', 'From the upper corner of the [[uterus|uterus]] to the side wall of the pelvis, arching over the [[ovary|ovary]]'],
           ['Isthmus', 'Narrow part next to the [[uterus|uterus]]'],
           ['Ampulla', 'Widest part'],
-          ['Fimbriae', 'Fringe round the outer opening. One, the ovarian fimbria, is longer and reaches the [[ovary|ovary]]'],
+          ['Fimbriae', 'Fringe round the outer opening. One, the ovarian fimbria, is often longer and attached to the [[ovary|ovary]]'],
         ],
       },
       {
@@ -437,7 +438,7 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
           ['Medial surface', '[[uterine-tube|Uterine tube]] and its fimbriae'],
           ['Upper (tubal) end', 'Near the [[external-iliac-vein|external iliac vein]]. The [[suspensory-ligament-of-ovary|suspensory ligament]] is attached here'],
           ['Lower (uterine) end', '[[ovarian-ligament|Ovarian ligament]], to the [[uterus|uterus]] just behind and below the tube'],
-          ['Front border', 'Mesovarium, which carries vessels and nerves to the hilum'],
+          ['Front border', 'Hung from the back of the [[broad-ligament|broad ligament]] by the mesovarium, which carries vessels and nerves to the hilum'],
           ['Back border', 'Free, facing the [[ureter|ureter]]'],
         ],
       },
@@ -445,7 +446,6 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         title: 'Peritoneum',
         source: "Ligaments of the Female Reproductive Tract (TeachMeAnatomy); The Ovaries (TeachMeAnatomy); O'Rahilly, Basic Human Anatomy, chapter 35; Gray's Anatomy, 1918 (near p. 1255)",
         rows: [
-          ['Hung from', 'Back of the [[broad-ligament|broad ligament]], by the mesovarium'],
           ['Surface', 'Not covered by ordinary peritoneum. It has its own (germinal) epithelium'],
         ],
       },
@@ -490,9 +490,9 @@ export const PELVIS_CARDS: Record<string, ExamCard> = {
         title: 'Supports',
         source: "Vagina - Complete Anatomy, Elsevier; Ligaments of the Female Reproductive Tract (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1261); Gray's Anatomy, 1918 (near p. 423); Gray's Anatomy, 1918 (near p. 1264)",
         rows: [
-          ['Upper part', '[[cardinal-ligament|Cardinal]], [[uterosacral-ligament|uterosacral]] and pubocervical ligaments'],
+          ['Upper part', '[[cardinal-ligament|Cardinal]] and [[uterosacral-ligament|uterosacral]] ligaments'],
           ['Middle part', '[[levator-ani|Levator ani]], as a sling'],
-          ['Lower part', '[[bulbospongiosus|Bulbospongiosus]] round the opening'],
+          ['Lower part', '[[perineal-body|Perineal body]] behind, and [[bulbospongiosus|bulbospongiosus]] round the opening'],
         ],
       },
       {
