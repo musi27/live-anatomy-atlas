@@ -25,8 +25,7 @@ const WIKI_PANCREAS = 'Wikipedia, Pancreas';
 const WIKI_RADIAL = 'Wikipedia, Radial artery';
 
 /**
- * Three sample cards, for a first look at the layout, the abdominal organs and the pulse points. DRAFT: nobody medical has checked these facts, and
- * they need better sources than Wikipedia before they go live.
+ * Exam sections by structure. The facts come from the sources named and were checked against them by AI. That is not a medical review.
  */
 export const EXAM_CARDS: Record<string, ExamCard> = {
   ...ORGAN_CARDS,
@@ -69,7 +68,7 @@ export const EXAM_CARDS: Record<string, ExamCard> = {
           ['Neck', 'In front: pylorus.\nBehind: the [[hepatic-portal-vein|portal vein]] forms here'],
           [
             'Body',
-            'In front: [[stomach|stomach]], across the omental bursa.\nBehind: aorta, start of the [[superior-mesenteric-artery|SMA]], left renal vein, left [[kidney|kidney]], left suprarenal gland.\nAbove: splenic artery.\nBelow: duodenojejunal flexure',
+            'In front: [[stomach|stomach]], across the omental bursa.\nBehind: aorta, start of the [[superior-mesenteric-artery|SMA]], left renal vein, left [[kidney|kidney]], left [[suprarenal-gland|suprarenal gland]].\nAbove: splenic artery.\nBelow: duodenojejunal flexure',
           ],
           ['Tail', 'Reaches the hilum of the [[spleen|spleen]], in the splenorenal ligament'],
           ['Front', 'The transverse mesocolon attaches here'],

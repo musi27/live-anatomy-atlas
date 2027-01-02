@@ -21,7 +21,7 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
         rows: [
           ['Left lobe', '[[stomach|Stomach]], [[oesophagus|oesophagus]]'],
           ['Quadrate lobe', 'Pylorus, first part of the [[duodenum|duodenum]], transverse [[colon|colon]]'],
-          ['Right lobe', 'Right colic flexure, right [[kidney|kidney]], right suprarenal gland, second part of the [[duodenum|duodenum]]'],
+          ['Right lobe', 'Right colic flexure, right [[kidney|kidney]], right [[suprarenal-gland|suprarenal gland]], second part of the [[duodenum|duodenum]]'],
           ['Caudate lobe', 'Between the [[inferior-vena-cava|IVC]] and the fissure for the ligamentum venosum'],
           ['Bare area', 'Directly against the [[diaphragm|diaphragm]], with no peritoneum between'],
           ['Porta hepatis', 'Hepatic artery, [[hepatic-portal-vein|portal vein]], [[hepatic-ducts|hepatic ducts]], nerves and lymph vessels. Not the hepatic veins'],
@@ -118,7 +118,7 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
         source: "Stomach Anatomy - Regions, Curvatures & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1162)",
         rows: [
           ['In front', '[[diaphragm|Diaphragm]], left lobe of the [[liver|liver]], front abdominal wall'],
-          ['Behind', 'Across the omental bursa: [[pancreas|pancreas]], [[spleen|spleen]], left [[kidney|kidney]], left suprarenal gland, transverse mesocolon'],
+          ['Behind', 'Across the omental bursa: [[pancreas|pancreas]], [[spleen|spleen]], left [[kidney|kidney]], left [[suprarenal-gland|suprarenal gland]], transverse mesocolon'],
           ['Above', '[[oesophagus|Oesophagus]], left dome of the [[diaphragm|diaphragm]]'],
           ['Lesser curvature', 'Lesser omentum, to the [[liver|liver]]'],
           ['Greater curvature', 'Greater omentum below, gastrosplenic ligament on the left'],
@@ -472,8 +472,8 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
         title: 'Relations in front',
         source: "Kidneys - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1216); Gray's Anatomy, 1918 (near p. 1217)",
         rows: [
-          ['Right', 'Suprarenal gland, [[liver|liver]], second part of the [[duodenum|duodenum]], right colic flexure, small intestine'],
-          ['Left', 'Suprarenal gland, [[stomach|stomach]], [[spleen|spleen]], [[pancreas|pancreas]], left colic flexure, [[jejunum|jejunum]]'],
+          ['Right', '[[suprarenal-gland|Suprarenal gland]], [[liver|liver]], second part of the [[duodenum|duodenum]], right colic flexure, small intestine'],
+          ['Left', '[[suprarenal-gland|Suprarenal gland]], [[stomach|stomach]], [[spleen|spleen]], [[pancreas|pancreas]], left colic flexure, [[jejunum|jejunum]]'],
         ],
       },
       {
@@ -490,7 +490,7 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
         source: "Kidneys - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1220)",
         rows: [
           ['From inside out', 'Renal capsule, perirenal fat, renal fascia, pararenal fat'],
-          ['Renal fascia', 'Also encloses the suprarenal gland'],
+          ['Renal fascia', 'Also encloses the [[suprarenal-gland|suprarenal gland]]'],
         ],
       },
       {
