@@ -96,7 +96,7 @@ export const HEAD_NECK_CARDS: Record<string, ExamCard> = {
           ['Deep', 'Styloid process and its muscles, [[digastric|digastric]]'],
           ['Deeper still', '[[internal-carotid-artery|internal carotid artery]], [[internal-jugular-vein|internal jugular vein]], [[glossopharyngeal-nerve|glossopharyngeal nerve]], [[vagus-nerve|vagus nerve]]'],
           ['Surface', 'Skin, fascia, branches of the great auricular nerve, parotid lymph nodes'],
-          ['Capsule', 'From the deep cervical fascia. It is tough, so a swollen gland hurts'],
+          ['Capsule', 'From the deep cervical fascia. It is tough and limits swelling, which causes pain'],
         ],
       },
       {
@@ -241,12 +241,12 @@ export const HEAD_NECK_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Lymph, part by part',
-        source: "Lymphatic Drainage of the Head and Neck - 3D Model, TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 697); Tongue - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 696); O'Rahilly, Basic Human Anatomy, chapter 51",
+        source: "Lymphatic Drainage of the Head and Neck - 3D Model, TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 697); Tongue - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 696); O'Rahilly, Basic Human Anatomy, chapter 51; Factors influencing contralateral lymph node metastasis from oral carcinoma (Head Neck 1999, PubMed abstract)",
         rows: [
           ['Tip', 'Submental nodes'],
           ['Sides', 'Submandibular and [[cervical-lymph-nodes|deep cervical nodes]]'],
           ['Back third', 'Straight to the [[cervical-lymph-nodes|deep cervical nodes]]'],
-          ['Across the midline', 'Lymph vessels of the two sides join, so cancer can spread to both sides of the neck'],
+          ['Across the midline', 'Lymph vessels of the two sides join across the midline. Cancer can spread to both sides of the neck'],
         ],
       },
     ],
@@ -299,9 +299,9 @@ export const HEAD_NECK_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Blood and nerve supply of the inner ear',
-        source: "Bony Labyrinth, Cochlear Part - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 580); Inner Ear - Bony, Membranous Labyrinth & 3D Model, TeachMeAnatomy; O'Rahilly, Basic Human Anatomy, chapter 44; Gray's Anatomy, 1918 (near p. 1059); Gray's Anatomy, 1918 (near p. 1058)",
+        source: "Bony Labyrinth, Cochlear Part - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 580); Inner Ear - Bony, Membranous Labyrinth & 3D Model, TeachMeAnatomy; O'Rahilly, Basic Human Anatomy, chapter 44; Gray's Anatomy, 1918 (near p. 1059); Gray's Anatomy, 1918 (near p. 1058); Microsurgical Anatomy of the Labyrinthine Artery (Turk Neurosurg 2015, PubMed abstract); Microsurgical Anatomy of the Labyrinthine Artery: A Cadaveric Microdissection Study (Medicina 2026, PubMed abstract)",
         rows: [
-          ['Artery', 'Labyrinthine artery, from the [[vertebral-basilar-artery|basilar artery]] or the anterior inferior cerebellar artery'],
+          ['Artery', 'Labyrinthine artery, usually from the anterior inferior cerebellar artery, sometimes straight from the [[vertebral-basilar-artery|basilar artery]]'],
           ['Way in', 'Internal acoustic meatus, with [[facial-nerve|CN VII]] and [[vestibulocochlear-nerve|CN VIII]]'],
           ['Cochlear nerve', 'Hearing. Spiral ganglion, in the modiolus'],
           ['Vestibular nerve', 'Balance. Vestibular ganglion, in the internal acoustic meatus'],
@@ -347,7 +347,7 @@ export const HEAD_NECK_CARDS: Record<string, ExamCard> = {
         rows: [
           ['Upper', 'Floor of the maxillary sinus, close above the roots'],
           ['Lower, below the roots', 'Mandibular canal, with the inferior alveolar nerve and artery'],
-          ['Lower, tongue side', 'Lingual nerve, just under the lining of the mouth and often touching the bone'],
+          ['Lower, tongue side', 'Lingual nerve, just under the lining of the mouth. It touches the bone in some people'],
           ['Lower, behind', 'Ramus of the [[mandible|mandible]]'],
         ],
       },
