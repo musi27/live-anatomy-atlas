@@ -64,35 +64,35 @@
         "text": "Xiphoid process, lower six ribs and their cartilages, and the lumbar vertebrae (crura and arcuate ligaments).",
         "source": "Diaphragm (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (dph)",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "insertion",
         "text": "Central tendon.",
         "source": "Diaphragm (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (dph)",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "action",
         "text": "Main muscle of breathing in. It flattens as it contracts, which enlarges the chest.",
         "source": "Diaphragm (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (dph)",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "nerve_supply",
         "text": "Phrenic nerves (C3 to C5).",
         "source": "Diaphragm (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (dph)",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "blood_supply",
         "text": "Mainly the inferior phrenic arteries, from the [[abdominal-aorta|aorta]]. Also the superior phrenic, musculophrenic and pericardiacophrenic arteries.",
         "source": "Gray's Anatomy, 1918 (near p. 584); Gray's Anatomy, 1918 (near p. 601); Gray's Anatomy, 1918 (near p. 612); Diaphragm (TeachMeAnatomy); Wikipedia, Thoracic diaphragm; Diaphragm - Complete Anatomy, Elsevier",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "landmarks",
@@ -134,28 +134,28 @@
         "text": "Lower border of each rib.",
         "source": "Muscles of the Thoracic Cage (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (exin); Master Muscle List, Loyola University Chicago (LUMEN) (inin); Master Muscle List, Loyola University Chicago (LUMEN) (inms)",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "insertion",
         "text": "Upper border of the rib below.",
         "source": "Muscles of the Thoracic Cage (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (exin); Master Muscle List, Loyola University Chicago (LUMEN) (inin); Master Muscle List, Loyola University Chicago (LUMEN) (inms)",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "action",
-        "text": "External: lift the ribs (breathing in). Internal and innermost: lower the ribs (forced breathing out).",
-        "source": "Muscles of the Thoracic Cage (TeachMeAnatomy)",
+        "text": "External: lift the ribs (breathing in). Internal: lower the ribs (forced breathing out). Innermost: thought to act with the internal.",
+        "source": "Muscles of the Thoracic Cage (TeachMeAnatomy); Davies and Moores, The Respiratory System (2010); Innermost Intercostal Muscles - Complete Anatomy, Elsevier; Thorax Muscle Table, Loyola University Chicago (PDF); O'Rahilly, Basic Human Anatomy, chapter 20",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "blood_supply",
         "text": "Posterior intercostal arteries behind. Anterior intercostal arteries in front, from the [[internal-thoracic-artery|internal thoracic]].",
         "source": "Gray's Anatomy, 1918 (near p. 584); Gray's Anatomy, 1918 (near p. 601); Wikipedia, Intercostal muscles; External Intercostal Muscles - Complete Anatomy, Elsevier; Internal Intercostal Muscles - Complete Anatomy, Elsevier",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       },
       {
         "field": "surgical_notes",
@@ -675,7 +675,7 @@
         "text": "[[internal-thoracic-artery|Internal thoracic artery]].",
         "source": "Gray's Anatomy, 1918 (near p. 584); Transversus Thoracis Muscle - Complete Anatomy, Elsevier",
         "status": "draft",
-        "reviewed_by": null
+        "reviewed_by": "AI source check, 2 January 2027"
       }
     ]
   },

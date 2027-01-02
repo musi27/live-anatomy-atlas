@@ -29,13 +29,13 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Ligaments and spaces',
-        source: "Liver Anatomy - Lobes, Blood Supply & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1192); Peritoneal (Abdominal) Cavity - Greater Sac & 3D Model (TeachMeAnatomy)",
+        source: "Liver Anatomy - Lobes, Blood Supply & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1192); Peritoneal (Abdominal) Cavity - Greater Sac & 3D Model (TeachMeAnatomy); Morison's pouch review, 2023; Point-of-care ultrasound guidance, 2020",
         rows: [
           ['Falciform', 'To the front abdominal wall. The round ligament runs in its free edge'],
           ['Coronary, triangular', 'To the [[diaphragm|diaphragm]]'],
           ['Lesser omentum', 'To the lesser curvature of the [[stomach|stomach]] and the first part of the [[duodenum|duodenum]].\nFree edge: [[hepatic-portal-vein|portal vein]], hepatic artery, [[bile-duct|bile duct]]'],
           ['Subphrenic spaces', 'Between liver and [[diaphragm|diaphragm]], split into right and left by the falciform ligament'],
-          ["Morison's pouch", 'Between the liver and the right [[kidney|kidney]]. Lowest point of the peritoneal cavity when lying flat'],
+          ["Morison's pouch", 'Between the liver and the right [[kidney|kidney]]. Lowest point of the upper abdomen when lying flat'],
         ],
       },
       {
@@ -135,12 +135,12 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Veins and lymph',
-        source: "Stomach Anatomy - Regions, Curvatures & 3D Model (TeachMeAnatomy); Abdominal Veins - Portal, Systemic Drainage & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 682); Gray's Anatomy, 1918 (near p. 681)",
+        source: "Stomach Anatomy - Regions, Curvatures & 3D Model (TeachMeAnatomy); Abdominal Veins - Portal, Systemic Drainage & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 682); Gray's Anatomy, 1918 (near p. 681); Stomach - Complete Anatomy, Elsevier",
         rows: [
           ['Gastric veins', 'To the [[hepatic-portal-vein|portal vein]]'],
           ['Short gastric, left gastro-omental', 'To the splenic vein'],
           ['Right gastro-omental', 'To the SMV'],
-          ['Lymph', 'Gastric and gastro-omental nodes along the curvatures, then coeliac nodes'],
+          ['Lymph', 'Gastric and gastro-omental nodes along the curvatures, then coeliac nodes.\nFundus: pancreaticosplenic nodes, then coeliac nodes'],
         ],
       },
       {
@@ -195,9 +195,9 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Nerve supply',
-        source: "Gray's Anatomy, 1918 (near p. 1170)",
+        source: "Gray's Anatomy, 1918 (near p. 1170); O'Rahilly, Basic Human Anatomy, chapter 27; Superior Mesenteric Plexus - Complete Anatomy, Elsevier; Duodenum - Complete Anatomy, Elsevier",
         rows: [
-          ['Through', 'Coeliac plexus'],
+          ['Through', 'Coeliac and superior mesenteric plexuses'],
         ],
       },
     ],
@@ -206,9 +206,9 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Position',
-        source: "Small Intestine - Duodenum, Jejunum, Ileum & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1170); Gray's Anatomy, 1918 (near p. 1171)",
+        source: "Small Intestine - Duodenum, Jejunum, Ileum & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1170); Gray's Anatomy, 1918 (near p. 1171); Jejunum - Complete Anatomy, Elsevier",
         rows: [
-          ['Where', 'Mostly the upper left of the abdomen'],
+          ['Where', 'Mostly the upper left of the abdomen and around the navel'],
           ['Starts', 'Duodenojejunal flexure'],
           ['Peritoneum', 'Covered, and hung from the back wall by the mesentery'],
         ],
@@ -243,9 +243,9 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Position',
-        source: "Small Intestine - Duodenum, Jejunum, Ileum & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1171); Gray's Anatomy, 1918 (near p. 1179)",
+        source: "Small Intestine - Duodenum, Jejunum, Ileum & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1171); Gray's Anatomy, 1918 (near p. 1179); Small Intestine - Complete Anatomy, Elsevier",
         rows: [
-          ['Where', 'Mostly the lower right of the abdomen'],
+          ['Where', 'Mostly the lower right of the abdomen, and the pelvis'],
           ['Ends', 'Ileocaecal valve, at the [[caecum|caecum]]'],
           ['Peritoneum', 'Covered, and hung from the back wall by the mesentery'],
         ],
@@ -375,14 +375,14 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Relations, part by part',
-        source: "Colon - Segments, Blood Supply & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1180); Gray's Anatomy, 1918 (near p. 1181); Gray's Anatomy, 1918 (near p. 1182)",
+        source: "Colon - Segments, Blood Supply & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1180); Gray's Anatomy, 1918 (near p. 1181); Gray's Anatomy, 1918 (near p. 1182); Colon - Complete Anatomy, Elsevier",
         rows: [
           ['Ascending', 'In front: small intestine, greater omentum, abdominal wall.\nBehind: [[iliopsoas|iliacus]], [[quadratus-lumborum|quadratus lumborum]], [[transversus-abdominis|transversus abdominis]], right [[kidney|kidney]], [[iliohypogastric-nerve|iliohypogastric]] and [[ilioinguinal-nerve|ilioinguinal]] nerves'],
           ['Right flexure', 'Under the right lobe of the [[liver|liver]]'],
           ['Transverse', 'Above: [[liver|liver]], [[gallbladder|gallbladder]], [[stomach|stomach]], lower end of the [[spleen|spleen]].\nIn front: greater omentum, abdominal wall.\nBehind: second part of the [[duodenum|duodenum]], head of the [[pancreas|pancreas]], small intestine'],
           ['Left flexure', 'Below the [[spleen|spleen]], by the tail of the [[pancreas|pancreas]]. Higher than the right.\nHeld to the [[diaphragm|diaphragm]] by the phrenicocolic ligament'],
           ['Descending', 'In front: small intestine, greater omentum, abdominal wall.\nBehind: left [[kidney|kidney]], [[quadratus-lumborum|quadratus lumborum]], [[transversus-abdominis|transversus abdominis]], [[iliopsoas|iliacus]], [[iliohypogastric-nerve|iliohypogastric]] and [[ilioinguinal-nerve|ilioinguinal]] nerves'],
-          ['Sigmoid', 'In front: [[urinary-bladder|bladder]], and in women the uterus.\nBehind: [[rectum|rectum]], sacrum, ileum'],
+          ['Sigmoid', 'In front: [[urinary-bladder|bladder]], and in women the uterus, often with small intestine between.\nBehind: [[rectum|rectum]], sacrum, left external iliac vessels'],
         ],
       },
       {
@@ -449,10 +449,10 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Artery, veins, lymph',
-        source: "Spleen - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 605); Abdominal Veins - Portal, Systemic Drainage & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 681); Gray's Anatomy, 1918 (near p. 711)",
+        source: "Spleen - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 605); Abdominal Veins - Portal, Systemic Drainage & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 681); Gray's Anatomy, 1918 (near p. 711); Vascular diseases of the spleen, 2017",
         rows: [
           ['Artery', 'Splenic artery, from the [[coeliac-trunk|coeliac trunk]]'],
-          ['Its branches', 'About five, which do not join each other'],
+          ['Its branches', 'Several, often about five, which do not join each other'],
           ['Vein', 'Splenic vein. Joins the SMV behind the neck of the [[pancreas|pancreas]] to form the [[hepatic-portal-vein|portal vein]]'],
           ['Lymph', 'Pancreaticosplenic nodes, then coeliac nodes'],
         ],
@@ -525,13 +525,13 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Relations',
-        source: "Gray's Anatomy, 1918 (near p. 1226); Ureters - Anatomical Course, Neurovascular Supply & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 616)",
+        source: "Gray's Anatomy, 1918 (near p. 1226); Ureters - Anatomical Course, Neurovascular Supply & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 616); O'Rahilly, Basic Human Anatomy, chapter 33; Laparoscopic hysterectomy study, 2022",
         rows: [
           ['Both sides', 'In front: testicular or ovarian vessels'],
           ['Right', 'In front: [[duodenum|duodenum]] at its start, right colic and ileocolic vessels, mesentery, end of the [[ileum|ileum]].\nMedial: [[inferior-vena-cava|IVC]]'],
           ['Left', 'In front: left colic vessels, sigmoid [[colon|colon]] and its mesocolon'],
           ['In women', 'Passes under the uterine artery'],
-          ['At the brim', 'In women, close to the ovary'],
+          ['Near the ovary', 'In women, beside the ovarian vessels at the brim, then just behind the ovary'],
           ['In men', 'The ductus deferens crosses over it'],
         ],
       },
