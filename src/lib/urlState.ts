@@ -1,6 +1,6 @@
 import { IS_FEMALE } from '../data/body';
 import { MRI_SCANS } from './mriScans';
-import { ALL_LAYERS, getMeshInfo, isInThisBody, getStructureById, isSameSelection } from './anatomyGraph';
+import { ALL_LAYERS, getMeshInfo, isInThisBody, getScopeForRecord, getStructureById, isSameSelection } from './anatomyGraph';
 import { LIMB_REGIONS, REGION_OPTIONS, type CameraSnapshot, type LayerId, type SelectedItem, type SliceAxis, type SliceState, type ViewScope } from '../types/anatomy';
 
 const VALID_SCOPES = new Set<string>([
@@ -130,6 +130,11 @@ export function parseViewFromUrl(search: string): ParsedUrlState {
       };
     }
   }
+
+  // A plain link to a muscle must show it. Other parts light up their muscles or nerves, so their region may be on purpose
+  const shown = out.selection?.at(-1);
+  const rec = shown?.kind === 'structure' ? getStructureById(shown.id) : null;
+  if (out.scope && rec?.type === 'muscle' && !out.camera && !out.slice) out.scope = getScopeForRecord(rec, out.scope);
 
   return out;
 }

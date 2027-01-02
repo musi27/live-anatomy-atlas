@@ -67,3 +67,23 @@ describe('the tab in a link', () => {
     expect(parseViewFromUrl('?tab=nope&utm_source=instagram&utm_content=bio')).toEqual({});
   });
 });
+
+describe('the region in a link to a muscle', () => {
+  const scope = (search: string) => parseViewFromUrl(search).scope;
+
+  it('moves to where the muscle is when the region lacks it', () => {
+    expect(scope('?scope=upper-limb&s=trapezius&side=l')).toBe('back-spine');
+    expect(scope('?scope=upper-limb&s=pectoralis-major')).toBe('thorax');
+  });
+
+  it('stays when the muscle is there, or the link has its own camera or slice', () => {
+    expect(scope('?scope=upper-limb&s=brachioradialis')).toBe('upper-limb');
+    expect(scope('?scope=thorax&s=trapezius')).toBe('thorax');
+    expect(scope('?scope=upper-limb&s=trapezius&cam=0,0,1,0,0,0')).toBe('upper-limb');
+    expect(scope('?scope=upper-limb&s=trapezius&cut=axial,1.2,0,flat')).toBe('upper-limb');
+  });
+
+  it('stays for a nerve, which lights up its muscles', () => {
+    expect(scope('?scope=left-foot&s=accessory-nerve')).toBe('left-foot');
+  });
+});

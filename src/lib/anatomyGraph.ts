@@ -171,13 +171,36 @@ export function isMeshInScope(originalName: string, scope: ViewScope): boolean {
   return regs ? regs.has(scope) : false;
 }
 
+// Most specific place first; limbs last, because their muscles reach onto the trunk
+const REGION_ORDER: ViewScope[] = [
+  'brain',
+  'head-neck',
+  'thorax',
+  'abdomen-pelvis',
+  'pelvis-perineum',
+  'back-spine',
+  'upper-limb',
+  'lower-limbs',
+];
+
+/** The smallest region showing every given part, else the whole body. */
+export function getScopeForMeshes(names: string[], current: ViewScope): ViewScope {
+  const bases = [...new Set(names.map((n) => getMeshInfo(n)?.baseName ?? n))];
+  const shows = (scope: ViewScope) =>
+    bases.every((base) => getMeshesForBase(base).some((name) => isMeshInScope(name, scope)));
+  if (shows(current)) return current;
+  return REGION_ORDER.find(shows) ?? 'whole-body';
+}
+
+const recordMeshesIn = (rec: AnatomyStructureRecord, scope: ViewScope) =>
+  getPlaceMeshes(rec).some((base) => getMeshesForBase(base).some((name) => isMeshInScope(name, scope)));
+
 /** Where to show a record: stay put if the current view already contains it. */
 export function getScopeForRecord(rec: AnatomyStructureRecord, current: ViewScope): ViewScope {
   if (current === 'whole-body') return current;
-  if (getPlaceMeshes(rec).some((base) => getMeshesForBase(base).some((name) => isMeshInScope(name, current)))) {
-    return current;
-  }
-  return keepSide(rec.region, current);
+  if (recordMeshesIn(rec, current)) return current;
+  // Trapezius and seven other arm muscles lie on the trunk, outside the arm model
+  return keepSide(recordMeshesIn(rec, rec.region) ? rec.region : getScopeForMeshes(getPlaceMeshes(rec), rec.region), current);
 }
 
 export function getLayerCountsForScope(scope: ViewScope): Record<LayerId, number> {

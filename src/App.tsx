@@ -40,6 +40,7 @@ import {
   getStructureById,
   getSelectedSide,
   getSide,
+  getScopeForMeshes,
   isMeshInScope,
   getStructureForMesh,
   getScopeForRecord,
@@ -61,7 +62,7 @@ import { correctName } from './lib/partNames';
 import { shareCtNames } from './lib/ctNames';
 import { useRegionScan, type RegionScan } from './lib/useRegionScan';
 import { getCtRegion, getStartWindow } from './lib/ctRegions';
-import { getScopeForMeshes, type SearchResult } from './lib/search';
+import type { SearchResult } from './lib/search';
 import { CARRIED, IS_FEMALE, carryAcross } from './data/body';
 import { buildShareableUrl, parseViewFromUrl, type SkinChartOpening } from './lib/urlState';
 import {

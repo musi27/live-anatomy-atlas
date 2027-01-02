@@ -11,6 +11,8 @@ import {
   MANIFEST,
   resolveHighlights,
   SHOWN_WHEN_SELECTED,
+  STRUCTURE_RECORDS,
+  isInThisBody,
 } from './anatomyGraph';
 
 const partsIn = (scope: ViewScope) => MANIFEST.structures.filter((m) => isMeshInScope(m.originalName, scope));
@@ -39,6 +41,14 @@ describe('region parts', () => {
     expect(getScopeForRecord(acl, 'right-knee')).toBe('right-knee');
     expect(getScopeForRecord(acl, 'thorax')).toBe('lower-limbs');
   });
+});
+
+it('opens every record in a region that has it', () => {
+  const missing = STRUCTURE_RECORDS.filter((rec) => isInThisBody(rec.id)).filter((rec) => {
+    const scope = getScopeForRecord(rec, rec.region);
+    return !getShownMeshes(rec).some((base) => getMeshesForBase(base).some((name) => isMeshInScope(name, scope)));
+  });
+  expect(missing.map((rec) => rec.id)).toEqual([]);
 });
 
 describe('popliteal fossa', () => {

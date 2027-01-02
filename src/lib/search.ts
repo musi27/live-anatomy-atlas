@@ -9,10 +9,10 @@ import {
   areMeshesWithin,
   getMeshesForBase,
   getMeshInfo,
+  getScopeForMeshes,
   getPlaceMeshes,
   getSelectionMeshes,
   getStructureForMesh,
-  isMeshInScope,
   isSameSelection,
   MANIFEST,
   STRUCTURE_RECORDS,
@@ -57,18 +57,6 @@ const KIND: Record<LayerId, string> = {
   organs: 'Organ',
 };
 
-// Most specific place first; limbs last, because their muscles reach onto the trunk
-const REGION_ORDER: ViewScope[] = [
-  'brain',
-  'head-neck',
-  'thorax',
-  'abdomen-pelvis',
-  'pelvis-perineum',
-  'back-spine',
-  'upper-limb',
-  'lower-limbs',
-];
-
 const SMALL_LIMB_REGIONS: ViewScope[] = ['left-hand', 'left-knee', 'left-foot'];
 
 function normalize(text: string): string {
@@ -83,15 +71,6 @@ function normalize(text: string): string {
 
 const IGNORED = new Set(['the', 'of', 'a', 'an', 'and', 'in', 'to', 'on']);
 const splitWords = (text: string) => normalize(text).split(' ').filter((w) => w && !IGNORED.has(w));
-
-/** The smallest region showing every given part, else the whole body. */
-export function getScopeForMeshes(names: string[], current: ViewScope): ViewScope {
-  const bases = [...new Set(names.map((n) => getMeshInfo(n)?.baseName ?? n))];
-  const shows = (scope: ViewScope) =>
-    bases.every((base) => getMeshesForBase(base).some((name) => isMeshInScope(name, scope)));
-  if (shows(current)) return current;
-  return REGION_ORDER.find(shows) ?? 'whole-body';
-}
 
 const regionLabel = (scope: ViewScope) => REGION_OPTIONS.find((r) => r.id === scope)?.label ?? '';
 
