@@ -364,7 +364,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         rows: [
           ['Course', 'Midline, leaning slightly right at its lower end'],
           ['Length', 'About 11 cm'],
-          ['Where it divides', 'Textbooks: sternal angle, T4/T5.\nOn CT scans lying down: usually T5 to T6. Lower when standing'],
+          ['Where it divides', 'Sternal angle, T4/T5.\nOn CT scans usually a little lower, T5 to T6'],
           ['Carina', 'Ridge inside, where it divides. A landmark in bronchoscopy'],
         ],
       },
@@ -392,7 +392,7 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         title: 'Main bronchi',
         source: "Gray's Anatomy, 1918 (near p. 1085); Right Main Bronchus - Complete Anatomy, Elsevier; Tracheobronchial Tree (TeachMeAnatomy); Left Main Bronchus - Complete Anatomy, Elsevier; O'Rahilly, Basic Human Anatomy, chapter 21",
         rows: [
-          ['Right', 'The [[azygos-vein|azygos vein]] arches over it. Gives off the upper lobe bronchus before the hilum'],
+          ['Right', 'The [[azygos-vein|azygos vein]] arches over it. Gives off the upper lobe bronchus just before or at the hilum'],
           ['Left', 'Passes under the [[aortic-arch|aortic arch]], in front of the [[oesophagus|oesophagus]] and descending aorta'],
           ['Reach the lung at', 'Right: T5.\nLeft: T6'],
           ['Divide into', 'Right: three lobar bronchi.\nLeft: two'],
@@ -446,14 +446,14 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         source: "Gray's Anatomy, 1918 (near p. 1095); Right Lung - Complete Anatomy, Elsevier",
         rows: [
           ['Oesophagus', 'Groove behind the hilum'],
-          ['IVC', 'Hollow low down, in front of the groove for the [[oesophagus|oesophagus]]'],
+          ['IVC', 'Hollow low down, near the groove for the [[oesophagus|oesophagus]]'],
         ],
       },
       {
         title: 'Surface markings',
-        source: "Surface anatomy of the pulmonary fissures on CT (Clin Anat, 2012, PubMed abstract); Gray's Anatomy, 1918 (near p. 1311); O'Rahilly, Basic Human Anatomy, chapter 22; Superior Lobe of Right Lung - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 1310); Gray's Anatomy, 1918 (near p. 1090); Pleurae (TeachMeAnatomy)",
+        source: "Oblique fissure of the lung, GPnotebook; Palpation of the Respiratory System, Cureus, 2021; Surface anatomy of the pulmonary fissures on CT (Clin Anat, 2012, PubMed abstract); Gray's Anatomy, 1918 (near p. 1311); O'Rahilly, Basic Human Anatomy, chapter 22; Superior Lobe of Right Lung - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 1310); Gray's Anatomy, 1918 (near p. 1090); Pleurae (TeachMeAnatomy)",
         rows: [
-          ['Oblique fissure', 'From about rib 5 behind, across rib 6 at the side, to rib 6 in the midclavicular line.\nWith the hand on the head, it follows the inner edge of the [[scapula|scapula]]'],
+          ['Oblique fissure', 'From about the spine of T4 behind, round the side, to rib 6 in the midclavicular line.\nOn CT it usually starts near rib 5.\nWith the hand on the head, it follows the inner edge of the [[scapula|scapula]]'],
           ['Horizontal fissure', 'From the oblique fissure at the midaxillary line, forward along the 4th costal cartilage'],
           ['Front edge', 'Sternoclavicular joint, then the midline at the sternal angle, then straight down to the 6th costal cartilage'],
           ['Lower edge', 'Rib 6 midclavicular, rib 8 midaxillary, T10 behind'],
@@ -512,15 +512,17 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         title: 'More marks on the inner surface',
         source: "Gray's Anatomy, 1918 (near p. 1095); Left Lung - Complete Anatomy, Elsevier",
         rows: [
-          ['Oesophagus', 'Shallow mark low down, in front of the groove for the [[aortic-arch|aorta]]'],
+          ['Oesophagus', 'Shallow mark low down'],
         ],
       },
       {
         title: 'Surface markings',
-        source: "Surface anatomy of the pulmonary fissures on CT (Clin Anat, 2012, PubMed abstract); Gray's Anatomy, 1918 (near p. 1311); O'Rahilly, Basic Human Anatomy, chapter 22; Gray's Anatomy, 1918 (near p. 1310); Left Lung - Complete Anatomy, Elsevier; Pleurae (TeachMeAnatomy)",
+        source: "Oblique fissure of the lung, GPnotebook; Palpation of the Respiratory System, Cureus, 2021; Surface anatomy of the pulmonary fissures on CT (Clin Anat, 2012, PubMed abstract); Gray's Anatomy, 1918 (near p. 1311); O'Rahilly, Basic Human Anatomy, chapter 22; Gray's Anatomy, 1918 (near p. 1310); Left Lung - Complete Anatomy, Elsevier; Pleurae (TeachMeAnatomy)",
         rows: [
-          ['Oblique fissure', 'From about rib 4 behind, across rib 6 at the side, to rib 6 in the midclavicular line.\nWith the hand on the head, it follows the inner edge of the [[scapula|scapula]]'],
+          ['Oblique fissure', 'From about the spine of T3 behind, round the side, to rib 6 in the midclavicular line.\nOn CT it usually starts near rib 4.\nWith the hand on the head, it follows the inner edge of the [[scapula|scapula]]'],
           ['Front edge', 'As on the right down to the 4th costal cartilage. Then it curves out around the heart and back to the 6th: the cardiac notch'],
+          ['Lower edge', 'Rib 6 midclavicular, rib 8 midaxillary, T10 behind'],
+          ['Lower edge of the pleura', 'Rib 8 midclavicular, rib 10 midaxillary, T12 behind'],
           ['Pleural recesses', 'Costodiaphragmatic, along the lower edge. Costomediastinal, behind the [[sternum|sternum]]. Fluid can collect there'],
         ],
       },
@@ -584,12 +586,12 @@ export const CHEST_CARDS: Record<string, ExamCard> = {
         rows: [
           ['In front', 'Left lobe of the [[liver|liver]], anterior vagal trunk (mainly left [[vagus-nerve|vagus]])'],
           ['Behind', 'Left crus of the [[diaphragm|diaphragm]], posterior vagal trunk (mainly right [[vagus-nerve|vagus]])'],
-          ['Peritoneum', 'On the front and left only'],
+          ['Peritoneum', 'On the front and left of this part only. The rest of the oesophagus has none'],
         ],
       },
       {
         title: 'Level of each narrowing',
-        source: "Esophagus - Complete Anatomy, Elsevier; Oesophagus (TeachMeAnatomy); Left Main Bronchus - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 547)",
+        source: "Esophagus - Complete Anatomy, Elsevier; Oesophagus (TeachMeAnatomy); Left Main Bronchus - Complete Anatomy, Elsevier; Esophageal emergencies, Insights into Imaging, 2020; Imaging in Esophageal Cancer, Indian Journal of Radiology and Imaging, 2025; Gray's Anatomy, 1918 (near p. 547)",
         rows: [
           ['Start', 'C6, made by cricopharyngeus'],
           ['Aortic arch and left main bronchus', 'About T4 to T5'],
