@@ -1,5 +1,6 @@
 import type { DetailField } from '../types/anatomy';
 import { ORGAN_CARDS } from './examOrgans';
+import { PULSE_CARDS } from './examPulses';
 
 /** A heading on a card with short rows under it: what the row is about, then the fact. Links as in RichText. */
 export interface ExamSection {
@@ -20,11 +21,12 @@ const WIKI_PANCREAS = 'Wikipedia, Pancreas';
 const WIKI_RADIAL = 'Wikipedia, Radial artery';
 
 /**
- * Three sample cards, for a first look at the layout, and the abdominal organs. DRAFT: nobody medical has checked these facts, and
+ * Three sample cards, for a first look at the layout, the abdominal organs and the pulse points. DRAFT: nobody medical has checked these facts, and
  * they need better sources than Wikipedia before they go live.
  */
 export const EXAM_CARDS: Record<string, ExamCard> = {
   ...ORGAN_CARDS,
+  ...PULSE_CARDS,
   'biceps-brachii': {
     sections: [
       {
@@ -107,7 +109,7 @@ export const EXAM_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Where to feel the pulse',
-        source: `${WIKI_RADIAL}; TeachMeAnatomy, arteries of the upper limb`,
+        source: "TeachMeAnatomy, arteries of the upper limb; Gray's Anatomy, 1918 (near p. 592); Gray's Anatomy, 1918 (near p. 1331)",
         rows: [
           ['Where', 'In the radial pulse groove, at the front of the wrist'],
           ['Medial', 'Tendon of [[flexor-carpi-radialis|flexor carpi radialis]]'],

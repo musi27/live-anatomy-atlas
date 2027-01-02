@@ -420,7 +420,7 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Position',
-        source: "Spleen - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1149); Gray's Anatomy, 1918 (near p. 1155)",
+        source: "Spleen - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1149); Gray's Anatomy, 1918 (near p. 1155); Gray's Anatomy, 1918 (near p. 1283)",
         rows: [
           ['Where', 'Upper left of the abdomen, under the [[diaphragm|diaphragm]]'],
           ['Peritoneum', 'Covers it, except at the hilum'],
@@ -428,7 +428,7 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Relations',
-        source: "Spleen - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1162); Gray's Anatomy, 1918 (near p. 1217); Gray's Anatomy, 1918 (near p. 1181)",
+        source: "Spleen - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1282); Gray's Anatomy, 1918 (near p. 1162); Gray's Anatomy, 1918 (near p. 1217); Gray's Anatomy, 1918 (near p. 1283); Gray's Anatomy, 1918 (near p. 1181)",
         rows: [
           ['Outer side', '[[diaphragm|Diaphragm]], then the left lung and ribs 9 to 11'],
           ['In front', '[[stomach|Stomach]]'],
@@ -439,7 +439,7 @@ export const ORGAN_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Ligaments',
-        source: "Spleen - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1155); Gray's Anatomy, 1918 (near p. 605); Gray's Anatomy, 1918 (near p. 681)",
+        source: "Spleen - Position, Structure & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 1155); Gray's Anatomy, 1918 (near p. 605); Gray's Anatomy, 1918 (near p. 681); Gray's Anatomy, 1918 (near p. 1283)",
         rows: [
           ['Gastrosplenic', 'To the greater curvature of the [[stomach|stomach]]. Holds the short gastric and left gastro-omental vessels'],
           ['Splenorenal', 'To the left [[kidney|kidney]]. Holds the splenic vessels'],
