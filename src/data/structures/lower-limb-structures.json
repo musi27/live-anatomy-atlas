@@ -729,7 +729,16 @@
     "latinName": "Musculus gluteus maximus",
     "region": "lower-limbs",
     "meshes": ["Gluteus maximus muscle"],
-    "facts": [],
+    "facts": [
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the superior and inferior gluteal arteries",
+        "source": "Muscles of the Gluteal Region - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 621); Wikipedia, Gluteus maximus",
+        "status": "draft",
+        "reviewed_by": null
+      }
+    ],
     "details": [
       {
         "field": "origin",
@@ -777,6 +786,14 @@
         "source": "Muscle Atlas: gluteus medius - University of Washington Radiology; StatPearls: Anatomy, Bony Pelvis and Lower Limb, Gluteus Medius Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the superior gluteal artery",
+        "source": "Gray's Anatomy, 1918 (near p. 622); Wikipedia, Gluteus medius",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -819,6 +836,14 @@
         "source": "Muscle Atlas: gluteus minimus - University of Washington Radiology; StatPearls: Anatomy, Bony Pelvis and Lower Limb, Gluteus Minimus Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the superior gluteal artery",
+        "source": "Gray's Anatomy, 1918 (near p. 622); Wikipedia, Gluteus minimus",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -852,7 +877,16 @@
     "latinName": "Musculus piriformis",
     "region": "lower-limbs",
     "meshes": ["Piriformis muscle"],
-    "facts": [],
+    "facts": [
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the superior gluteal, inferior gluteal and lateral sacral arteries",
+        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Piriformis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      }
+    ],
     "details": [
       {
         "field": "origin",
@@ -867,6 +901,20 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur; StatPearls: Anatomy, Abdomen and Pelvis: Bones (Ilium, Ischium, and Pubis)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Laterally rotates the thigh at the hip, and abducts it.",
+        "source": "Muscles of the Gluteal Region - TeachMeAnatomy",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Nerve to piriformis (S1, S2).",
+        "source": "Muscles of the Gluteal Region - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (pfo)",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "surgical_notes",
@@ -895,6 +943,22 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur; Muscles in the Anterior Compartment of the Thigh - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the iliolumbar artery",
+        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Iliopsoas",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the medial circumflex femoral artery",
+        "source": "Wikipedia, Iliopsoas",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -937,6 +1001,13 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "femoral-artery",
+        "source": "Muscles in the Anterior Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 630); Wikipedia, Sartorius muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -953,6 +1024,13 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Sartorius Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Flexes, abducts and laterally rotates the thigh at the hip; flexes the knee.",
+        "source": "Muscles in the Anterior Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (sart)",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "surgical_notes",
@@ -1045,6 +1123,14 @@
         "source": "Master Muscle List (pect) - Loyola University Chicago; Morphologic classification and innervation patterns of the pectineus muscle (Anat Sci Int 2021, PubMed abstract)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the obturator artery",
+        "source": "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 617); Wikipedia, Pectineus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -1061,6 +1147,13 @@
         "source": "Muscles in the Anterior Compartment of the Thigh - TeachMeAnatomy; StatPearls: Anatomy, Abdomen and Pelvis: Femoral Triangle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Adducts and flexes the thigh at the hip.",
+        "source": "Muscles in the Anterior Compartment of the Thigh - TeachMeAnatomy; Master Muscle List (pect) - Loyola University Chicago",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1081,6 +1174,21 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "source": "Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the obturator artery",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -1097,6 +1205,13 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Adducts the thigh.",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List (adlg) - Loyola University Chicago",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "surgical_notes",
@@ -1123,9 +1238,45 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "source": "Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the obturator artery",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Body and inferior ramus of the pubis.",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (adbr); Wikipedia, Adductor brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Upper part of the linea aspera of the [[femur|femur]], above [[adductor-longus|adductor longus]].",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (adbr); Wikipedia, Adductor brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Adducts the thigh.",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (adbr)",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "surgical_notes",
         "text": "Key landmark for the [[obturator-nerve|obturator nerve]]: the anterior division passes anterior to adductor brevis and the posterior division passes posterior to it.",
@@ -1162,6 +1313,22 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Adductor Magnus Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the perforating arteries",
+        "source": "Gray's Anatomy, 1918 (near p. 631); Wikipedia, Adductor magnus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the obturator artery",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -1178,6 +1345,13 @@
         "source": "Master Muscle List (admg) - Loyola University Chicago; StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Adductor Magnus Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Adducts the thigh; the hamstring part extends it.",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List (admg) - Loyola University Chicago",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1197,15 +1371,45 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the medial circumflex femoral artery",
+        "source": "Gray's Anatomy, 1918 (near p. 631); Wikipedia, Gracilis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the obturator artery",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Body and inferior ramus of the pubis, and the ramus of the ischium.",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (grac); Wikipedia, Gracilis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "insertion",
         "text": "Pes anserinus on the upper medial [[tibia|tibia]] (between [[sartorius|sartorius]] and [[semitendinosus|semitendinosus]]). Commonly harvested as a free flap or ACL graft.",
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Medial Thigh Muscles; StatPearls: Gracilis Tissue Transfer; StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Semitendinosus Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Adducts the thigh at the hip and flexes the leg at the knee.",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (grac)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1236,6 +1440,22 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur; StatPearls: Electrodiagnostic Evaluation of Peroneal Neuropathy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the perforating arteries",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 631); Wikipedia, Biceps femoris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the inferior gluteal artery",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 621)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -1252,6 +1472,13 @@
         "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tibial Nerve; StatPearls: Anatomy, Bony Pelvis and Lower Limb: Calf Peroneus Longus Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Flexes the knee and laterally rotates the bent leg; the long head also extends the hip.",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (bfem)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1271,15 +1498,45 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the perforating arteries",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 631); Wikipedia, Semitendinosus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the inferior gluteal artery",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 621); Wikipedia, Semitendinosus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Ischial tuberosity.",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (semt); Wikipedia, Semitendinosus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "insertion",
         "text": "Pes anserinus on the upper medial [[tibia|tibia]]; commonly harvested for ACL reconstruction.",
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Semitendinosus Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Flexes the knee, extends the hip, and medially rotates the thigh and the bent leg.",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (semt)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1299,15 +1556,45 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the perforating arteries",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 631); Wikipedia, Semimembranosus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the inferior gluteal artery",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 621); Wikipedia, Semimembranosus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Ischial tuberosity.",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (semm); Wikipedia, Semimembranosus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "insertion",
         "text": "Posterior medial tibial condyle and oblique popliteal ligament; forms the superomedial border of the popliteal fossa.",
         "source": "Muscle Atlas: semimembranosus - University of Washington Radiology; StatPearls: Anatomy, Abdomen and Pelvis: Femoral Region; StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tibial Nerve",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Flexes the knee, extends the hip, and medially rotates the thigh and the bent leg.",
+        "source": "Muscles in the Posterior Compartment of the Thigh - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (semm)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1377,9 +1664,37 @@
         "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; StatPearls: Lumbosacral Radiculopathy (Archived)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "anterior-tibial-artery",
+        "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; Wikipedia, Extensor hallucis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Middle of the front of the [[fibula|fibula]], and the interosseous membrane.",
+        "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; Wikipedia, Extensor hallucis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the distal phalanx of the great toe.",
+        "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (exhl); Wikipedia, Extensor hallucis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Extends the great toe and dorsiflexes the foot.",
+        "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (exhl)",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "surgical_notes",
         "text": "Classic myotome test for the L5 nerve root; its tendon lies immediately medial to the [[dorsalis-pedis-artery|dorsalis pedis artery]] on the dorsum of the foot.",
@@ -1406,9 +1721,30 @@
         "source": "Master Muscle List (exdl) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "anterior-tibial-artery",
+        "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; Wikipedia, Extensor digitorum longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral condyle of the [[tibia|tibia]], upper front of the [[fibula|fibula]] and the interosseous membrane.",
+        "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; Wikipedia, Extensor digitorum longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Middle and distal phalanges of the lateral four toes.",
+        "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (exdl) - Loyola University Chicago; Wikipedia, Extensor digitorum longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Extends the lateral four toes and assists ankle dorsiflexion.",
@@ -1435,15 +1771,37 @@
         "source": "Master Muscle List (perl) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the fibular artery",
+        "source": "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Wikipedia, Fibularis longus",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Head and upper part of the lateral side of the [[fibula|fibula]].",
+        "source": "Muscles in the Lateral Compartment of the Leg - TeachMeAnatomy; Master Muscle List (perl) - Loyola University Chicago; Wikipedia, Fibularis longus",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "insertion",
         "text": "Crosses the sole of the foot obliquely in the cuboid groove to insert into the medial cuneiform and base of the first metatarsal; everts the foot and supports the transverse arch.",
         "source": "Gray's Anatomy, 1918 (near p. 486); Muscles in the Lateral Compartment of the Leg - TeachMeAnatomy; StatPearls: Anatomy, Bony Pelvis and Lower Limb: Calf Peroneus Longus Muscle; Master Muscle List (perl) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Everts and plantarflexes the foot; supports the lateral and transverse arches.",
+        "source": "Muscles in the Lateral Compartment of the Leg - TeachMeAnatomy; Master Muscle List (perl) - Loyola University Chicago",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1464,9 +1822,38 @@
         "source": "Master Muscle List (perb) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the fibular artery",
+        "source": "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Wikipedia, Fibularis brevis",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lower two-thirds of the lateral side of the [[fibula|fibula]].",
+        "source": "Muscles in the Lateral Compartment of the Leg - TeachMeAnatomy; Master Muscle List (perb) - Loyola University Chicago; Wikipedia, Fibularis brevis",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Tuberosity at the base of the fifth metatarsal.",
+        "source": "Muscles in the Lateral Compartment of the Leg - TeachMeAnatomy; Master Muscle List (perb) - Loyola University Chicago; Wikipedia, Fibularis brevis",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Everts and plantarflexes the foot.",
+        "source": "Muscles in the Lateral Compartment of the Leg - TeachMeAnatomy; Master Muscle List (perb) - Loyola University Chicago",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "surgical_notes",
         "text": "Inserts into the tuberosity at the base of the fifth metatarsal — forced inversion can cause a pseudo-Jones avulsion fracture of the fifth metatarsal base.",
@@ -1492,9 +1879,31 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Achilles Tendon",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "popliteal-artery",
+        "note": "via the sural arteries",
+        "source": "Gray's Anatomy, 1918 (near p. 633); Wikipedia, Gastrocnemius muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral head: lateral condyle of the [[femur|femur]]. Medial head: back of the [[femur|femur]] just above the medial condyle.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (gast); Wikipedia, Gastrocnemius muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Back of the [[calcaneus|calcaneus]], through the calcaneal (Achilles) tendon.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (gast); Wikipedia, Gastrocnemius muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Powerful plantarflexor of the ankle (when knee is extended) and flexor of the knee; inserts with [[soleus|soleus]] via the calcaneal (Achilles) tendon into the [[calcaneus|calcaneus]].",
@@ -1527,9 +1936,46 @@
         "source": "Muscle Atlas: soleus - University of Washington Radiology; Master Muscle List (sole) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "popliteal-artery",
+        "note": "via the sural arteries",
+        "source": "Gray's Anatomy, 1918 (near p. 633); Wikipedia, Soleus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "directly and through the fibular artery",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 639); Wikipedia, Soleus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Upper back of the [[fibula|fibula]] and the soleal line and medial border of the [[tibia|tibia]].",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (sole) - Loyola University Chicago; Wikipedia, Soleus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Back of the [[calcaneus|calcaneus]], through the calcaneal (Achilles) tendon.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (sole) - Loyola University Chicago; Wikipedia, Soleus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Plantarflexes the foot at the ankle.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (sole) - Loyola University Chicago",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "surgical_notes",
         "text": "Principal postural plantarflexor and major musculovenous calf pump (valveless soleal venous sinuses are a frequent site of DVT).",
@@ -1555,9 +2001,30 @@
         "source": "Muscle Atlas: popliteus - University of Washington Radiology",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "popliteal-artery",
+        "source": "Gray's Anatomy, 1918 (near p. 634); Wikipedia, Popliteus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral condyle of the [[femur|femur]] and the lateral meniscus.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (pop); Wikipedia, Popliteus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Back of the upper [[tibia|tibia]], above the soleal line.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (pop); Wikipedia, Popliteus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Unlocks the extended knee by laterally rotating the [[femur|femur]] on the fixed [[tibia|tibia]] (or medially rotating the tibia when non-weight-bearing).",
@@ -1583,9 +2050,38 @@
         "source": "Master Muscle List (tibp) - Loyola University Chicago; StatPearls: Anatomy, Bony Pelvis and Lower Limb: Popliteus Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "directly and through the fibular artery",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 639); Wikipedia, Tibialis posterior muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Interosseous membrane and the back of the [[tibia|tibia]] and [[fibula|fibula]].",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (tibp) - Loyola University Chicago; Wikipedia, Tibialis posterior muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Tuberosity of the navicular and the medial cuneiform, with slips to neighbouring bones of the sole.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (tibp) - Loyola University Chicago; Wikipedia, Tibialis posterior muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Inverts and plantarflexes the foot; supports the medial arch.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (tibp) - Loyola University Chicago",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "surgical_notes",
         "text": "Most anterior structure passing behind the medial malleolus in the tarsal tunnel ('Tom, Dick And Very Nervous Harry'); chief dynamic support of the medial longitudinal arch.",
@@ -1612,9 +2108,31 @@
         "source": "Muscle Atlas: flexor hallucis longus - University of Washington Radiology; Master Muscle List (fhl) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the fibular artery",
+        "source": "Wikipedia, Flexor hallucis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lower two-thirds of the back of the [[fibula|fibula]].",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (fhl) - Loyola University Chicago; Wikipedia, Flexor hallucis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the distal phalanx of the great toe, on the sole side.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List (fhl) - Loyola University Chicago; Wikipedia, Flexor hallucis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Flexes the great toe, which helps the push-off phase of gait; grooves the underside of the sustentaculum tali of the [[calcaneus|calcaneus]].",
@@ -1641,9 +2159,30 @@
         "source": "Muscle Atlas: flexor digitorum longus - University of Washington Radiology",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 639); Wikipedia, Flexor digitorum longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Back of the [[tibia|tibia]], below the soleal line.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (fdl); Wikipedia, Flexor digitorum longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Bases of the distal phalanges of the lateral four toes, on the sole side.",
+        "source": "Muscles in the Posterior Compartment of the Leg - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (fdl); Wikipedia, Flexor digitorum longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Flexes the lateral four toes; passes immediately posterior to [[tibialis-posterior|tibialis posterior]] behind the medial malleolus.",
@@ -2311,6 +2850,22 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Adductor Magnus Muscle; Adductor minimus muscle - DocCheck Flexikon",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the obturator artery",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Wikipedia, Adductor minimus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the medial circumflex femoral artery",
+        "source": "Wikipedia, Adductor minimus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2361,6 +2916,14 @@
         "source": "Master Muscle List (admf) - Loyola University Chicago; Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the lateral plantar artery",
+        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed); Wikipedia, Abductor digiti minimi muscle of foot",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2411,6 +2974,14 @@
         "source": "Master Muscle List (abhf) - Loyola University Chicago; Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the medial plantar artery",
+        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed); Wikipedia, Abductor hallucis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2461,6 +3032,14 @@
         "source": "Master Muscle List (dif) - Loyola University Chicago; Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "dorsalis-pedis-artery",
+        "note": "via the dorsal metatarsal arteries",
+        "source": "Alagoz et al., vascular anatomy of the interosseous muscles of the foot, 2009 (PubMed); Elsevier, first dorsal interosseous of foot",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2511,6 +3090,14 @@
         "source": "Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "dorsalis-pedis-artery",
+        "note": "via the lateral tarsal artery",
+        "source": "Gray's Anatomy, 1918 (near p. 637); Wikipedia, Extensor digitorum brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2561,6 +3148,13 @@
         "source": "Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "dorsalis-pedis-artery",
+        "source": "Wikipedia, Extensor hallucis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2611,6 +3205,13 @@
         "source": "Master Muscle List (pert) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "anterior-tibial-artery",
+        "source": "Muscles in the Anterior Compartment of the Leg - TeachMeAnatomy; Wikipedia, Fibularis tertius",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2661,6 +3262,14 @@
         "source": "Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the lateral plantar artery",
+        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2711,6 +3320,14 @@
         "source": "Master Muscle List (fdbf) - Loyola University Chicago; Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the medial and lateral plantar arteries",
+        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed); Wikipedia, Flexor digitorum brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2758,7 +3375,16 @@
       "Superior gemellus muscle",
       "Inferior gemellus muscle"
     ],
-    "facts": [],
+    "facts": [
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the inferior gluteal artery",
+        "source": "Muscles of the Gluteal Region - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 621)",
+        "status": "draft",
+        "reviewed_by": null
+      }
+    ],
     "details": [
       {
         "field": "origin",
@@ -2780,6 +3406,13 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Gemelli Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Superior: nerve to obturator internus. Inferior: nerve to quadratus femoris.",
+        "source": "Muscles of the Gluteal Region - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (gemi); Master Muscle List, Loyola University Chicago (LUMEN) (gems)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2801,6 +3434,14 @@
         "source": "Master Muscle List (fhbf) - Loyola University Chicago; Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the medial plantar artery",
+        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2851,6 +3492,14 @@
         "source": "Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the medial and lateral plantar arteries",
+        "source": "Wikipedia, Lumbricals of the foot",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2902,6 +3551,14 @@
         "source": "Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the lateral plantar artery, through its plantar metatarsal branches",
+        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed); Wikipedia, Adductor hallucis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2952,6 +3609,14 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur; Obturator Nerve - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the obturator artery",
+        "source": "Muscles in the Medial Compartment of the Thigh - TeachMeAnatomy; Gray's Anatomy, 1918 (near p. 617); Wikipedia, External obturator muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -2994,7 +3659,16 @@
     "meshes": [
       "Obturator internus"
     ],
-    "facts": [],
+    "facts": [
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the inferior gluteal artery",
+        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Internal obturator muscle",
+        "status": "draft",
+        "reviewed_by": null
+      }
+    ],
     "details": [
       {
         "field": "origin",
@@ -3043,6 +3717,14 @@
         "source": "Master Muscle List (pif) - Loyola University Chicago; Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "via the plantar metatarsal arteries, from the lateral plantar artery",
+        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed); Gray's Anatomy, 1918 (near p. 640)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -3093,6 +3775,14 @@
         "source": "Master Muscle List (plnt) - Loyola University Chicago",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "popliteal-artery",
+        "note": "via the sural arteries",
+        "source": "Gray's Anatomy, 1918 (near p. 633); Wikipedia, Plantaris muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -3135,7 +3825,24 @@
     "meshes": [
       "Quadratus femoris muscle"
     ],
-    "facts": [],
+    "facts": [
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the inferior gluteal artery",
+        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Quadratus femoris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the medial circumflex femoral artery",
+        "source": "Wikipedia, Quadratus femoris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      }
+    ],
     "details": [
       {
         "field": "origin",
@@ -3184,6 +3891,14 @@
         "source": "Quadratus Plantae Muscle - Elsevier Complete Anatomy; Master Muscle List (qp) - Loyola University Chicago; Muscles of the Foot - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "posterior-tibial-artery",
+        "note": "directly and through the plantar arteries",
+        "source": "Orbay et al., vascular anatomy of plantar muscles, 2007 (PubMed); Elsevier, quadratus plantae",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
@@ -3238,6 +3953,22 @@
         "source": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tensor Fasciae Latae Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-femoral-artery",
+        "note": "via the lateral circumflex femoral artery",
+        "source": "Wikipedia, Tensor fasciae latae muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "internal-iliac-artery",
+        "note": "via the superior gluteal artery",
+        "source": "Wikipedia, Tensor fasciae latae muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [

@@ -24,21 +24,34 @@ export const RichText: React.FC<RichTextProps> = ({ text, onSelectStructure }) =
     const label = match[2];
     const exists = Boolean(getStructureById(targetId));
 
+    lastIndex = regex.lastIndex;
     if (exists) {
-      parts.push(
+      // Keep a full stop or comma on the same line as the link before it
+      const mark = /^[.,;:)]+/.exec(text.slice(lastIndex))?.[0] ?? '';
+      lastIndex += mark.length;
+      const button = (
         <button
           key={`${targetId}-${match.index}`}
           type="button"
           onClick={() => onSelectStructure(targetId)}
-          className="inline font-medium text-atlas-ochreLink underline decoration-atlas-ochre/60 decoration-1 underline-offset-2 hover:text-atlas-ink hover:decoration-atlas-ink transition-colors"
+          className="inline whitespace-normal text-left font-medium text-atlas-ochreLink underline decoration-atlas-ochre/60 decoration-1 underline-offset-2 hover:text-atlas-ink hover:decoration-atlas-ink transition-colors"
         >
           {label}
         </button>
       );
+      parts.push(
+        mark ? (
+          <span key={`${targetId}-${match.index}`} className="whitespace-nowrap">
+            {button}
+            {mark}
+          </span>
+        ) : (
+          button
+        )
+      );
     } else {
       parts.push(label);
     }
-    lastIndex = regex.lastIndex;
   }
 
   if (lastIndex < text.length) {

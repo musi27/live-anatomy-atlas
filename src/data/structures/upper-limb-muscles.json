@@ -59,6 +59,20 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Clavicular head: medial half of the front of the [[clavicle|clavicle]]. Sternocostal head: front of the sternum, upper six costal cartilages and the aponeurosis of external oblique.",
+        "source": "TeachMeAnatomy, pectoral region; Master Muscle List, Loyola University Chicago (LUMEN) (pcmj); Wikipedia, Pectoralis major",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lateral lip of the intertubercular sulcus of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, pectoral region; Master Muscle List, Loyola University Chicago (LUMEN) (pcmj); Wikipedia, Pectoralis major",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Powerful adductor and medial rotator of the [[humerus|humerus]]; clavicular head flexes the arm; sternocostal head extends the flexed arm.",
         "source": "StatPearls: Anatomy, Thorax, Pectoralis Major Major; TeachMeAnatomy, pectoral region",
@@ -93,6 +107,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the pectoral branch of the thoracoacromial artery",
+        "source": "Gray's Anatomy, 1918 (near p. 588); Wikipedia, Pectoralis minor",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "scapula",
         "note": "Medial border and upper surface of coracoid process",
@@ -108,6 +130,13 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Pectoral Muscles; Gray's Anatomy, 1918 (near p. 437)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "insertion",
+        "text": "Medial border and upper surface of the coracoid process of the [[scapula|scapula]].",
+        "source": "TeachMeAnatomy, pectoral region; Master Muscle List, Loyola University Chicago (LUMEN) (pcmn); Wikipedia, Pectoralis minor",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "action",
@@ -144,6 +173,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the clavicular branch of the thoracoacromial artery",
+        "source": "Gray's Anatomy, 1918 (near p. 588); Wikipedia, Subclavius muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "clavicle",
         "note": "Subclavian groove on inferior surface of clavicle",
@@ -153,6 +190,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "First rib and its costal cartilage, where they meet.",
+        "source": "TeachMeAnatomy, pectoral region; Master Muscle List, Loyola University Chicago (LUMEN) (subc); Wikipedia, Subclavius muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Groove on the underside of the middle third of the [[clavicle|clavicle]].",
+        "source": "TeachMeAnatomy, pectoral region; Master Muscle List, Loyola University Chicago (LUMEN) (subc); Wikipedia, Subclavius muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Anchors and depresses the [[clavicle|clavicle]] and cushions the underlying [[subclavian-vein|subclavian vein]] and brachial plexus in clavicular fractures.",
@@ -181,6 +232,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the lateral thoracic and superior thoracic arteries above, thoracodorsal artery below",
+        "source": "Gray's Anatomy, 1918 (near p. 588); Wikipedia, Serratus anterior muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "scapula",
         "note": "Costal surface of medial border and inferior angle of scapula",
@@ -196,6 +255,13 @@
         "source": "StatPearls: Anatomy, Thorax, Serratus Anterior Muscles; StatPearls: Anatomy, Thorax, Ribs",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "insertion",
+        "text": "Costal (front) surface of the medial border of the [[scapula|scapula]], down to the inferior angle.",
+        "source": "TeachMeAnatomy, pectoral region; Master Muscle List, Loyola University Chicago (LUMEN) (sera); Wikipedia, Serratus anterior muscle",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "action",
@@ -227,6 +293,14 @@
     ],
     "facts": [
       {
+        "relation": "supplied_by",
+        "target": "subclavian-artery",
+        "note": "via the superficial branch of the transverse cervical artery (superficial cervical artery)",
+        "source": "Gray's Anatomy, 1918 (near p. 583); Wikipedia, Trapezius",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "scapula",
         "note": "Acromion and spine of scapula (plus lateral third of clavicle)",
@@ -244,11 +318,25 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "field": "insertion",
+        "text": "Lateral third of the [[clavicle|clavicle]], acromion and spine of the [[scapula|scapula]].",
+        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (trap); Wikipedia, Trapezius",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Motor supply is the spinal accessory nerve (CN XI; proprioception C3–C4). Upper fibres elevate, middle retract, lower depress, and upper + lower rotate the [[scapula|scapula]] upward for overhead abduction.",
         "source": "StatPearls: Anatomy, Back, Trapezius; Master Muscle List, Loyola University Chicago (LUMEN) (trap)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Accessory nerve (CN XI) for movement; C3 and C4 carry position sense.",
+        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (trap)",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "surgical_notes",
@@ -278,6 +366,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the thoracodorsal artery, from the subscapular artery",
+        "source": "Wikipedia, Latissimus dorsi muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "humerus",
         "note": "Floor of intertubercular sulcus ('a lady between two majors')",
@@ -287,6 +383,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Spinous processes from T7 down, thoracolumbar fascia, iliac crest, the lower three or four ribs and the inferior angle of the [[scapula|scapula]].",
+        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (lat); Wikipedia, Latissimus dorsi muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Floor of the intertubercular sulcus of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (lat); Wikipedia, Latissimus dorsi muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Extends, adducts, and medially rotates the [[humerus|humerus]] (climbing / swimming stroke).",
@@ -323,6 +433,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "subclavian-artery",
+        "note": "via the dorsal scapular artery",
+        "source": "Wikipedia, Levator scapulae muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "scapula",
         "note": "Superior angle and upper medial border of scapula",
@@ -332,6 +450,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Transverse processes of C1 to C4.",
+        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (ls); Wikipedia, Levator scapulae muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Medial border of the [[scapula|scapula]], from the superior angle to the spine.",
+        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (ls); Wikipedia, Levator scapulae muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Elevates the [[scapula|scapula]] and tilts the glenoid cavity inferiorly.",
@@ -360,6 +492,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "subclavian-artery",
+        "note": "via the dorsal scapular artery (deep branch of the transverse cervical)",
+        "source": "Gray's Anatomy, 1918 (near p. 583); Wikipedia, Rhomboid major muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "scapula",
         "note": "Medial border of scapula from spine to inferior angle",
@@ -369,6 +509,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Minor: nuchal ligament and spinous processes of C7 and T1. Major: spinous processes of T2 to T5.",
+        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (rhmj); Master Muscle List, Loyola University Chicago (LUMEN) (rhmn); Wikipedia, Rhomboid major muscle; Wikipedia, Rhomboid minor muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Medial border of the [[scapula|scapula]]: minor at the level of the spine, major below it, down to the inferior angle.",
+        "source": "TeachMeAnatomy, extrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (rhmj); Master Muscle List, Loyola University Chicago (LUMEN) (rhmn); Wikipedia, Rhomboid major muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Retract and elevate the [[scapula|scapula]] and rotate the glenoid downward.",
@@ -401,6 +555,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the thoracoacromial artery, and the anterior and posterior circumflex humeral arteries",
+        "source": "Gray's Anatomy, 1918 (near p. 588); Gray's Anatomy, 1918 (near p. 589); Wikipedia, Deltoid muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "origin_on",
         "target": "clavicle",
         "note": "Lateral third of anterior border of clavicle",
@@ -426,6 +588,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral third of the [[clavicle|clavicle]], acromion and spine of the [[scapula|scapula]].",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (delt); Wikipedia, Deltoid muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Deltoid tuberosity of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (delt); Wikipedia, Deltoid muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Primary abductor of the arm from 15° to 90° (acromial fibres); anterior fibres flex and medially rotate; posterior fibres extend and laterally rotate.",
@@ -461,6 +637,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "subclavian-artery",
+        "note": "via the suprascapular artery",
+        "source": "Gray's Anatomy, 1918 (near p. 582); Wikipedia, Supraspinatus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "origin_on",
         "target": "scapula",
         "note": "Supraspinous fossa of scapula",
@@ -478,6 +662,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Supraspinous fossa of the [[scapula|scapula]].",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (sups); Wikipedia, Supraspinatus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Greater tubercle of the [[humerus|humerus]], superior facet.",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (sups); Wikipedia, Supraspinatus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Initiates the first 15° of glenohumeral abduction and compresses the humeral head into the glenoid cavity.",
@@ -513,6 +711,22 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "subclavian-artery",
+        "note": "via the suprascapular artery",
+        "source": "Wikipedia, Infraspinatus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the circumflex scapular artery",
+        "source": "Wikipedia, Infraspinatus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "origin_on",
         "target": "scapula",
         "note": "Infraspinous fossa of scapula",
@@ -530,6 +744,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Infraspinous fossa of the [[scapula|scapula]].",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (infs); Wikipedia, Infraspinatus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Greater tubercle of the [[humerus|humerus]], middle facet.",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (infs); Wikipedia, Infraspinatus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Principal lateral (external) rotator of the glenohumeral joint and posterior cuff stabiliser.",
@@ -558,6 +786,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the posterior circumflex humeral and circumflex scapular arteries",
+        "source": "Wikipedia, Teres minor muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "origin_on",
         "target": "scapula",
         "note": "Upper two-thirds of lateral border of scapula",
@@ -575,6 +811,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Upper two-thirds of the lateral border of the [[scapula|scapula]], on the back.",
+        "source": "TeachMeAnatomy, intrinsic; Wikipedia, Teres minor muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Greater tubercle of the [[humerus|humerus]], inferior facet.",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (tmn); Wikipedia, Teres minor muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Laterally rotates the [[humerus|humerus]] and forms the superior boundary of the quadrangular space (transmitting [[axillary-nerve|axillary nerve]]).",
@@ -614,6 +864,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the subscapular artery",
+        "source": "Gray's Anatomy, 1918 (near p. 589); Wikipedia, Subscapularis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "origin_on",
         "target": "scapula",
         "note": "Subscapular fossa (anterior surface of scapula)",
@@ -631,6 +889,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Subscapular fossa of the [[scapula|scapula]].",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (subs); Wikipedia, Subscapularis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lesser tubercle of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (subs); Wikipedia, Subscapularis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Primary medial (internal) rotator of the [[humerus|humerus]] and major anterior dynamic stabiliser of the shoulder (tested with Gerber's lift-off / belly-press test).",
@@ -659,6 +931,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "axillary-artery",
+        "note": "via the subscapular artery and its circumflex scapular branch",
+        "source": "Wikipedia, Teres major muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "origin_on",
         "target": "scapula",
         "note": "Inferior angle of dorsal scapula",
@@ -676,6 +956,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Back of the inferior angle of the [[scapula|scapula]].",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (tmj); Wikipedia, Teres major muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Medial lip of the intertubercular sulcus of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, intrinsic; Master Muscle List, Loyola University Chicago (LUMEN) (tmj); Wikipedia, Teres major muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Adducts and medially rotates the [[humerus|humerus]] (NOT a rotator cuff muscle). Its lower border marks the anatomical transition from [[axillary-artery|axillary]] to [[brachial-artery|brachial artery]].",
@@ -812,6 +1106,20 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Tip of the coracoid process of the [[scapula|scapula]], with the short head of [[biceps-brachii|biceps brachii]].",
+        "source": "TeachMeAnatomy, upper arm; Master Muscle List, Loyola University Chicago (LUMEN) (cora); Wikipedia, Coracobrachialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Medial side of the middle of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, upper arm; Wikipedia, Coracobrachialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Flexes and weakly adducts the arm at the glenohumeral joint.",
         "source": "TeachMeAnatomy, upper arm",
@@ -882,6 +1190,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lower half of the front of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, upper arm; Master Muscle List, Loyola University Chicago (LUMEN) (brac); Wikipedia, Brachialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Coronoid process and tuberosity of the [[ulna|ulna]].",
+        "source": "TeachMeAnatomy, upper arm; Master Muscle List, Loyola University Chicago (LUMEN) (brac); Wikipedia, Brachialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Workhorse flexor of the elbow joint in all positions of forearm pronation and supination.",
@@ -955,6 +1277,20 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Long head: infraglenoid tubercle of the [[scapula|scapula]]. Lateral head: back of the [[humerus|humerus]] above the radial groove. Medial head: back of the [[humerus|humerus]] below the radial groove.",
+        "source": "TeachMeAnatomy, upper arm; Master Muscle List, Loyola University Chicago (LUMEN) (tric); Wikipedia, Triceps",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Olecranon of the [[ulna|ulna]].",
+        "source": "TeachMeAnatomy, upper arm; Master Muscle List, Loyola University Chicago (LUMEN) (tric); Wikipedia, Triceps",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Chief extensor of the elbow joint (triceps reflex tests C7); long head assists shoulder extension and adduction and forms the medial border of the quadrangular space.",
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles; StatPearls: Anatomy, Shoulder and Upper Limb, Triceps Muscle; Kenhub, triceps brachii muscle",
@@ -981,9 +1317,38 @@
         "source": "Kenhub, anconeus muscle; Master Muscle List, Loyola University Chicago (LUMEN) (anco); Gray's Anatomy, 1918 (near p. 943)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "profunda-brachii-artery",
+        "source": "Wikipedia, Anconeus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the recurrent interosseous artery",
+        "source": "Wikipedia, Anconeus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral epicondyle of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (anco); Wikipedia, Anconeus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lateral side of the olecranon and upper back of the [[ulna|ulna]].",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (anco); Wikipedia, Anconeus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Assists elbow extension, supports the dorsal elbow capsule and helps resist posterolateral instability; forms the posterior border of the Kocher lateral approach to the elbow.",
@@ -1012,6 +1377,20 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "ulnar-artery",
+        "source": "TeachMeAnatomy, anterior forearm; Gray's Anatomy, 1918 (near p. 596); Wikipedia, Pronator teres muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "source": "TeachMeAnatomy, anterior forearm; Wikipedia, Pronator teres muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "radius",
         "note": "Pronator tuberosity on lateral mid-shaft of radius",
@@ -1021,6 +1400,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Humeral head: medial epicondyle of the [[humerus|humerus]] (common flexor origin). Ulnar head: coronoid process of the [[ulna|ulna]].",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (prt); Wikipedia, Pronator teres muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Middle of the lateral side of the [[radius|radius]].",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (prt); Wikipedia, Pronator teres muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Pronates forearm and assists elbow flexion; forms the medial boundary of the cubital fossa.",
@@ -1054,9 +1447,30 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "ulnar-artery",
+        "source": "Wikipedia, Flexor carpi radialis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Medial epicondyle of the [[humerus|humerus]] (common flexor origin).",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fcr); Wikipedia, Flexor carpi radialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Bases of the second and third metacarpals.",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fcr); Wikipedia, Flexor carpi radialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Flexes and radially deviates the wrist; inserts on bases of 2nd and 3rd metacarpals through its own tunnel on [[trapezium|trapezium]] (outside the carpal tunnel).",
@@ -1090,9 +1504,30 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles; Kenhub, palmaris longus muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "ulnar-artery",
+        "source": "Wikipedia, Palmaris longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Medial epicondyle of the [[humerus|humerus]] (common flexor origin).",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (pl); Wikipedia, Palmaris longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "[[palmar-aponeurosis|Palmar aponeurosis]] and flexor retinaculum.",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (pl); Wikipedia, Palmaris longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Weak wrist flexor; inserts into the [[palmar-aponeurosis|palmar aponeurosis]] superficial to the flexor retinaculum.",
@@ -1128,6 +1563,13 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "ulnar-artery",
+        "source": "Gray's Anatomy, 1918 (near p. 597); Wikipedia, Flexor carpi ulnaris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "pisiform",
         "note": "Pisiform, hook of hamate, and base of 5th metacarpal",
@@ -1137,6 +1579,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Humeral head: medial epicondyle of the [[humerus|humerus]] (common flexor origin). Ulnar head: olecranon of the [[ulna|ulna]].",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fcu); Wikipedia, Flexor carpi ulnaris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Pisiform, hook of the [[hamate|hamate]] and base of the fifth metacarpal.",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fcu); Wikipedia, Flexor carpi ulnaris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Flexes and ulnarly deviates the wrist; its aponeurotic arch between humeral and ulnar heads (Osborne's ligament) roofs the cubital tunnel transmitting the [[ulnar-nerve|ulnar nerve]].",
@@ -1166,9 +1622,37 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Superficialis Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "ulnar-artery",
+        "source": "TeachMeAnatomy, anterior forearm",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "source": "TeachMeAnatomy, anterior forearm; Wikipedia, Flexor digitorum superficialis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Medial epicondyle of the [[humerus|humerus]] (common flexor origin), coronoid process of the [[ulna|ulna]] and front of the [[radius|radius]].",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fds); Wikipedia, Flexor digitorum superficialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Middle phalanges of the four fingers.",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fds); Wikipedia, Flexor digitorum superficialis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Flexes the proximal interphalangeal (PIP) joints of digits 2–5 (tendons split at Camper's chiasm around [[flexor-digitorum-profundus|FDP]] to insert on the middle phalanges). The [[median-nerve|median nerve]] and [[ulnar-artery|ulnar artery]] pass beneath its fibrous arch.",
@@ -1206,9 +1690,31 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles; TeachMeAnatomy, anterior forearm",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the anterior interosseous artery",
+        "source": "Wikipedia, Flexor digitorum profundus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Upper front and medial side of the [[ulna|ulna]], and the interosseous membrane.",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fdp); Wikipedia, Flexor digitorum profundus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Bases of the distal phalanges of the four fingers.",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fdp); Wikipedia, Flexor digitorum profundus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Sole flexor of the distal interphalangeal (DIP) joints of digits 2–5; also gives origin to the [[lumbricals|lumbricals]] in the palm.",
@@ -1242,9 +1748,31 @@
         "source": "Median nerve review (Cureus, 2025); Kenhub, flexor pollicis longus muscle; StatPearls: Anatomy, Shoulder and Upper Limb, Muscles; Master Muscle List, Loyola University Chicago (LUMEN) (fpl)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the anterior interosseous artery",
+        "source": "Wikipedia, Flexor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Middle of the front of the [[radius|radius]], and the interosseous membrane.",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fpl); Wikipedia, Flexor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the distal phalanx of the thumb.",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (fpl); Wikipedia, Flexor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Sole flexor of the interphalangeal (IP) joint of the thumb; runs through the carpal tunnel on its radial side.",
@@ -1278,9 +1806,31 @@
         "source": "Median nerve review (Cureus, 2025); Kenhub, pronator quadratus muscle; StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the anterior interosseous artery",
+        "source": "Wikipedia, Pronator quadratus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lower front of the [[ulna|ulna]].",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (pq); Wikipedia, Pronator quadratus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lower front of the [[radius|radius]].",
+        "source": "TeachMeAnatomy, anterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (pq); Wikipedia, Pronator quadratus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Primary pronator of the forearm (especially with the elbow flexed, isolating it from [[pronator-teres|pronator teres]]); elevated off the distal [[radius|radius]] during volar locking-plate fixation.",
@@ -1310,6 +1860,14 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "note": "via the radial recurrent artery",
+        "source": "Gray's Anatomy, 1918 (near p. 593); Wikipedia, Brachioradialis",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "relation": "insertion_on",
         "target": "radius",
         "note": "Lateral surface of distal radius just proximal to styloid process",
@@ -1319,6 +1877,20 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Upper two-thirds of the lateral supracondylar ridge of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (brds); Wikipedia, Brachioradialis",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lower end of the [[radius|radius]], just above the styloid process.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (brds); Wikipedia, Brachioradialis",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Flexes the elbow strongest in mid-pronation (hammer position); forms the lateral boundary of the cubital fossa and overlies the [[radial-artery|radial artery]] and [[superficial-radial-nerve|superficial radial nerve]]. Supinator reflex tests C5–C6.",
@@ -1346,9 +1918,30 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles; StatPearls: Anatomy, Shoulder and Upper Limb, Wrist Extensor Muscles; StatPearls: Posterior Interosseous Nerve Syndrome",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "source": "Gray's Anatomy, 1918 (near p. 594); Wikipedia, Extensor carpi radialis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lower third of the lateral supracondylar ridge of the [[humerus|humerus]].",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (ecrl); Wikipedia, Extensor carpi radialis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Back of the base of the second metacarpal.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (ecrl); Wikipedia, Extensor carpi radialis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Extends and radially deviates the wrist (2nd dorsal extensor compartment → base of 2nd metacarpal). Because it is supplied by the main [[radial-nerve|radial nerve]] above the elbow, wrist extension is preserved (with radial deviation) in [[posterior-interosseous-nerve|PIN]] palsy.",
@@ -1376,9 +1969,30 @@
         "source": "Master Muscle List, Loyola University Chicago (LUMEN) (ecrb); StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Extensor Carpi Radialis Brevis Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "source": "Gray's Anatomy, 1918 (near p. 594); Wikipedia, Extensor carpi radialis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral epicondyle of the [[humerus|humerus]] (common extensor origin).",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (ecrb); Wikipedia, Extensor carpi radialis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Back of the base of the third metacarpal.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (ecrb); Wikipedia, Extensor carpi radialis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Central wrist extensor inserting on base of 3rd metacarpal; primary site of tendinopathy in lateral epicondylitis ('tennis elbow').",
@@ -1405,9 +2019,31 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the posterior interosseous artery",
+        "source": "Gray's Anatomy, 1918 (near p. 597); Wikipedia, Extensor digitorum muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral epicondyle of the [[humerus|humerus]] (common extensor origin).",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (edh); Wikipedia, Extensor digitorum muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Extensor expansions of the four fingers, to the middle and distal phalanges.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (edh); Wikipedia, Extensor digitorum muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Primary extensor of the MCP joints of digits 2–5 (4th dorsal extensor compartment); joins the extensor expansion with [[lumbricals|lumbricals]] and interossei.",
@@ -1434,9 +2070,31 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the posterior interosseous artery",
+        "source": "Gray's Anatomy, 1918 (near p. 597); Wikipedia, Extensor digiti minimi muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral epicondyle of the [[humerus|humerus]] (common extensor origin).",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (edm); Wikipedia, Extensor digiti minimi muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Extensor expansion of the little finger.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (edm); Wikipedia, Extensor digiti minimi muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Independent extensor of the little finger (5th dorsal extensor compartment); among the first tendons ruptured in rheumatoid Vaughan-Jackson syndrome, with the little-finger slip of extensor digitorum.",
@@ -1463,9 +2121,38 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "ulnar-artery",
+        "source": "Wikipedia, Extensor carpi ulnaris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the posterior interosseous artery",
+        "source": "Gray's Anatomy, 1918 (near p. 597)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral epicondyle of the [[humerus|humerus]] (common extensor origin) and the posterior border of the [[ulna|ulna]].",
+        "source": "TeachMeAnatomy, posterior forearm; Wikipedia, Extensor carpi ulnaris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the fifth metacarpal.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (ecu); Wikipedia, Extensor carpi ulnaris muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Extends and ulnarly deviates the wrist (6th dorsal extensor compartment → base of 5th metacarpal); weakened in [[posterior-interosseous-nerve|PIN]] palsy causing radial deviation on wrist extension.",
@@ -1492,9 +2179,31 @@
         "source": "Upper limb nerve examination review (Malaysian Journal of Medical Sciences, 2023); Supinator, Complete Anatomy, Elsevier; Nerve route to Supinator, Eaton Hand Surgery",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "note": "via the radial recurrent artery",
+        "source": "Gray's Anatomy, 1918 (near p. 593); Wikipedia, Supinator muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lateral epicondyle of the [[humerus|humerus]], radial collateral and annular ligaments, and supinator crest of the [[ulna|ulna]].",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (sup); Wikipedia, Supinator muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lateral side of the upper [[radius|radius]].",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (sup); Wikipedia, Supinator muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Supinates the forearm (especially when the elbow is extended, whereas [[biceps-brachii|biceps brachii]] dominates when flexed).",
@@ -1528,9 +2237,31 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the posterior interosseous artery",
+        "source": "Gray's Anatomy, 1918 (near p. 597); Wikipedia, Abductor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Back of the [[ulna|ulna]] and [[radius|radius]], and the interosseous membrane.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (abpl); Wikipedia, Abductor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the first metacarpal, lateral side.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (abpl); Wikipedia, Abductor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Abducts and extends the thumb at the 1st CMC joint; shares the 1st dorsal extensor compartment with [[extensor-pollicis-brevis|EPB]] (lateral border of anatomical snuffbox; inflamed in de Quervain tenosynovitis).",
@@ -1557,9 +2288,31 @@
         "source": "Master Muscle List, Loyola University Chicago (LUMEN) (epb)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the posterior interosseous artery",
+        "source": "Gray's Anatomy, 1918 (near p. 597); Wikipedia, Extensor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Back of the [[radius|radius]] and the interosseous membrane.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (epb); Wikipedia, Extensor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the proximal phalanx of the thumb.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (epb); Wikipedia, Extensor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Extends the thumb MCP joint; runs in the 1st dorsal extensor compartment with [[abductor-pollicis-longus|APL]] (often separated by an intracompartmental septum that must be released in de Quervain surgery).",
@@ -1586,9 +2339,31 @@
         "source": "Master Muscle List, Loyola University Chicago (LUMEN) (epl)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the posterior interosseous artery",
+        "source": "Gray's Anatomy, 1918 (near p. 597); Wikipedia, Extensor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Middle third of the back of the [[ulna|ulna]], and the interosseous membrane.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (epl); Wikipedia, Extensor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the distal phalanx of the thumb.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (epl); Wikipedia, Extensor pollicis longus muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Extends the thumb IP joint (retropulsion); hooks around Lister's tubercle of [[radius|radius]] in the 3rd dorsal compartment to form the ulnar border of the anatomical snuffbox. Prone to attrition rupture after undisplaced Colles fracture (reconstructed with [[extensor-indicis|EIP]] tendon transfer).",
@@ -1615,9 +2390,31 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "common-interosseous-artery",
+        "note": "via the posterior interosseous artery",
+        "source": "Gray's Anatomy, 1918 (near p. 597); Wikipedia, Extensor indicis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lower back of the [[ulna|ulna]] and the interosseous membrane, below [[extensor-pollicis-longus|extensor pollicis longus]].",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (exi); Wikipedia, Extensor indicis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Extensor expansion of the index finger.",
+        "source": "TeachMeAnatomy, posterior forearm; Master Muscle List, Loyola University Chicago (LUMEN) (exi); Wikipedia, Extensor indicis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Independent index finger extension (4th dorsal extensor compartment, inserting ulnar to [[extensor-digitorum|EDC]]); standard donor tendon for [[extensor-pollicis-longus|EPL]] rupture reconstruction.",
@@ -1645,9 +2442,38 @@
         "source": "Kenhub, abductor pollicis brevis muscle; LOAF muscles, GPnotebook",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "superficial-palmar-arch",
+        "source": "Wikipedia, Abductor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "note": "via the superficial palmar branch",
+        "source": "Gray's Anatomy, 1918 (near p. 594)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Flexor retinaculum and the tubercles of the [[scaphoid|scaphoid]] and [[trapezium|trapezium]].",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (abpb); Wikipedia, Abductor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lateral side of the base of the proximal phalanx of the thumb.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (abpb); Wikipedia, Abductor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Palmar abduction of the thumb; the best single muscle for testing [[median-nerve|median nerve]] motor function in the hand.",
@@ -1675,9 +2501,38 @@
         "source": "Kenhub, opponens pollicis muscle; LOAF muscles, GPnotebook",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "superficial-palmar-arch",
+        "source": "Wikipedia, Opponens pollicis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "note": "via the superficial palmar branch",
+        "source": "Gray's Anatomy, 1918 (near p. 594)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Flexor retinaculum and tubercle of the [[trapezium|trapezium]].",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (op); Wikipedia, Opponens pollicis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lateral side of the first metacarpal.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (op); Wikipedia, Opponens pollicis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Rotates and opposes the 1st metacarpal across the palm so the thumb pad meets the fingertips.",
@@ -1715,9 +2570,38 @@
         "source": "TeachMeAnatomy, hand; StatPearls: Anatomy, Shoulder and Upper Limb, Hand Adductor Pollicis",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "superficial-palmar-arch",
+        "source": "Wikipedia, Flexor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "note": "via the superficial palmar branch",
+        "source": "Gray's Anatomy, 1918 (near p. 594)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Flexor retinaculum and tubercle of the [[trapezium|trapezium]].",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (fpb); Wikipedia, Flexor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the proximal phalanx of the thumb.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (fpb); Wikipedia, Flexor pollicis brevis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Flexes the thumb MCP joint; classic dual-innervated intrinsic hand muscle (superficial head [[median-nerve|median]], deep head [[deep-ulnar-nerve|deep ulnar]]).",
@@ -1744,9 +2628,30 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Adductor Pollicis",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-palmar-arch",
+        "source": "Wikipedia, Adductor pollicis muscle",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Oblique head: [[capitate|capitate]] and bases of the second and third metacarpals. Transverse head: front of the third metacarpal.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (adpo); Wikipedia, Adductor pollicis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Medial side of the base of the proximal phalanx of the thumb.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (adpo); Wikipedia, Adductor pollicis muscle",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Adducts the thumb for key pinch; paralysis produces a positive Froment's sign ([[flexor-pollicis-longus|FPL]] compensates by flexing the thumb IP joint). The [[radial-artery|radial artery]] enters the palm between its oblique and transverse heads to form the [[deep-palmar-arch|deep palmar arch]].",
@@ -1777,9 +2682,30 @@
         "source": "Kenhub, abductor digiti minimi muscle of hand",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "ulnar-artery",
+        "source": "Wikipedia, Abductor digiti minimi muscle of the hand",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Abductor: pisiform. Flexor and opponens: hook of the [[hamate|hamate]] and flexor retinaculum.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (abdh); Master Muscle List, Loyola University Chicago (LUMEN) (fdmh); Master Muscle List, Loyola University Chicago (LUMEN) (odmh); Wikipedia, Abductor digiti minimi muscle of the hand",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Abductor and flexor: base of the proximal phalanx of the little finger. Opponens: medial side of the fifth metacarpal.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (abdh); Master Muscle List, Loyola University Chicago (LUMEN) (fdmh); Master Muscle List, Loyola University Chicago (LUMEN) (odmh); Wikipedia, Abductor digiti minimi muscle of the hand",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Abduct, flex, and oppose the little finger; the [[deep-ulnar-nerve|deep branch of ulnar nerve]] dives between abductor and flexor digiti minimi at the hook of [[hamate|hamate]].",
@@ -1817,9 +2743,38 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles; TeachMeAnatomy, hand",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "superficial-palmar-arch",
+        "note": "with its common palmar digital arteries",
+        "source": "Wikipedia, Lumbricals of the hand",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-palmar-arch",
+        "source": "Wikipedia, Lumbricals of the hand",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Tendons of [[flexor-digitorum-profundus|flexor digitorum profundus]], in the palm.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (lumh); Wikipedia, Lumbricals of the hand",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Extensor expansions of the four fingers, on the thumb side.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (lumh); Wikipedia, Lumbricals of the hand",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Originate from [[flexor-digitorum-profundus|FDP]] tendons and insert into the radial side of the dorsal extensor expansion: flex the MCP joints while extending the PIP and DIP joints (prevents clawing — paralysis of 3rd & 4th lumbricals causes ulnar claw hand).",
@@ -1846,9 +2801,39 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "radial-artery",
+        "note": "via the dorsal metacarpal arteries",
+        "source": "Wikipedia, Dorsal interossei of the hand",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-palmar-arch",
+        "note": "via the palmar metacarpal arteries",
+        "source": "Wikipedia, Dorsal interossei of the hand",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Each from the facing sides of two neighbouring metacarpals.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (dih); Wikipedia, Dorsal interossei of the hand",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Base of the proximal phalanx and extensor expansion of the index, middle and ring fingers.",
+        "source": "TeachMeAnatomy, hand; Master Muscle List, Loyola University Chicago (LUMEN) (dih); Wikipedia, Dorsal interossei of the hand",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "action",
         "text": "Four bipennate muscles that ABduct digits 2–4 away from the midline (DAB) and assist MCP flexion + IP extension. Wasting of the 1st dorsal interosseous is a characteristic visible sign of more severe ulnar neuropathy.",
@@ -1875,6 +2860,14 @@
         "source": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "relation": "supplied_by",
+        "target": "deep-palmar-arch",
+        "note": "via the palmar metacarpal arteries",
+        "source": "Wikipedia, Palmar interossei muscles",
+        "status": "draft",
+        "reviewed_by": null
       }
     ],
     "details": [

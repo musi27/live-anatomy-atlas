@@ -22,7 +22,7 @@ describe('sources of the checked facts', () => {
 
   it('gives gluteus maximus its own nerve, which the model has no part for', () => {
     const rec = STRUCTURE_RECORDS.find((r) => r.id === 'gluteus-maximus');
-    expect(rec?.facts).toEqual([]);
+    expect(rec?.facts.filter((f) => f.relation === 'innervated_by')).toEqual([]);
     expect(rec?.details.find((d) => d.field === 'nerve_supply')?.text).toMatch(/^Inferior gluteal nerve/);
   });
 });
