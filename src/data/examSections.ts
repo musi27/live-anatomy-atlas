@@ -1,5 +1,6 @@
 import type { DetailField } from '../types/anatomy';
 import { ORGAN_CARDS } from './examOrgans';
+import { CHEST_CARDS } from './examChest';
 import { PULSE_CARDS } from './examPulses';
 
 /** A heading on a card with short rows under it: what the row is about, then the fact. Links as in RichText. */
@@ -27,6 +28,7 @@ const WIKI_RADIAL = 'Wikipedia, Radial artery';
 export const EXAM_CARDS: Record<string, ExamCard> = {
   ...ORGAN_CARDS,
   ...PULSE_CARDS,
+  ...CHEST_CARDS,
   'biceps-brachii': {
     sections: [
       {
