@@ -179,6 +179,13 @@
         "source": "StatPearls: Anatomy, Head and Neck: Sternocleidomastoid Muscle; Sternocleidomastoid Muscle Left - Complete Anatomy, Elsevier; Gray's Anatomy, 1918 (near p. 390); StatPearls: Vascular Tunneled Central Catheter Access (Archived)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Occipital and superior thyroid arteries, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Wikipedia, Sternocleidomastoid muscle; Sternocleidomastoid Muscle Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -198,6 +205,34 @@
         "source": "Scalene Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "insertion",
+        "text": "Scalene tubercle of the [[first-rib|first rib]].",
+        "source": "Scalene Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (sa)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Lifts the first rib. One side: bends the neck to the same side. Both sides: flex it.",
+        "source": "Scalene Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (sa)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Anterior rami of C5 and C6.",
+        "source": "Scalene Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (sa)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending cervical branch of the inferior thyroid artery, from the [[subclavian-artery|subclavian]].",
+        "source": "Gray's Anatomy, 1918 (near p. 581); Wikipedia, Scalene muscles; Scalenus Anterior Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "surgical_notes",
@@ -229,11 +264,32 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Zygomatic arch, and the zygomatic process of the maxilla.",
+        "source": "Muscles of Mastication - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (mass)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lateral surface of the ramus and angle of the [[mandible|mandible]].",
+        "source": "Muscles of Mastication - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (mass)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Powerful elevator of the [[mandible|mandible]]; the parotid duct crosses its superficial surface before piercing buccinator opposite the upper second molar.",
         "source": "StatPearls: Anatomy, Head and Neck, Masseter Muscle; StatPearls: Anatomy, Head and Neck: Buccinator Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Masseteric branch of the maxillary artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 561); Wikipedia, Masseter muscle; Masseter Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -258,11 +314,32 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Temporal fossa, on the side of the skull.",
+        "source": "Muscles of Mastication - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (temp)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "insertion",
         "text": "Coronoid process and anterior ramus of the [[mandible|mandible]]; elevates and (posterior fibres) retracts the mandible.",
         "source": "StatPearls: Facial Implants",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Lifts the [[mandible|mandible]] (closes the mouth). The back fibres pull it backwards.",
+        "source": "Muscles of Mastication - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (temp)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Deep temporal branches of the maxillary artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 561); Wikipedia, Temporalis muscle; Temporalis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -297,6 +374,34 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Front belly: digastric fossa of the [[mandible|mandible]]. Back belly: mastoid process of the [[temporal-bone|temporal bone]].",
+        "source": "Suprahyoid Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (dig)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "The two bellies meet at a tendon, held to the [[hyoid-bone|hyoid bone]] by a fibrous loop.",
+        "source": "Suprahyoid Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (dig)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Lowers the [[mandible|mandible]] and lifts the [[hyoid-bone|hyoid bone]].",
+        "source": "Suprahyoid Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (dig)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Front belly: submental branch of the facial artery. Back belly: occipital and posterior auricular arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 555); Gray's Anatomy, 1918 (near p. 556); Suprahyoid Muscles - TeachMeAnatomy; Wikipedia, Digastric muscle; Digastric Muscle Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "surgical_notes",
         "text": "Its two bellies come from different pharyngeal arches, hence two nerves; the posterior belly lies over the carotid arteries, [[internal-jugular-vein|internal jugular vein]] and [[hypoglossal-nerve|CN XII]], a key landmark in neck dissection.",
         "source": "StatPearls: Anatomy, Head and Neck, Digastric Muscle; StatPearls: Anatomy, Head and Neck: Suprahyoid Muscle",
@@ -326,6 +431,34 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Medial margin of the orbit, medial palpebral ligament and lacrimal bone.",
+        "source": "Muscles of Facial Expression - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (ooc)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Skin around the orbit and the eyelids.",
+        "source": "Muscles of Facial Expression - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (ooc)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Closes the eyelids: gently (palpebral part) or tightly (orbital part). Helps tears drain.",
+        "source": "Muscles of Facial Expression - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (ooc)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Facial and superficial temporal arteries, from the [[external-carotid-artery|external carotid]]. Ophthalmic artery, from the [[internal-carotid-artery|internal carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 556); Gray's Anatomy, 1918 (near p. 559); Wikipedia, Orbicularis oculi muscle; Orbicularis Oculi Muscle Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "surgical_notes",
         "text": "Closes the eyelids (efferent limb of the corneal reflex); paralysis in lower motor neuron [[facial-nerve|CN VII]] palsy risks exposure keratitis.",
         "source": "Muscles of Facial Expression - TeachMeAnatomy; StatPearls: Neuroanatomy, Cranial Nerve 7 (Facial) (Archived)",
@@ -354,11 +487,32 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Lateral part of the common tendinous ring.",
+        "source": "Extraocular Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (lr)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lateral side of the sclera, in front of the equator of the eye.",
+        "source": "Extraocular Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (lr)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Purely abducts the eyeball (LR6); palsy causes convergent strabismus and horizontal diplopia worse on ipsilateral gaze.",
         "source": "Extraocular Muscles - TeachMeAnatomy; StatPearls: Abducens Nerve Palsy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Muscular branches of the ophthalmic artery, from the [[internal-carotid-artery|internal carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 571); Lateral Rectus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -382,11 +536,32 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Body of the [[sphenoid-bone|sphenoid]].",
+        "source": "Extraocular Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (so)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Its tendon turns at the trochlea, then reaches the sclera behind the equator of the eye.",
+        "source": "Extraocular Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (so)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Intorts, depresses (especially in adduction), and abducts the eyeball (SO4); palsy causes vertical diplopia worse looking down and in (walking downstairs or reading).",
         "source": "Extraocular Muscles - TeachMeAnatomy; StatPearls: Anatomy, Head and Neck: Eye Superior Oblique Muscle; Trochlear Nerve (CN IV) - Course, Motor Supply & 3D Model, TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Muscular branches of the ophthalmic artery, from the [[internal-carotid-artery|internal carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 571); Wikipedia, Superior oblique muscle; Superior Oblique Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -417,11 +592,32 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Recti: common tendinous ring. Inferior oblique: front of the floor of the orbit. Levator palpebrae: lesser wing of the [[sphenoid-bone|sphenoid]].",
+        "source": "Extraocular Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (sr); Master Muscle List, Loyola University Chicago (LUMEN) (ir); Master Muscle List, Loyola University Chicago (LUMEN) (mr); Master Muscle List, Loyola University Chicago (LUMEN) (io); Master Muscle List, Loyola University Chicago (LUMEN) (lps)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Recti: sclera, in front of the equator of the eye. Inferior oblique: sclera, behind the equator. Levator palpebrae: upper eyelid.",
+        "source": "Extraocular Muscles - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (sr); Master Muscle List, Loyola University Chicago (LUMEN) (ir); Master Muscle List, Loyola University Chicago (LUMEN) (mr); Master Muscle List, Loyola University Chicago (LUMEN) (io); Master Muscle List, Loyola University Chicago (LUMEN) (lps)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Elevate the upper eyelid (levator palpebrae superioris) and adduct/elevate/depress the globe; [[oculomotor-nerve|CN III]] palsy leaves the eye 'down and out' with ptosis.",
         "source": "Extraocular Muscles - TeachMeAnatomy; Oculomotor Nerve (CN III) - Course & 3D Model, TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Muscular branches of the ophthalmic artery, from the [[internal-carotid-artery|internal carotid]]. The infraorbital artery helps with inferior rectus and inferior oblique.",
+        "source": "Gray's Anatomy, 1918 (near p. 571); Gray's Anatomy, 1918 (near p. 562); Wikipedia, Levator palpebrae superioris muscle; Medial Rectus Muscle - Complete Anatomy, Elsevier; Inferior Rectus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -446,11 +642,32 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Back of the [[thyroid-cricoid-cartilage|cricoid cartilage]].",
+        "source": "Muscles of the Larynx - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (pcay)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Muscular process of the arytenoid cartilage.",
+        "source": "Muscles of the Larynx - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (pcay)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "The ONLY abductor of the vocal folds ('keeps the airway open'); bilateral [[recurrent-laryngeal-nerve|recurrent laryngeal nerve]] injury, for example at [[thyroid-gland|thyroidectomy]], leaves both cords near the midline and can cause life-threatening stridor.",
         "source": "Muscles of the Larynx - TeachMeAnatomy; StatPearls: Bilateral Vocal Cord Paralysis",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior laryngeal branch of the superior thyroid artery. Inferior laryngeal branch of the inferior thyroid artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Gray's Anatomy, 1918 (near p. 581); Larynx - Cartilages, Muscles & 3D Model, TeachMeAnatomy; Posterior Cricoarytenoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -474,6 +691,34 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Front and side of the [[thyroid-cricoid-cartilage|cricoid cartilage]].",
+        "source": "Muscles of the Larynx - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (cry)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lower border and inferior horn of the [[thyroid-cricoid-cartilage|thyroid cartilage]].",
+        "source": "Muscles of the Larynx - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (cry)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Stretches and tenses the vocal folds.",
+        "source": "Muscles of the Larynx - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (cry)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Cricothyroid branch of the superior thyroid artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Cricothyroid Muscle Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "surgical_notes",
         "text": "Tenses and lengthens the vocal folds for high-pitched phonation; its external laryngeal nerve runs closely with the superior thyroid artery during [[thyroid-gland|thyroidectomy]].",
@@ -503,11 +748,32 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Back of the symphysis of the [[mandible|mandible]] (superior mental spine).",
+        "source": "Tongue - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (geng)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Whole length of the [[tongue|tongue]], and the body of the [[hyoid-bone|hyoid bone]].",
+        "source": "Tongue - TeachMeAnatomy; Master Muscle List, Loyola University Chicago (LUMEN) (geng)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Protrudes the [[tongue|tongue]] and prevents it falling back into the oropharynx; unilateral [[hypoglossal-nerve|CN XII]] palsy causes the protruded tongue to deviate TOWARDS the side of the lesion.",
         "source": "Tongue - TeachMeAnatomy; StatPearls: Hypoglossal Stimulation Device; StatPearls: Cranial Nerve Testing",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Lingual artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 553); Tongue - TeachMeAnatomy; Wikipedia, Genioglossus; Genioglossus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1326,6 +1592,13 @@
         "source": "StatPearls: Physiology, Swallowing; Muscles of the Larynx - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior laryngeal branch of the superior thyroid artery. Inferior laryngeal branch of the inferior thyroid artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Gray's Anatomy, 1918 (near p. 581); Larynx - Cartilages, Muscles & 3D Model, TeachMeAnatomy; Aryepiglottic Part of Oblique Arytenoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1376,6 +1649,13 @@
         "source": "Muscles of Facial Expression - TeachMeAnatomy; Bucinator - Complete Anatomy, Elsevier",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Buccal branch of the maxillary artery, and the facial artery. Both from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 556); Gray's Anatomy, 1918 (near p. 561); Wikipedia, Bucinator muscle; Bucinator - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1419,6 +1699,13 @@
         "source": "StatPearls: Anatomy, Head and Neck: Face",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ophthalmic artery, from the [[internal-carotid-artery|internal carotid]]. Superficial temporal artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 570); Wikipedia, Corrugator supercilii muscle; Corrugator Supercilii - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1469,6 +1756,13 @@
         "source": "StatPearls: Anatomy, Head and Neck: Facial Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 555); Wikipedia, Depressor anguli oris muscle; Depressor Anguli Oris - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1519,6 +1813,13 @@
         "source": "StatPearls: Anatomy, Head and Neck: Facial Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Inferior labial branch of the facial artery, and the mental branch of the inferior alveolar artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 555); Depressor Labii Inferioris - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1569,6 +1870,13 @@
         "source": "Muscles of Facial Expression - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Nasal septal branch of the facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Depressor Septi Nasi - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1613,6 +1921,13 @@
         "source": "Muscles of the Larynx - TeachMeAnatomy; StatPearls: Anatomy, Head and Neck: Laryngeal Muscles; Exploring the Mechanics of Fundamental Frequency Variation During Phonation Onset (PMC10369356, full text)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior laryngeal branch of the superior thyroid artery. Inferior laryngeal branch of the inferior thyroid artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Gray's Anatomy, 1918 (near p. 581); Larynx - Cartilages, Muscles & 3D Model, TeachMeAnatomy; Thyroarytenoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1668,6 +1983,13 @@
         "source": "Gray's Anatomy, 1918 (near p. 380); StatPearls: Anatomy, Head and Neck, Occipital Bone, Artery, Vein, and Nerve",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Frontal belly: supraorbital and supratrochlear arteries. Occipital belly: occipital artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 557); Gray's Anatomy, 1918 (near p. 570); Scalp - TeachMeAnatomy; Wikipedia, Occipitofrontalis muscle; Frontalis Muscle - Complete Anatomy, Elsevier; Occipitalis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1718,6 +2040,13 @@
         "source": "Suprahyoid Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Lingual artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 553); Suprahyoid Muscles - TeachMeAnatomy; Wikipedia, Geniohyoid muscle; Geniohyoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1761,6 +2090,13 @@
         "source": "Tongue - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Lingual artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 553); Tongue - TeachMeAnatomy; Hyoglossus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1815,6 +2151,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Lateral Pterygoid Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Pterygoid branches of the maxillary artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 561); Wikipedia, Lateral pterygoid muscle; Lateral Pterygoid Muscle Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1865,6 +2208,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Medial Pterygoid Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Pterygoid branches of the maxillary artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 561); Wikipedia, Medial pterygoid muscle; Medial Pterygoid Muscle Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1908,6 +2258,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Pharynx",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending pharyngeal artery, from the [[external-carotid-artery|external carotid]]. Inferior thyroid artery, from the [[subclavian-artery|subclavian]].",
+        "source": "Gray's Anatomy, 1918 (near p. 558); Gray's Anatomy, 1918 (near p. 581); Cricopharyngeal Part of Inferior Pharyngeal Constrictor - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "surgical_notes",
@@ -1972,6 +2329,13 @@
         "source": "Vagus Nerve - TeachMeAnatomy; Pharynx - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending pharyngeal artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 558); Pharynx - TeachMeAnatomy; Wikipedia, Middle pharyngeal constrictor muscle; Middle Pharyngeal Constrictor - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2022,6 +2386,13 @@
         "source": "Vagus Nerve - TeachMeAnatomy; Pharynx - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending pharyngeal artery, and the tonsillar branch of the facial artery. Both from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 558); Pharynx - TeachMeAnatomy; Wikipedia, Superior pharyngeal constrictor muscle; Superior Pharyngeal Constrictor - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2065,6 +2436,13 @@
         "source": "StatPearls: Anatomy, Head and Neck: Larynx Arytenoid Cartilage",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior laryngeal branch of the superior thyroid artery. Inferior laryngeal branch of the inferior thyroid artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Gray's Anatomy, 1918 (near p. 581); Larynx - Cartilages, Muscles & 3D Model, TeachMeAnatomy; Lateral Cricoarytenoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2115,6 +2493,13 @@
         "source": "Buccal Branches Of Facial Nerve - Complete Anatomy, Elsevier; StatPearls: Anatomy, Head and Neck: Levator Anguli Oris Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Facial artery, from the [[external-carotid-artery|external carotid]]. The infraorbital artery helps.",
+        "source": "Wikipedia, Levator anguli oris; Levator Anguli Oris - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2165,6 +2550,13 @@
         "source": "Buccal Branches Of Facial Nerve - Complete Anatomy, Elsevier",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Facial artery, from the [[external-carotid-artery|external carotid]]. The infraorbital artery helps.",
+        "source": "Wikipedia, Levator labii superioris; Levator Labii Superioris - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2218,6 +2610,13 @@
         "source": "Buccal Branches Of Facial Nerve - Complete Anatomy, Elsevier",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior labial branch of the facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Levator Nasolabialis Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2259,6 +2658,13 @@
         "source": "Prevertebral Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending pharyngeal, ascending cervical and vertebral arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 558); Wikipedia, Longus capitis muscle; Longus Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2300,6 +2706,13 @@
         "source": "Prevertebral Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending pharyngeal, inferior thyroid and vertebral arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 558); Gray's Anatomy, 1918 (near p. 581); Wikipedia, Longus colli muscle; Longus Colli Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2350,6 +2763,13 @@
         "source": "Facial Nerve (CN VII) - Course, Functions & 3D Model, TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Inferior labial branch of the facial artery, and the mental branch of the inferior alveolar artery.",
+        "source": "Mentalis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2400,6 +2820,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Mylohyoid Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Mylohyoid branch of the inferior alveolar artery, and the submental branch of the facial artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 555); Gray's Anatomy, 1918 (near p. 561); Suprahyoid Muscles - TeachMeAnatomy; Wikipedia, Mylohyoid muscle; Mylohyoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2450,6 +2877,13 @@
         "source": "Nasalis Muscle - Complete Anatomy, Elsevier",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior labial branch of the facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Wikipedia, Nasalis muscle; Nasalis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2491,6 +2925,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Suboccipital Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Muscular branches of the [[vertebral-basilar-artery|vertebral artery]], and the occipital artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 579); Obliquus Inferior Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "borders",
@@ -2541,6 +2982,13 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "field": "blood_supply",
+        "text": "Muscular branches of the [[vertebral-basilar-artery|vertebral artery]], and the occipital artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 579); Obliquus Superior Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "borders",
         "text": "Forms the upper outer border of the suboccipital triangle.",
         "source": "StatPearls: Anatomy, Head and Neck, Suboccipital Muscles",
@@ -2587,6 +3035,13 @@
         "source": "Infrahyoid Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior thyroid artery, from the [[external-carotid-artery|external carotid]]. Inferior thyroid artery, from the [[subclavian-artery|subclavian]].",
+        "source": "Gray's Anatomy, 1918 (near p. 581); Infrahyoid Muscles - TeachMeAnatomy; Omohyoid Muscle Left - Complete Anatomy, Elsevier; Inferior Belly of Omohyoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2637,6 +3092,13 @@
         "source": "Muscles of Facial Expression - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior and inferior labial branches of the facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 555); Wikipedia, Orbicularis oris muscle; Orbicularis Oris Muscle - Complete Anatomy, Elsevier; Marginal Part of Orbicularis Oris Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2687,6 +3149,13 @@
         "source": "Vagus Nerve - TeachMeAnatomy; Palatopharyngeus Muscle - Complete Anatomy, Elsevier",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending palatine branch of the facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Wikipedia, Palatopharyngeus muscle; Palatopharyngeus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2737,6 +3206,13 @@
         "source": "StatPearls: Facial Implants",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Submental branch of the facial artery, from the [[external-carotid-artery|external carotid]]. Suprascapular artery, from the [[subclavian-artery|subclavian]].",
+        "source": "Wikipedia, Platysma muscle; Platysma - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2787,6 +3263,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Procerus Muscle",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Wikipedia, Procerus muscle; Procerus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2828,6 +3311,13 @@
         "source": "Prevertebral Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "[[vertebral-basilar-artery|Vertebral]] and ascending pharyngeal arteries.",
+        "source": "Rectus Anterior Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2869,6 +3359,13 @@
         "source": "Prevertebral Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "[[vertebral-basilar-artery|Vertebral]], occipital and ascending pharyngeal arteries.",
+        "source": "Rectus Lateralis Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -2910,6 +3407,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Suboccipital Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Muscular branches of the [[vertebral-basilar-artery|vertebral artery]], and the occipital artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 579); Rectus Posterior Major Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "borders",
@@ -2958,6 +3462,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Suboccipital Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Muscular branches of the [[vertebral-basilar-artery|vertebral artery]], and the occipital artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 579); Rectus Posterior Minor Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3008,6 +3519,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Risorius Muscle; Buccal Branches Of Facial Nerve - Complete Anatomy, Elsevier",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior labial branch of the facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Wikipedia, Risorius; Risorius Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3049,6 +3567,13 @@
         "source": "Scalene Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending cervical artery, from the [[subclavian-artery|subclavian]].",
+        "source": "Wikipedia, Scalene muscles; Scalenus Medius Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "landmarks",
@@ -3097,6 +3622,13 @@
         "source": "Scalene Muscles - TeachMeAnatomy; Scalene muscles - Kenhub",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending cervical artery, from the [[subclavian-artery|subclavian]].",
+        "source": "Wikipedia, Scalene muscles; Scalenus Posterior Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3138,6 +3670,13 @@
         "source": "Infrahyoid Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior thyroid artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Infrahyoid Muscles - TeachMeAnatomy; Wikipedia, Sternohyoid muscle; Sternohyoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3179,6 +3718,13 @@
         "source": "Infrahyoid Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior thyroid artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Infrahyoid Muscles - TeachMeAnatomy; Wikipedia, Sternothyroid muscle; Sternothyroid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3222,6 +3768,13 @@
         "source": "Suprahyoid Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Facial, occipital and posterior auricular arteries, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 556); Gray's Anatomy, 1918 (near p. 557); Suprahyoid Muscles - TeachMeAnatomy; Wikipedia, Stylohyoid muscle; Stylohyoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3265,6 +3818,13 @@
         "source": "StatPearls: Anatomy, Head and Neck, Stylopharyngeus Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Ascending pharyngeal artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 558); Wikipedia, Stylopharyngeus muscle; Stylopharyngeus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3315,6 +3875,13 @@
         "source": "Infrahyoid Muscles - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior thyroid artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Infrahyoid Muscles - TeachMeAnatomy; Wikipedia, Thyrohyoid muscle; Thyrohyoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3358,6 +3925,13 @@
         "source": "Muscles of the Larynx - TeachMeAnatomy",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior laryngeal branch of the superior thyroid artery. Inferior laryngeal branch of the inferior thyroid artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 552); Gray's Anatomy, 1918 (near p. 581); Larynx - Cartilages, Muscles & 3D Model, TeachMeAnatomy; Transverse Arytenoid Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3408,6 +3982,13 @@
         "source": "StatPearls: Anatomy, Head and Neck: Facial Muscles; Buccal Branches Of Facial Nerve - Complete Anatomy, Elsevier",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Superior labial branch of the facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Wikipedia, Zygomaticus major muscle; Zygomaticus Major Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3458,6 +4039,13 @@
         "source": "Buccal Branches Of Facial Nerve - Complete Anatomy, Elsevier",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Facial artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Wikipedia, Zygomaticus minor muscle; Zygomaticus Minor Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -3819,6 +4407,27 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Temporal fascia above the ear.",
+        "source": "Master Muscle List, Loyola University Chicago (LUMEN) (tepa); Temporoparietalis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Galea aponeurotica.",
+        "source": "Master Muscle List, Loyola University Chicago (LUMEN) (tepa); Temporoparietalis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Posterior auricular artery, from the [[external-carotid-artery|external carotid]].",
+        "source": "Temporoparietalis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "landmarks",
         "text": "A thin, fan-shaped muscle of the scalp above the ear, continuous with the galea aponeurotica. It lies beneath the temporoparietal fascia.",

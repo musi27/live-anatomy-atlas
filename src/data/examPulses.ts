@@ -98,7 +98,7 @@ export const PULSE_CARDS: Record<string, ExamCard> = {
           ['Where', 'Just below the [[inguinal-ligament|inguinal ligament]], halfway between the anterior superior iliac spine and the [[pubic-symphysis|pubic symphysis]]'],
           ['Lateral', '[[femoral-nerve|Femoral nerve]]'],
           ['Medial', '[[femoral-vein|Femoral vein]]'],
-          ['In front', 'Skin and fascia only'],
+          ['In front', 'Skin, fascia and superficial inguinal lymph nodes'],
           ['Behind', 'Tendon of [[iliopsoas|psoas major]], then the hip joint'],
         ],
       },
@@ -147,12 +147,12 @@ export const PULSE_CARDS: Record<string, ExamCard> = {
     sections: [
       {
         title: 'Where to feel the pulse',
-        source: "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 636); Pedal pulses by touch and Doppler (2002); The incidence of congenitally absent foot pulses. (Ann R Coll Surg Engl 1990, PubMed abstract)",
+        source: "Arteries of the Lower Limb - Thigh, Leg & 3D Model (TeachMeAnatomy); Gray's Anatomy, 1918 (near p. 636); The incidence of congenitally absent foot pulses. (Ann R Coll Surg Engl 1990, PubMed abstract)",
         rows: [
           ['Where', 'Top of the foot, just lateral to the tendon of [[extensor-hallucis-longus|extensor hallucis longus]]'],
           ['Lateral', 'First tendon of [[extensor-digitorum-longus|extensor digitorum longus]], and the [[deep-fibular-nerve|deep fibular nerve]]'],
           ['Floor', '[[talus|Talus]], [[navicular-bone|navicular]], intermediate cuneiform'],
-          ['Can be missing', 'In about 3 to 5% of people in two studies'],
+          ['Can be missing', 'On one or both sides in about 3% of healthy young people'],
         ],
       },
     ],

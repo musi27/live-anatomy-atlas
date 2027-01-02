@@ -254,11 +254,39 @@
     "facts": [],
     "details": [
       {
+        "field": "origin",
+        "text": "Common tendon from the sacrum, iliac crest and lower spinous processes.",
+        "source": "Intrinsic Back Muscles (TeachMeAnatomy)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Iliocostalis: ribs and cervical transverse processes. Longissimus: ribs, transverse processes and mastoid process. Spinalis: spinous processes.",
+        "source": "Intrinsic Back Muscles (TeachMeAnatomy)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "action",
         "text": "Primary extensor and lateral flexor of the vertebral column ('I Love Standing': Iliocostalis lateral, Longissimus intermediate, Spinalis medial); innervated segmentally by the posterior rami of spinal nerves.",
         "source": "StatPearls: Anatomy, Back; Gray's Anatomy, 1918 (near p. 399); Intrinsic Back Muscles (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Posterior rami of the spinal nerves.",
+        "source": "Intrinsic Back Muscles (TeachMeAnatomy)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Posterior branches of the posterior intercostal, subcostal and lumbar arteries, and the lateral sacral arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 601); Gray's Anatomy, 1918 (near p. 612); Gray's Anatomy, 1918 (near p. 621); Wikipedia, Erector spinae muscles; Longissimus Thoracis Muscle - Complete Anatomy, Elsevier; Iliocostalis Lumborum Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -344,6 +372,13 @@
         "source": "Gray's Anatomy, 1918 (near p. 401)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Neck: occipital, deep cervical and [[vertebral-basilar-artery|vertebral]] arteries. Lower back: lumbar and lateral sacral arteries.",
+        "source": "Posterior Intertransversarii Colli Muscles Right - Complete Anatomy, Elsevier; Medial Intertransversarii Lumborum Muscles Right - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -387,6 +422,13 @@
         "source": "Interspinales (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Neck: occipital, deep cervical and [[vertebral-basilar-artery|vertebral]] arteries. Lower back: lumbar and lateral sacral arteries.",
+        "source": "Interspinales Colli Muscles Right - Complete Anatomy, Elsevier; Interspinales Lumborum Muscles Right - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -422,6 +464,20 @@
         "source": "StatPearls: Anatomy, Thorax, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Posterior rami of the spinal nerves.",
+        "source": "Master Muscle List, Loyola University Chicago (LUMEN) (lc)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Posterior branches of the posterior intercostal arteries.",
+        "source": "Levatores Costarum Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -465,6 +521,13 @@
         "source": "Intrinsic Back Muscles (TeachMeAnatomy); Multifidus: Origin, insertion, innervation, action | Kenhub",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Neck part: occipital, deep cervical and [[vertebral-basilar-artery|vertebral]] arteries. Lower parts: posterior branches of the posterior intercostal, lumbar and lateral sacral arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 601); Gray's Anatomy, 1918 (near p. 612); Gray's Anatomy, 1918 (near p. 621); Multifidus Muscles - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -492,6 +555,20 @@
         "source": "Gray's Anatomy, 1918 (near p. 400)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "Helps to extend and rotate the spine, and steadies the vertebrae.",
+        "source": "Intrinsic Back Muscles (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (rota)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Posterior branches of the posterior intercostal arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 601); Rotatores Left - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "landmarks",
@@ -556,6 +633,13 @@
         "source": "TeachMeAnatomy: Serratus posterior inferior; StatPearls: Anatomy, Back, Extrinsic Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Lower posterior intercostal arteries.",
+        "source": "Wikipedia, Serratus posterior inferior muscle; Serratus Posterior Inferior Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -606,6 +690,13 @@
         "source": "StatPearls: Anatomy, Thorax, Ribs",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Upper posterior intercostal arteries.",
+        "source": "Wikipedia, Serratus posterior superior muscle; Serratus Posterior Superior Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -647,6 +738,13 @@
         "source": "Intrinsic Back Muscles (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Occipital artery, from the [[external-carotid-artery|external carotid]]. Deep cervical artery, from the [[subclavian-artery|subclavian]].",
+        "source": "Gray's Anatomy, 1918 (near p. 556); Splenius Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -688,6 +786,13 @@
         "source": "Intrinsic Back Muscles (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Occipital artery, from the [[external-carotid-artery|external carotid]]. Deep cervical artery, from the [[subclavian-artery|subclavian]].",
+        "source": "Gray's Anatomy, 1918 (near p. 556); Splenius Colli Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -965,6 +1070,13 @@
         "source": "Gray's Anatomy, 1918 (near p. 923)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Occipital, deep cervical and [[vertebral-basilar-artery|vertebral]] arteries.",
+        "source": "Iliocostalis Colli Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -994,11 +1106,25 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "field": "action",
+        "text": "One side: bends the head and neck to the same side. Both sides: extend them.",
+        "source": "Intrinsic Back Muscles (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (long)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "nerve_supply",
         "text": "Posterior rami of the lower cervical nerves (lateral branches).",
         "source": "Gray's Anatomy, 1918 (near p. 923)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Occipital, deep cervical and [[vertebral-basilar-artery|vertebral]] arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 556); Longissimus Capitis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1031,11 +1157,25 @@
         "reviewed_by": "AI source check, 27 December 2026"
       },
       {
+        "field": "action",
+        "text": "One side: bends the neck to the same side. Both sides: extend it.",
+        "source": "Intrinsic Back Muscles (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (long)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "nerve_supply",
         "text": "Posterior rami of the lower cervical nerves (lateral branches).",
         "source": "Gray's Anatomy, 1918 (near p. 923)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Occipital, deep cervical and [[vertebral-basilar-artery|vertebral]] arteries.",
+        "source": "Longissimus Colli Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1080,6 +1220,13 @@
         "source": "Gray's Anatomy, 1918 (near p. 923); Intrinsic Back Muscles (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Occipital, deep cervical and [[vertebral-basilar-artery|vertebral]] arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 557); Gray's Anatomy, 1918 (near p. 585); Semispinalis Colli Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1121,6 +1268,13 @@
         "source": "Gray's Anatomy, 1918 (near p. 923)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Posterior branches of the posterior intercostal arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 601); Semispinalis Thoracis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1154,6 +1308,27 @@
         "source": "Gray's Anatomy, 1918 (near p. 400); Intrinsic Back Muscles (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "action",
+        "text": "One side: bends the neck and head to the same side. Both sides: extend them.",
+        "source": "Intrinsic Back Muscles (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (spin)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Posterior rami of the spinal nerves.",
+        "source": "Intrinsic Back Muscles (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (spin)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Occipital, deep cervical and [[vertebral-basilar-artery|vertebral]] arteries.",
+        "source": "Spinalis Colli Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       },
       {
         "field": "variants",

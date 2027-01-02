@@ -60,6 +60,41 @@
     "facts": [],
     "details": [
       {
+        "field": "origin",
+        "text": "Xiphoid process, lower six ribs and their cartilages, and the lumbar vertebrae (crura and arcuate ligaments).",
+        "source": "Diaphragm (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (dph)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Central tendon.",
+        "source": "Diaphragm (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (dph)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Main muscle of breathing in. It flattens as it contracts, which enlarges the chest.",
+        "source": "Diaphragm (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (dph)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Phrenic nerves (C3 to C5).",
+        "source": "Diaphragm (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (dph)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Mainly the inferior phrenic arteries, from the [[abdominal-aorta|aorta]]. Also the superior phrenic, musculophrenic and pericardiacophrenic arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 584); Gray's Anatomy, 1918 (near p. 601); Gray's Anatomy, 1918 (near p. 612); Diaphragm (TeachMeAnatomy); Wikipedia, Thoracic diaphragm; Diaphragm - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "landmarks",
         "text": "Three major openings ('I Ate 10 Eggs At 12'): T8 caval opening in central tendon (IVC + right phrenic nerve), T10 oesophageal hiatus in right crus ([[oesophagus|oesophagus]] + [[vagus-nerve|vagal]] trunks), T12 aortic hiatus posterior to median arcuate ligament ([[abdominal-aorta|aorta]], thoracic duct, [[azygos-vein|azygos vein]]).",
         "source": "StatPearls: Anatomy, Abdomen and Pelvis: Diaphragm (Archived); Diaphragm (TeachMeAnatomy); StatPearls: Anatomy, Thorax: Diaphragm",
@@ -94,6 +129,34 @@
       }
     ],
     "details": [
+      {
+        "field": "origin",
+        "text": "Lower border of each rib.",
+        "source": "Muscles of the Thoracic Cage (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (exin); Master Muscle List, Loyola University Chicago (LUMEN) (inin); Master Muscle List, Loyola University Chicago (LUMEN) (inms)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Upper border of the rib below.",
+        "source": "Muscles of the Thoracic Cage (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (exin); Master Muscle List, Loyola University Chicago (LUMEN) (inin); Master Muscle List, Loyola University Chicago (LUMEN) (inms)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "External: lift the ribs (breathing in). Internal and innermost: lower the ribs (forced breathing out).",
+        "source": "Muscles of the Thoracic Cage (TeachMeAnatomy)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Posterior intercostal arteries behind. Anterior intercostal arteries in front, from the [[internal-thoracic-artery|internal thoracic]].",
+        "source": "Gray's Anatomy, 1918 (near p. 584); Gray's Anatomy, 1918 (near p. 601); Wikipedia, Intercostal muscles; External Intercostal Muscles - Complete Anatomy, Elsevier; Internal Intercostal Muscles - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "surgical_notes",
         "text": "The neurovascular bundle (Vein, Artery, Nerve from superior to inferior — VAN) runs in the subcostal groove between the internal and innermost intercostal layers. Insert chest drains directly ABOVE the upper border of the rib inside the safe triangle (5th intercostal space, mid-axillary line).",
@@ -606,6 +669,13 @@
         "source": "StatPearls: Anatomy, Thorax, Muscles",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "[[internal-thoracic-artery|Internal thoracic artery]].",
+        "source": "Gray's Anatomy, 1918 (near p. 584); Transversus Thoracis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },

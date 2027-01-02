@@ -55,6 +55,41 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Pubic crest and [[pubic-symphysis|pubic symphysis]].",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (reca)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Costal cartilages 5 to 7 and the xiphoid process of the [[sternum|sternum]].",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (reca)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Flexes the trunk, compresses the abdomen and lowers the ribs.",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (reca)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Thoracoabdominal nerves (T7 to T11) and the subcostal nerve (T12).",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (reca)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Also the superior epigastric artery above, from the [[internal-thoracic-artery|internal thoracic]].",
+        "source": "Gray's Anatomy, 1918 (near p. 584); Wikipedia, Rectus abdominis muscle; Rectus Abdominis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "landmarks",
         "text": "Enclosed in the rectus sheath: above the arcuate line (midway between umbilicus and pubis) the internal oblique aponeurosis splits around rectus; BELOW the arcuate line all three flat aponeuroses pass ANTERIORLY, leaving only transversalis fascia posteriorly.",
         "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); StatPearls: Anatomy, Abdomen and Pelvis, Rectus Sheath",
@@ -80,6 +115,41 @@
     "facts": [],
     "details": [
       {
+        "field": "origin",
+        "text": "Outer surfaces of the lower eight ribs (5 to 12).",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (exab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Front half of the iliac crest, pubic tubercle and linea alba. Its lower edge forms the [[inguinal-ligament|inguinal ligament]].",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (exab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "One side: turns the trunk to the opposite side. Both sides: compress the abdomen.",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (exab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Thoracoabdominal nerves (T7 to T11) and the subcostal nerve (T12).",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (exab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Lower posterior intercostal, subcostal and deep circumflex iliac arteries.",
+        "source": "Wikipedia, Abdominal external oblique muscle; External Abdominal Oblique Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "surgical_notes",
         "text": "Fibres run inferomedially ('hands in pockets'); its rolled lower aponeurotic border forms the inguinal ligament (ASIS to pubic tubercle) and the anterior wall + superficial ring of the inguinal canal.",
         "source": "StatPearls: Anatomy, Abdomen and Pelvis: Anterolateral Abdominal Wall; StatPearls: Anatomy, Abdomen and Pelvis: Inguinal Ligament (Crural Ligament. Poupart Ligament); Inguinal Canal - Boundaries, Contents & 3D Model (TeachMeAnatomy); StatPearls: Open Inguinal Hernia Repair",
@@ -98,6 +168,41 @@
     "facts": [],
     "details": [
       {
+        "field": "origin",
+        "text": "Thoracolumbar fascia, front two-thirds of the iliac crest and lateral part of the [[inguinal-ligament|inguinal ligament]].",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (inab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Lower three ribs, rectus sheath and, through the conjoint tendon, the pubic crest.",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (inab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "One side: turns the trunk to the same side. Both sides: compress the abdomen.",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (inab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Thoracoabdominal nerves (T7 to T11), subcostal nerve (T12) and L1, through the [[iliohypogastric-nerve|iliohypogastric]] and [[ilioinguinal-nerve|ilioinguinal]] nerves.",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (inab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Lower posterior intercostal, subcostal and deep circumflex iliac arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 623); Wikipedia, Abdominal internal oblique muscle; Internal Abdominal Oblique Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "surgical_notes",
         "text": "Arching lower fibres join [[transversus-abdominis|transversus abdominis]] to form the roof of the inguinal canal and the conjoint tendon (falx inguinalis), and contribute cremasteric muscle/fascia to the spermatic cord.",
         "source": "StatPearls: Anatomy, Abdomen and Pelvis: Inguinal Region (Inguinal Canal); StatPearls: Anatomy, Abdomen and Pelvis: Conjoint Tendon (Inguinal Aponeurotic Falx); StatPearls: Anatomy, Abdomen and Pelvis, Scrotum; StatPearls: Anatomy, Abdomen and Pelvis: Testes",
@@ -115,6 +220,41 @@
     "meshes": ["Transversus abdominis muscle"],
     "facts": [],
     "details": [
+      {
+        "field": "origin",
+        "text": "Costal cartilages 7 to 12, thoracolumbar fascia, iliac crest and lateral part of the [[inguinal-ligament|inguinal ligament]].",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (trab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Linea alba, xiphoid process and, through the conjoint tendon, the pubic crest.",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (trab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Compresses the contents of the abdomen.",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (trab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "nerve_supply",
+        "text": "Thoracoabdominal nerves (T7 to T11), subcostal nerve (T12) and L1, through the [[iliohypogastric-nerve|iliohypogastric]] and [[ilioinguinal-nerve|ilioinguinal]] nerves.",
+        "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (trab)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Lower posterior intercostal, subcostal and deep circumflex iliac arteries.",
+        "source": "Gray's Anatomy, 1918 (near p. 623); Wikipedia, Transverse abdominal muscle; Transversus Abdominis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "surgical_notes",
         "text": "Deepest flat abdominal wall muscle; the neurovascular plane (T7–T12, [[iliohypogastric-nerve|iliohypogastric]], and [[ilioinguinal-nerve|ilioinguinal]] nerves) runs immediately superficial to it (target plane for TAP blocks).",
@@ -146,6 +286,34 @@
     ],
     "details": [
       {
+        "field": "origin",
+        "text": "Pubococcygeus: back of the pubis. Iliococcygeus: ischial spine and the fascia over [[obturator-internus|obturator internus]].",
+        "source": "Pelvic Floor - Structure, Function & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (pubo); Master Muscle List, Loyola University Chicago (LUMEN) (ilco)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "insertion",
+        "text": "Midline behind the anal canal (anococcygeal ligament), perineal body and coccyx.",
+        "source": "Pelvic Floor - Structure, Function & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (pubo); Master Muscle List, Loyola University Chicago (LUMEN) (ilco)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "action",
+        "text": "Supports and lifts the pelvic organs.",
+        "source": "Pelvic Floor - Structure, Function & 3D Model (TeachMeAnatomy); Master Muscle List, Loyola University Chicago (LUMEN) (pubo); Master Muscle List, Loyola University Chicago (LUMEN) (ilco)",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
+        "field": "blood_supply",
+        "text": "Inferior gluteal, internal pudendal and inferior vesical branches of the [[internal-iliac-artery|internal iliac]].",
+        "source": "Gray's Anatomy, 1918 (near p. 618); Gray's Anatomy, 1918 (near p. 619); Pelvic Floor - Structure, Function & 3D Model (TeachMeAnatomy); Iliococcygeus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
+      {
         "field": "surgical_notes",
         "text": "Puborectalis sling maintains the anorectal angle (~90°) for faecal continence; levator ani separates the pelvic cavity from the ischioanal fossa below.",
         "source": "StatPearls: Fecal Incontinence; Pelvic Floor - Structure, Function & 3D Model (TeachMeAnatomy); StatPearls: Anatomy, Abdomen and Pelvis: Ischioanal Fossa; Defecography: II. Contribution to the diagnosis of defecation disorders. (Gastrointest Radiol 1984, PubMed abstract)",
@@ -168,6 +336,13 @@
     ],
     "facts": [],
     "details": [
+      {
+        "field": "blood_supply",
+        "text": "Inferior gluteal and internal pudendal branches of the [[internal-iliac-artery|internal iliac]].",
+        "source": "Gray's Anatomy, 1918 (near p. 618); Gray's Anatomy, 1918 (near p. 619); Pelvic Floor - Structure, Function & 3D Model (TeachMeAnatomy); Coccygeus Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      },
       {
         "field": "attachments",
         "text": "Ischial spine to the lower sacrum and the coccyx.",
@@ -1113,6 +1288,13 @@
         "source": "StatPearls: Anatomy, Abdomen and Pelvis: Levator Ani Muscle; Pelvic Floor - Structure, Function & 3D Model (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Inferior gluteal, internal pudendal and inferior vesical branches of the [[internal-iliac-artery|internal iliac]].",
+        "source": "Gray's Anatomy, 1918 (near p. 618); Gray's Anatomy, 1918 (near p. 619); Pelvic Floor - Structure, Function & 3D Model (TeachMeAnatomy)",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1154,6 +1336,13 @@
         "source": "Anterolateral Abdominal Wall - Muscles & 3D Model (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "[[inferior-epigastric-artery|Inferior epigastric artery]], and sometimes the superior epigastric.",
+        "source": "Wikipedia, Pyramidalis muscle; Pyramidalis Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
@@ -1195,6 +1384,13 @@
         "source": "Posterior Abdominal Wall - Muscles, Fascia & 3D Model (TeachMeAnatomy)",
         "status": "draft",
         "reviewed_by": "AI source check, 27 December 2026"
+      },
+      {
+        "field": "blood_supply",
+        "text": "Subcostal and lumbar arteries, and the lumbar branch of the iliolumbar artery.",
+        "source": "Gray's Anatomy, 1918 (near p. 621); Wikipedia, Quadratus lumborum muscle; Quadratus Lumborum Muscle - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
       }
     ]
   },
