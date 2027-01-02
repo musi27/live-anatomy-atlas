@@ -146,6 +146,8 @@ interface AnatomySceneProps {
   /** Phone-friendly group mode: taps add or remove, and a stray tap on empty space clears nothing */
   selectSeveral: boolean;
   slice: SliceState | null;
+  /** Beside a scan on a phone held sideways, the trunk fills the view and the arms may be cut off. */
+  fillsWithTrunk?: boolean;
   onSliceExtentChange: (extent: SliceExtent | null) => void;
   onSliceMove: (position: number) => void;
   onSelectMesh: (originalName: string, baseName: string, additive: boolean) => void;
@@ -488,6 +490,17 @@ const getSliceControlsHeight = (viewWidth: number) => (viewWidth < 600 ? 138 : 1
 
 /** Room for the labels above and below the slice when a CT scan is shown beside it. */
 const COMPARE_MARGIN = 34;
+/** A low view, as on a phone, has no height to spare: the labels stand in the corners beside the slice. */
+const getCompareMargins = (viewHeight: number): [top: number, bottom: number] =>
+  viewHeight < 260 ? [10, 24] : [COMPARE_MARGIN, COMPARE_MARGIN];
+
+/** Width of the trunk without the arms beside it, in metres, by region. */
+const TRUNK_WIDTHS: Partial<Record<ViewScope, number>> = {
+  'abdomen-pelvis': 0.42,
+  'pelvis-perineum': 0.42,
+  thorax: 0.52,
+  'back-spine': 0.52,
+};
 
 /** Body shown behind the cut by the flat view's thick option, in metres. */
 const SLAB_THICKNESS = 0.005;
@@ -1312,6 +1325,7 @@ const CameraRigAndPerf: React.FC<{
   focusTarget: { center: THREE.Vector3; distance: number; from: THREE.Vector3 | null; fitsWidth: boolean; seq: number } | null;
   slice: ActiveSlice | null;
   sliceExtent: SliceExtent | null;
+  fillsWithTrunk: boolean;
   initialCamera: CameraSnapshot | null;
   cameraSnapshotRef: React.MutableRefObject<CameraSnapshot | null>;
   virtualKeysRef: React.MutableRefObject<Set<string>>;
@@ -1325,6 +1339,7 @@ const CameraRigAndPerf: React.FC<{
   focusTarget,
   slice,
   sliceExtent,
+  fillsWithTrunk,
   initialCamera,
   cameraSnapshotRef,
   virtualKeysRef,
@@ -1426,11 +1441,13 @@ const CameraRigAndPerf: React.FC<{
         height = near.across;
       }
     }
+    if (cut.ct && fillsWithTrunk) width = Math.min(width, TRUNK_WIDTHS[scope] ?? width);
     const fov = camera instanceof THREE.PerspectiveCamera ? camera.fov : 36;
     const isNarrow = size.width < 600;
-    const top = cut.ct ? COMPARE_MARGIN : getSliceControlsHeight(size.width);
+    const [compareTop, compareBottom] = getCompareMargins(size.height);
+    const top = cut.ct ? compareTop : getSliceControlsHeight(size.width);
     // In wide views the slice stays centred; small ones use all the room between the two bars
-    const bottom = isNarrow && !cut.ct ? VIEW_BUTTONS_HEIGHT : top;
+    const bottom = cut.ct ? compareBottom : isNarrow ? VIEW_BUTTONS_HEIGHT : top;
     const usableWidth = (cut.ct ? size.width - 48 : getUsableWidth()) / Math.max(size.height, 1);
     const usableHeight = Math.max(1 - (top + bottom) / Math.max(size.height, 1), 0.3);
     const tanHalfFov = Math.tan(THREE.MathUtils.degToRad(fov * 0.5));
@@ -1897,7 +1914,7 @@ const SliceSides: React.FC<{ slice: ActiveSlice; extent: SliceExtent }> = ({ sli
           calculatePosition={(object, camera, size) => {
             const point = new THREE.Vector3().setFromMatrixPosition(object.matrixWorld).project(camera);
             const padWidth = !slice.ct && window.matchMedia('(min-width: 640px)').matches ? NAV_PAD_WIDTH : 0;
-            const top = (slice.ct ? COMPARE_MARGIN : getSliceControlsHeight(size.width)) + 16;
+            const top = (slice.ct ? getCompareMargins(size.height)[0] : getSliceControlsHeight(size.width)) + 16;
             const x = ((point.x + 1) / 2) * size.width + (isLeft ? -18 : 18);
             const y = ((1 - point.y) / 2) * size.height;
             // As on the scan beside it, which has them at its edges
@@ -1937,6 +1954,7 @@ export const AnatomyScene: React.FC<AnatomySceneProps> = ({
   showCalloutLabel,
   selectSeveral,
   slice,
+  fillsWithTrunk = false,
   onSliceExtentChange,
   onSliceMove,
   onSelectMesh,
@@ -2693,6 +2711,7 @@ export const AnatomyScene: React.FC<AnatomySceneProps> = ({
           focusTarget={slice?.ct ? null : focusTarget}
           slice={activeSlice}
           sliceExtent={sliceExtent}
+          fillsWithTrunk={fillsWithTrunk}
           initialCamera={initialCamera}
           cameraSnapshotRef={cameraSnapshotRef}
           virtualKeysRef={virtualKeysRef}

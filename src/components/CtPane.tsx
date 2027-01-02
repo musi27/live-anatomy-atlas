@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Loader2 } from 'lucide-react';
+import { Loader2, MoreHorizontal } from 'lucide-react';
 import { LAYER_COLORS } from '../data/layerColors';
 import { getMeshInfo } from '../lib/anatomyGraph';
 import {
@@ -63,9 +63,14 @@ interface CtPaneProps {
   isWaiting?: boolean;
   goToLabel?: string;
   onGoToCovered: () => void;
+  /** Small figure showing the level, for when the scan is the only picture on a phone. */
+  map?: React.ReactNode;
   className?: string;
 }
 
+/** Room for the small figure and its margins, in pixels. */
+const MAP_WIDTH = 70;
+const MAP_HEIGHT = 144;
 const SELECTED = '#F2A33A';
 /** Height of a row of the key, in pixels. */
 const KEY_ROW = 17;
@@ -101,6 +106,7 @@ export const CtPane: React.FC<CtPaneProps> = ({
   goToLabel = 'Go to the abdomen',
   isWaiting = false,
   onGoToCovered,
+  map,
   className = '',
 }) => {
   const boxRef = useRef<HTMLDivElement | null>(null);
@@ -108,6 +114,7 @@ export const CtPane: React.FC<CtPaneProps> = ({
   const [size, setSize] = useState({ width: 0, height: 0 });
   const [outlineMode, setOutlineMode] = useState<OutlineMode>('selected');
   const [showsNames, setShowsNames] = useState(true);
+  const [optionsOpen, setOptionsOpen] = useState(false);
   const [pointed, setPointed] = useState<{ label: number; x: number; y: number } | null>(null);
   const pressed = useRef<{ x: number; y: number } | null>(null);
 
@@ -177,18 +184,23 @@ export const CtPane: React.FC<CtPaneProps> = ({
 
   // Small phone panes have room for one line below the scan
   const isSmall = size.height < 260;
+  // There the height is what limits the scan, so the title stands beside it and the menus fold into one button
+  const isCompact = isSmall && size.height > 0;
+  const hasMap = Boolean(map) && size.height >= 340;
   // Clear of the labels above and below, and as large as the pane allows. The key keeps its room
   // while scrolling, so the scan does not change size as names come and go.
   const hasNames = names.length > 0;
-  const keyRows = !hasNames ? 0 : showsNames ? (isSmall ? 2 : 3) : 1;
+  const keyRows = !hasNames ? 0 : showsNames ? (isCompact ? 1 : hasMap ? 4 : 3) : 1;
   const hasCloseUps = closeUpButtons.length > 0;
   // The outline menu sits beside the row of parts where it fits, and beside the title below it otherwise
   const isTight = size.width < 330;
-  const top = hasCloseUps ? (isSmall ? 54 : isTight ? 74 : 60) : isSmall ? 34 : 40;
+  const top = hasCloseUps ? (isCompact ? 34 : isTight ? 74 : 60) : isCompact ? 10 : 40;
   // A selection can bring a message with a button, which stands taller than the plain line
   // In a narrow pane the last line wraps
-  const footer = (isSmall ? 28 : size.width < 430 ? 62 : 48) + (selectedName ? 10 : 0);
-  const bottom = footer + keyRows * KEY_ROW;
+  // Beside the figure the lines are shorter still, and a message takes one of its own
+  const footer = hasMap ? (selectedName ? 98 : 70) : (isCompact ? 24 : size.width < 430 ? 62 : 48) + (selectedName ? 10 : 0);
+  const bottom = Math.max(footer + keyRows * KEY_ROW, hasMap ? MAP_HEIGHT : 0);
+  const keyWidth = size.width - 20 - (hasMap ? MAP_WIDTH : 0);
   const fit = slice
     ? Math.min((size.width - 36) / slice.width, (size.height - top - bottom) / slice.height)
     : 1;
@@ -217,12 +229,12 @@ export const CtPane: React.FC<CtPaneProps> = ({
       bounds: { left: 16, top, right: size.width - 16, bottom: size.height - bottom },
       taken: hasTag ? { left: tagSpot!.left - tagHalf!, right: tagSpot!.left + tagHalf!, top: tagSpot!.top, bottom: tagSpot!.top + 24 } : null,
       rows: keyRows,
-      rowWidth: size.width - 20,
+      rowWidth: keyWidth,
       reserved: HIDE_WIDTH,
       measure: (name) => Math.ceil(pen.measureText(name).width) + 30,
       numbers,
     });
-  }, [scan, slice, outlines, showsNames, names, numbers, isAboveSacrum, left, down, scale, isSmall, top, bottom, keyRows, size, hasTag, tagSpot?.left, tagSpot?.top, selectedName]);
+  }, [scan, slice, outlines, showsNames, names, numbers, isAboveSacrum, left, down, scale, isSmall, top, bottom, keyRows, keyWidth, size, hasTag, tagSpot?.left, tagSpot?.top, selectedName]);
 
   useEffect(() => {
     const canvas = canvasRef.current!;
@@ -337,15 +349,35 @@ export const CtPane: React.FC<CtPaneProps> = ({
       {/* Stops short of the menus, so a long title wraps instead of running under them. The row of parts takes the line above it */}
       <div
         className={`pointer-events-none absolute left-2.5 font-medium ${
-          hasCloseUps ? `top-[2.4rem] ${isTight ? 'right-[8.5rem]' : 'right-2.5'}` : `top-2.5 ${isMri ? 'right-[8.5rem]' : 'right-[14rem]'}`
-        }`}
+          hasCloseUps ? `top-[2.4rem] ${isTight ? 'right-[8.5rem]' : 'right-2.5'}` : `top-2.5 ${isCompact ? '' : isMri ? 'right-[8.5rem]' : 'right-[14rem]'}`
+        } ${isCompact ? '-ml-1 max-w-[6.5rem] rounded bg-black/65 px-1' : ''}`}
       >
         {mriTitle ?? `Real CT${isDonor ? ', female donor' : ''}`}
         <span className="font-normal">{levelCaption(level)}</span>
       </div>
 
-      {scan && (
-        <div className={`absolute flex gap-1.5 right-2 ${hasCloseUps && isTight ? 'top-9' : 'top-1.5'}`}>
+      {scan && isCompact && (
+        <>
+          {optionsOpen && <div className="absolute inset-0 z-10" onPointerDown={() => setOptionsOpen(false)} />}
+          <button
+            type="button"
+            aria-label="Scan options"
+            aria-expanded={optionsOpen}
+            onClick={() => setOptionsOpen(!optionsOpen)}
+            className="absolute right-1.5 top-1.5 z-20 flex h-8 w-9 items-center justify-center rounded border border-white/25 bg-black/70"
+          >
+            <MoreHorizontal className="h-4 w-4" />
+          </button>
+        </>
+      )}
+      {scan && (!isCompact || optionsOpen) && (
+        <div
+          className={`absolute flex gap-1.5 ${
+            isCompact
+              ? 'right-1.5 top-11 z-20 flex-col rounded border border-white/25 bg-black p-1.5'
+              : `right-2 ${hasCloseUps && isTight ? 'top-9' : 'top-1.5'}`
+          }`}
+        >
           {!isMri && <select
             aria-label="Scan contrast"
             value={ctWindow}
@@ -376,7 +408,9 @@ export const CtPane: React.FC<CtPaneProps> = ({
           <span
             key={letter}
             data-ct-side={letter}
-            className={`pointer-events-none absolute top-1/2 text-sm font-medium ${i === 0 ? 'left-1.5' : 'right-1.5'}`}
+            className={`pointer-events-none absolute text-sm font-medium ${i === 0 ? 'left-1.5' : 'right-1.5'} ${isCompact || hasMap ? '-translate-y-1/2' : 'top-1/2'}`}
+            // Beside the scan, clear of the names below it
+            style={isCompact || hasMap ? { top: down + (slice.height * scale) / 2 } : undefined}
           >
             {letter}
           </span>
@@ -451,6 +485,16 @@ export const CtPane: React.FC<CtPaneProps> = ({
         </div>
       )}
 
+      {scan && isWaiting && (
+        <div className="absolute inset-0 flex items-center justify-center gap-2" role="status">
+          <Loader2 className="h-4 w-4 animate-spin" /> Finding the level on the model
+        </div>
+      )}
+
+      {hasMap && (
+        <div className="absolute bottom-2 left-2 z-10 w-[58px] rounded-md bg-atlas-panel p-1">{map}</div>
+      )}
+
       {(isEmpty || isBeside) && (
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-6 text-center">
           <p>This slice passes beside the scanned body, so there is nothing to show.</p>
@@ -470,7 +514,10 @@ export const CtPane: React.FC<CtPaneProps> = ({
         </div>
       )}
 
-      <div className="pointer-events-none absolute inset-x-2.5 bottom-1.5 flex flex-wrap items-end justify-between gap-x-3 gap-y-1">
+      <div
+        className={`pointer-events-none absolute right-2.5 bottom-1.5 flex flex-wrap items-end justify-between gap-x-3 ${isCompact ? 'gap-y-0.5' : 'gap-y-1'}`}
+        style={{ left: hasMap ? MAP_WIDTH + 10 : 10 }}
+      >
         {slice && hasNames && (
           <div role="group" aria-label="Names on this slice" className="flex basis-full flex-wrap items-center text-[11px] font-medium">
             {isSoft && (

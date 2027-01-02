@@ -44,3 +44,31 @@ it('shows the whole scan and every close-up in one row, with the open one marked
   parts.forEach((b) => fireEvent.click(b));
   expect(onPickCloseUp.mock.calls).toEqual([[0], [2]]);
 });
+
+/** Opens the pane at a size, as the browser would report it. */
+function openAt(width: number, height: number) {
+  vi.stubGlobal('ResizeObserver', class { constructor(private tell: () => void) {} observe() { this.tell(); } disconnect() {} });
+  vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(width);
+  vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(height);
+  render(
+    <CtPane scan={scan} failed={false} onRetry={none} names={['Heart']} ctWindow="soft" onChangeWindow={none} axis="axial" index={1} map={<i data-testid="map" />}
+      selectedMeshes={new Set()} selectedName={null} hoveredMesh={null} onPick={none} onHover={none} onGoTo={none} onScroll={none} onGoToCovered={none} />
+  );
+}
+
+it('folds the menus into one button where the pane is low, and still says the outlines may be wrong', () => {
+  openAt(352, 252);
+  expect(screen.queryByRole('combobox', { name: 'Scan contrast' })).toBeNull();
+  expect(screen.queryByTestId('map')).toBeNull();
+  expect(screen.getByText(/outlines may be wrong/)).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Scan options' }));
+  expect(screen.getByRole('combobox', { name: 'Scan contrast' })).toBeTruthy();
+  expect(screen.getByRole('combobox', { name: 'Outlines' })).toBeTruthy();
+});
+
+it('shows the small figure and the menus where the pane is tall', () => {
+  openAt(402, 495);
+  expect(screen.getByTestId('map')).toBeTruthy();
+  expect(screen.getByRole('combobox', { name: 'Scan contrast' })).toBeTruthy();
+  expect(screen.queryByRole('button', { name: 'Scan options' })).toBeNull();
+});

@@ -52,7 +52,7 @@ import { SLICE_AXES } from './lib/sliceAxes';
 import { fromCtSlice, nearestCut, partCentre, partReaches, prefetchCtScan, toCtSlice, findCtLabels, type CtLabel, type CtScan, type CtWindow } from './lib/ctScan';
 import { MRI_SCANS, findJoint, getMri } from './lib/mriScans';
 import { getSpineLevel, levelCaption, levelRange } from './lib/spineLevels';
-import { FITS_THREE_PICTURES, RAILS_WITH_HEIGHT } from './lib/layout';
+import { FITS_THREE_PICTURES, PHONE_ON_SIDE, PHONE_UPRIGHT, RAILS_WITH_HEIGHT } from './lib/layout';
 import { useMediaQuery } from './lib/useMediaQuery';
 import { useMusclesInKneeSlice, useRegionView } from './lib/useRegionView';
 import { buildAllQuizQuestions, filterQuizQuestions } from './lib/quizEngine';
@@ -229,10 +229,28 @@ export default function App() {
   const [sliceExtent, setSliceExtent] = useState<SliceExtent | null>(null);
   /** The scan sits beside the flat slice, with one set of controls for both. */
   const comparesCt = Boolean(slice?.ct) && activeTab !== 'quiz';
-  const [comparePane, setComparePane] = useState<ComparePane>('both');
+  const isPhoneOnSide = useMediaQuery(PHONE_ON_SIDE);
+  const isPhoneUpright = useMediaQuery(PHONE_UPRIGHT);
+  /** A phone held sideways has room for the two pictures and one line of controls, and nothing else. */
+  const fillsPhone = comparesCt && isPhoneOnSide;
+  const [pickedPane, setComparePane] = useState<ComparePane | null>(null);
+  // An upright phone opens on one large scan; the model is a tap away
+  const comparePane: ComparePane = fillsPhone ? 'both' : pickedPane ?? (isPhoneUpright ? 'ct' : 'both');
+  // The panel makes way for the scan, and is as it was afterwards unless it was moved meanwhile
+  const makesRoomForScan = comparesCt && isPhoneUpright;
+  const snapBeforeScan = useRef<MobileSheetSnap>('half');
+  useEffect(() => {
+    if (!makesRoomForScan) return;
+    setMobileSheetSnap((snap) => {
+      snapBeforeScan.current = snap;
+      return 'peek';
+    });
+    return () => setMobileSheetSnap((snap) => (snap === 'peek' ? snapBeforeScan.current : snap));
+  }, [makesRoomForScan]);
   // On tablets the two pictures need the width, so beside a CT the layers open over them instead
   const isTabletWide = useMediaQuery('(max-width: 1279px)');
-  const tucksLayers = comparesCt && isTabletWide;
+  // A phone held sideways never has room for both side panels
+  const tucksLayers = (comparesCt && isTabletWide) || isPhoneOnSide;
   const [tuckedLayersOpen, setTuckedLayersOpen] = useState(false);
   useEffect(() => {
     if (!tucksLayers) setTuckedLayersOpen(false);
@@ -1153,6 +1171,10 @@ export default function App() {
     (!quizVisual.active && highlight.xrayNerveMeshBases.size > 0) ||
     (quizVisual.active && quizVisual.answered && !quizVisual.pins);
 
+  const bodyMap = slicePosition !== null && (
+    <BodyMap axis={sliceAxis} position={slicePosition} extent={sliceExtent} onMove={handleMoveSlice} className="block w-full" />
+  );
+
   const scanPane = ({ source, scan, failed, retry, names }: RegionScan, index: number, isMri: boolean) => (
     <CtPane
       key={showsBoth && isMri ? 'second' : 'main'}
@@ -1192,6 +1214,7 @@ export default function App() {
       onGoToCovered={() =>
         ctRegion?.start !== undefined ? moveBothTo(ctRegion.start) : handleChangeScope('abdomen-pelvis')
       }
+      map={isPhoneUpright && comparePane === 'ct' ? bodyMap : undefined}
       className={showsBoth && isMri ? 'border-l border-white/30' : comparePane === 'model' ? 'phone:hidden' : ''}
     />
   );
@@ -1270,9 +1293,13 @@ export default function App() {
     : 'h-[46%]';
 
   return (
-    <div className="h-screen supports-[height:100dvh]:h-dvh w-screen flex flex-col overflow-hidden bg-atlas-paper text-atlas-ink">
+    <div
+      className={`h-screen supports-[height:100dvh]:h-dvh w-screen flex flex-col overflow-hidden bg-atlas-paper text-atlas-ink ${
+        fillsPhone ? '' : 'pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]'
+      }`}
+    >
       {/* Top Header */}
-      <header className="relative h-12 shrink-0 border-b border-atlas-border bg-atlas-panel px-3 sm:px-4 flex items-center justify-between gap-2 z-30">
+      <header className={`relative h-12 shrink-0 border-b border-atlas-border bg-atlas-panel px-3 sm:px-4 ${fillsPhone ? 'hidden' : 'flex'} items-center justify-between gap-2 z-30`}>
         <div className="flex items-center gap-3 min-w-0">
           <a
             href="https://musi.live/"
@@ -1341,7 +1368,7 @@ export default function App() {
       {/* Main Content Area */}
       <div className="flex-1 min-h-0 flex relative overflow-hidden">
         {/* Desktop Left Rail: Scope + Attachments + 8 Layers */}
-        {(!layersOpen || tucksLayers) && (
+        {!fillsPhone && (!layersOpen || tucksLayers) && (
           <div className="hidden rails:flex w-12 shrink-0 flex-col border-r border-atlas-border bg-atlas-panelSoft/55">
             {!layersOpen && (
               <>
@@ -1351,7 +1378,7 @@ export default function App() {
             )}
           </div>
         )}
-        {layersOpen && (
+        {layersOpen && !fillsPhone && (
           <aside
             aria-label="Layers"
             className={`hidden rails:block w-64 shrink-0 border-r border-atlas-border p-3.5 overflow-y-auto atlas-scroll ${
@@ -1373,15 +1400,35 @@ export default function App() {
               fitsBoth={fitsBothScans}
               showsBoth={showsBoth}
               mriOnly={mriScan?.only}
+              isSlim={fillsPhone}
               pane={comparePane}
               onChangePane={setComparePane}
               onChange={handleChangeSlice}
             />
           )}
-          <div className={comparesCt ? 'flex-1 min-h-0 flex flex-col lg:flex-row' : 'contents'}>
+          <div
+            className={
+              fillsPhone
+                ? 'flex-1 min-h-0 flex bg-black pr-[env(safe-area-inset-right)]'
+                : comparesCt
+                ? 'relative flex-1 min-h-0 flex flex-col lg:flex-row'
+                : 'contents'
+            }
+          >
+          {fillsPhone && (
+            <div className="flex shrink-0 flex-col items-center justify-between gap-1 overflow-hidden bg-atlas-paper py-1.5 pl-[max(0.375rem,env(safe-area-inset-left))]">
+              <div className="w-[52px] rounded-md border border-atlas-border bg-atlas-panel p-1">{bodyMap}</div>
+              <UndoReset {...undoResetProps} shape="icon-column" />
+            </div>
+          )}
           <div
             className={`scene-area flex-1 relative min-h-0 ${
-              comparesCt ? `min-w-0 ${comparePane === 'ct' ? 'phone:hidden' : ''}` : ''
+              comparesCt
+                ? `min-w-0 ${fillsPhone ? 'bg-atlas-paper' : ''} ${
+                    // Out of sight but not removed: without a size the model stops loading, and the scan takes its level from it
+                    comparePane === 'ct' ? 'phone:invisible phone:absolute phone:inset-0' : ''
+                  }`
+                : ''
             }`}
           >
             <SceneBoundary>
@@ -1409,6 +1456,7 @@ export default function App() {
                   }
                   selectSeveral={selectSeveral && activeTab === 'facts'}
                   slice={activeTab === 'quiz' ? null : slice}
+                  fillsWithTrunk={fillsPhone}
                   onSliceExtentChange={setSliceExtent}
                   onSliceMove={handleMoveSlice}
                   onSelectMesh={handleSelectMesh}
@@ -1432,36 +1480,30 @@ export default function App() {
                     <UndoReset {...undoResetProps} shape="row" />
                   </div>
                 )
-              : showsUndoIcons && (
+              : showsUndoIcons && !fillsPhone && (
                   // A phone on its side does show the Move / Rotate pad, on the right, so the left corner is the free one
                   <div
                     className={`absolute right-3 z-10 ${
-                      comparesCt ? 'top-3' : `[@media(max-height:500px)]:right-auto [@media(max-height:500px)]:left-3 ${slice ? 'below-slice-bar' : 'top-3'}`
+                      comparesCt ? 'top-1.5' : `[@media(max-height:500px)]:right-auto [@media(max-height:500px)]:left-3 ${slice ? 'below-slice-bar' : 'top-3'}`
                     }`}
                   >
-                    <UndoReset {...undoResetProps} shape="icons" />
+                    <UndoReset {...undoResetProps} shape={comparesCt ? 'icon-row' : 'icons'} />
                   </div>
                 )}
 
             {comparesCt && (
               <>
-                <div className="pointer-events-none absolute left-2.5 top-2.5 z-10 text-xs font-medium">
+                <div className={`pointer-events-none absolute left-2.5 top-2.5 z-10 text-xs font-medium ${fillsPhone ? 'max-w-[5.5rem]' : ''}`}>
                   Atlas model
                   {spineLevel && <span className="font-normal">{levelCaption(spineLevel)}</span>}
                 </div>
-                {slicePosition !== null && (
+                {bodyMap && !fillsPhone && (
                   <div
                     className={`absolute left-2.5 top-8 z-10 w-16 rounded-md border border-atlas-border bg-atlas-panel/95 p-1.5 ${
                       comparePane === 'both' ? 'phone:hidden' : ''
                     }`}
                   >
-                    <BodyMap
-                      axis={sliceAxis}
-                      position={slicePosition}
-                      extent={sliceExtent}
-                      onMove={handleMoveSlice}
-                      className="block w-full"
-                    />
+                    {bodyMap}
                   </div>
                 )}
                 {missedOnModel !== null && selectedName && (
@@ -1647,7 +1689,7 @@ export default function App() {
           {/* Mobile Bottom Sheet */}
           <section
             aria-label="Anatomy details and quiz"
-            className={`rails:hidden shrink-0 border-t border-atlas-border bg-atlas-panel flex flex-col pb-[env(safe-area-inset-bottom)] transition-all duration-200 ${mobileSheetHeightClass}`}
+            className={`${fillsPhone ? 'hidden' : 'flex'} rails:hidden shrink-0 border-t border-atlas-border bg-atlas-panel flex-col pb-[env(safe-area-inset-bottom)] transition-all duration-200 ${mobileSheetHeightClass}`}
           >
             <div
               className="shrink-0 touch-none px-3 py-1.5 border-b border-atlas-border flex items-center justify-between gap-2"
@@ -1762,7 +1804,7 @@ export default function App() {
         {/* Desktop Right Sidebar: Facts | Nerve map | Quiz */}
         <aside
           aria-label="Facts, Nerve map, and Quiz sidebar"
-          className={`hidden rails:flex rails:flex-col shrink-0 border-l border-atlas-border bg-atlas-panel transition-all duration-200 ${
+          className={`hidden ${fillsPhone ? '' : 'rails:flex'} rails:flex-col shrink-0 border-l border-atlas-border bg-atlas-panel transition-all duration-200 ${
             !isRightOpen ? 'w-12' : activeTab === 'nerve-map' ? 'w-[450px] lg:w-[510px]' : 'w-96'
           }`}
         >
