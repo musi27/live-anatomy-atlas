@@ -69,13 +69,14 @@ export const EXAM_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Omental bursa',
-        source: 'Kenhub, omental bursa; Wikipedia, Lesser sac; Wikipedia, Omental foramen',
+        source:
+          'Peritoneal and Retroperitoneal Anatomy, RadioGraphics, 2012 (PDF); Intraperitoneal anatomy pictorial review, Journal of Clinical Imaging Science, 2023; Visualization of the omental bursa, Surgical and Radiologic Anatomy, 2015; Neglected Anatomical Areas in Ovarian Cancer, Cancers, 2024; Kenhub, omental bursa; Wikipedia, Lesser sac; Wikipedia, Omental foramen',
         rows: [
           ['Pancreas', 'Part of its back wall'],
           ['Front wall', 'Lesser omentum, [[stomach|stomach]], gastrocolic ligament'],
-          ['Superior recess', 'Up behind the [[liver|liver]], towards the diaphragm'],
+          ['Superior recess', 'Up behind the [[liver|liver]], round the left side of the caudate lobe, to the diaphragm.\nLeft: the gastropancreatic fold, then the splenic recess'],
           ['Splenic recess', 'Left, between the [[stomach|stomach]] and the ligaments of the [[spleen|spleen]]'],
-          ['Inferior recess', 'Down, between the [[stomach|stomach]] and the transverse [[colon|colon]]'],
+          ['Inferior recess', 'Down, between the [[stomach|stomach]] in front and the body of the pancreas and transverse mesocolon behind'],
           ['Way in', 'Epiploic foramen.\nIn front: hepatoduodenal ligament.\nBehind: IVC.\nAbove: caudate lobe.\nBelow: first part of the [[duodenum|duodenum]]'],
         ],
       },
@@ -91,9 +92,9 @@ export const EXAM_CARDS: Record<string, ExamCard> = {
       },
       {
         title: 'Nerve supply',
-        source: KENHUB_PANCREAS,
+        source: `${KENHUB_PANCREAS}; Thoracoscopic splanchnicectomy, Journal of Minimal Access Surgery, 2009; Fluoroscopy-Guided Splanchnic Nerve Block, Cureus, 2022`,
         rows: [
-          ['Sympathetic', 'Greater and lesser splanchnic nerves'],
+          ['Sympathetic', 'Greater (T5 to T9) and lesser (T10 to T11) splanchnic nerves'],
           ['Parasympathetic', '[[vagus-nerve|Vagus nerve]]'],
           ['Through', 'Coeliac and superior mesenteric plexuses'],
         ],
