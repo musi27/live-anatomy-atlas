@@ -1,4 +1,5 @@
 import type { DetailField } from '../types/anatomy';
+import { DUCT_CARDS } from './examDucts';
 import { ORGAN_CARDS } from './examOrgans';
 import { CHEST_CARDS } from './examChest';
 import { PELVIS_CARDS } from './examPelvis';
@@ -31,6 +32,7 @@ export const EXAM_CARDS: Record<string, ExamCard> = {
   ...PULSE_CARDS,
   ...CHEST_CARDS,
   ...PELVIS_CARDS,
+  ...DUCT_CARDS,
   'biceps-brachii': {
     sections: [
       {

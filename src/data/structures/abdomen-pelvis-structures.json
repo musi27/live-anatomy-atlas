@@ -1246,6 +1246,34 @@
     ]
   },
   {
+    "id": "suprarenal-gland",
+    "type": "organ",
+    "name": "Suprarenal (adrenal) gland",
+    "latinName": "Glandula suprarenalis",
+    "synonyms": ["adrenal gland", "adrenals", "suprarenals"],
+    "region": "abdomen-pelvis",
+    "meshes": ["Suprarenal gland"],
+    "facts": [
+      {
+        "relation": "supplied_by",
+        "target": "renal-arteries",
+        "note": "Give the inferior suprarenal artery. The superior comes from the inferior phrenic artery, the middle from the aorta",
+        "source": "Adrenal Glands - Location, Structure & 3D Model (TeachMeAnatomy); Suprarenal Gland - Complete Anatomy, Elsevier",
+        "status": "draft",
+        "reviewed_by": null
+      }
+    ],
+    "details": [
+      {
+        "field": "surgical_notes",
+        "text": "The right vein is only about 5 mm long and enters the [[inferior-vena-cava|IVC]] directly, so it is harder to control than the left, which is about 3 cm long.",
+        "source": "Techniques for adrenalectomy, Medical Bulletin of Sisli Etfal Hospital, 2020; Posterior retroperitoneal adrenalectomy, an anatomical essay, Cancers, 2024",
+        "status": "draft",
+        "reviewed_by": null
+      }
+    ]
+  },
+  {
     "id": "puborectalis",
     "type": "muscle",
     "name": "Puborectalis",
